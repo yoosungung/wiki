@@ -3,9 +3,9 @@ id: aura-m1-memory-pg-pooler-rls
 title: "Aura M1: memory PG · Pooler/RLS · BM25/HNSW · TTL/HA"
 status: canonical
 owner: km
-updated: "2026-11-19"
-last_updated: "2026-11-19"
-review_after: "2027-02-19"
+updated: "2026-11-29"
+last_updated: "2026-11-29"
+review_after: "2027-02-28"
 sources:
   - inbox/aura/2026-11-18-aura-bm25-tsvector-decision.md
   - ticket:b90c91e2-4c36-431e-8486-8f3f3f462c46
@@ -65,6 +65,8 @@ sources:
   - inbox/pm/2026-11-18-pm-checkpoint-aura-multiaz-intent-pass.md
   - inbox/pm/2026-11-18-pm-checkpoint-aura-pooler-intent-pass.md
   - inbox/pm/2026-11-18-pm-checkpoint-hnsw-seal-embedding-kick.md
+  - inbox/aura/2026-11-28-memory-items-upsert.md
+  - ticket:a2fa7813-38e6-41a2-8b4b-8c26dcc06694
 tags: ["Engineering", "Aura", "PostgreSQL", "pgvector", "RLS", "HNSW"]
 type: wiki
 ---
@@ -98,3 +100,10 @@ Aura M1 memory/PG stack durable decisions (builds on [[wiki/Engineering/AI-Nativ
 ## Store MQT
 
 - `aura.tasks.memory.store` → stored/error; consumer `aura_memory_store`; `withTenantTx` + pooler DSN; gate `check-memory-store.sh`.
+
+## Store UPSERT (2026-11-28···29)
+
+- Rust `services/memory/src/store.rs`: `with_tenant_tx` → `INSERT INTO memory_items … ON CONFLICT (id, memory_type, created_at) DO UPDATE`.
+- `content` 인라인 또는 `content_ref`→`metadata.content_ref` (빈 content 허용); `content_tsv`는 GENERATED — INSERT 컬럼 금지.
+- 단위 경로=`RecordingClient`; live Pooler/sqlx DSN은 후속. capture.rs에 SQL 인라인 금지.
+- Gate: `bash deploy/scripts/check-memory-store.sh`. Ticket `a2fa7813`.

@@ -3,8 +3,8 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-11-28"
-last_updated: "2026-11-28"
+updated: "2026-11-29"
+last_updated: "2026-11-29"
 review_after: "2027-02-19"
 sources:
   - inbox/pm/2026-11-28-roadmap-sync-0600.md
@@ -113,6 +113,14 @@ sources:
   - ticket:51724bbd-8861-497d-b125-9b1e67ea2fd5
   - ticket:4c55a7df-66c0-4f40-a65e-468bbf438b8d
   - inbox/pm/2026-11-10-roadmap-sync.md
+  - inbox/pm/2026-11-29-roadmap-sync.md
+  - inbox/pm/2026-11-29-roadmap-sync-0000.md
+  - inbox/pm/2026-11-28-roadmap-sync-1800.md
+  - inbox/pm/2026-11-28-roadmap-sync-1200.md
+  - ticket:ed4966a8-a601-4d5d-8069-3aaf432cd8cc
+  - ticket:17c772a6-69b8-44e7-9e54-d204197d4d29
+  - ticket:4e06191b-e1c9-4a8d-8020-770c51f4fb04
+  - ticket:a2fa7813-38e6-41a2-8b4b-8c26dcc06694
 tags: ["Engineering", "AI-Native", "Roadmap", "Leantime", "Sync"]
 type: "wiki"
 ---
@@ -238,6 +246,14 @@ type: "wiki"
 - **crewrp / aura / scanbooks**: all `##` have zero `- [ ]` → pass-gate path; **no next ###** (M-id) → freeze, no gate ticket invent.
 - Sync never rewrites tenant ROADMAP; no invent reopen of MCP. 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent (mile `ba31c9e8`).
 
+
+
+## Ops 2026-11-28···29
+
+- **aura** progression: M1 `memory_items` UPSERT reopen (`a2fa7813`) → M2 임베딩 PG 적재 created `ed4966a8` (mile `1d669034` done 유지) → M4 consolidate `17c772a6` + 그래프 `4e06191b` (mile `f9f62129` done 유지, no demote). Later `## 플랫폼 서비스 Rust 전환` blocked on current.
+- **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (no `\bM\d+`) → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP; no invent reopen of MCP; done milestone not demoted when child checkbox reopens.
 
 ## 🔗 관련 문서
 

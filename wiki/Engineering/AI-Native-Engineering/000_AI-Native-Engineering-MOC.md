@@ -47,6 +47,7 @@
 - [[wiki/Engineering/AI-Native-Engineering/Factory-On-Demand-Agent-Prompt.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Quick-Create-Compact-Description.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]]
+- [[wiki/Engineering/AI-Native-Engineering/HITL-Mail-Human-Facing-Labels.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Sql-Mcp-Hierarchy-Role-Playing.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Factory-SPA-App-Icon.md]]

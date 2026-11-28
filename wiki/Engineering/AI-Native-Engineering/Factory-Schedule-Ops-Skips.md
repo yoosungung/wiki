@@ -3,8 +3,8 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-11-28"
-last_updated: "2026-11-28"
+updated: "2026-11-29"
+last_updated: "2026-11-29"
 review_after: "2027-01-15"
 sources:
   - inbox/pm/2026-11-28-github-issue-check-empty-skip.md
@@ -332,6 +332,18 @@ sources:
   - inbox/pm/2026-11-20-roadmap-sync-0600.md
   - inbox/pm/2026-11-20-roadmap-sync.md
   - ticket:da341eee-17c9-45dd-842e-e216d47d08aa
+  - inbox/pm/2026-11-29-github-issue-check-empty-skip.md
+  - inbox/pm/2026-11-29-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-11-29-roadmap-sync.md
+  - inbox/pm/2026-11-29-roadmap-sync-0000.md
+  - inbox/pm/2026-11-28-roadmap-sync-1800.md
+  - inbox/pm/2026-11-28-roadmap-sync-1200.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-m2-embed-under30.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-m4-consolidate-quiet.md
+  - inbox/pm/2026-11-28-pm-checkpoint-hitl-mail-quiet.md
+  - inbox/candidate/2026-11-29-issue-radar-today.md
+  - inbox/candidate/2026-11-29-publication-safety.md
+  - inbox/candidate/2026-11-28-people-ssot-curation-18h.md
 tags: ["Engineering", "AI-Native", "Factory", "Schedules"]
 type: "wiki"
 ---
@@ -774,3 +786,23 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id.
 
+### UPD 2026-11-29 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-11-28-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`1e59d94e`)
+- `inbox/candidate/2026-11-29-issue-radar-today.md` — items=7 · today.yaml `da4d8bba…`
+- `inbox/candidate/2026-11-29-publication-safety.md` — PASS clean main `1e59d94e` · no push/Hugo
+- `inbox/pm/2026-11-29-issue-radar-today-intent-pass.md` — Intent pass · SHA 일치
+- `inbox/pm/2026-11-29-github-issue-check-empty-skip.md` — registry 8 · open=0 · skipped=8 · create-once REST (`ec6099eb`)
+- `inbox/pm/2026-11-28-roadmap-sync-1200.md` / `…-1800.md` / `…-29-0000.md` / `…-29-roadmap-sync.md` — crewrp/scanbooks no next ### · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` dedup · mile `ba31c9e8` stays done · **aura** M1 store UPSERT reopen → M2 embed UPSERT (`ed4966a8`) → M4 consolidate+graph (`17c772a6`/`4e06191b`)
+- `inbox/pm/2026-11-28-pm-checkpoint-hitl-mail-quiet.md` / `…-29-pm-checkpoint-aura-m2-embed-under30.md` / `…-29-pm-checkpoint-aura-m4-consolidate-quiet.md` — FRESH <30m quiet (HITL mail / aura M2 / aura M4)
+- Aura PG-write slices → [[wiki/Engineering/AI-Native-Engineering/Aura-M1-Memory-Pg-Pooler-Rls.md]] · [[wiki/Engineering/AI-Native-Engineering/Aura-M2-Memory-Recall-Embed-Inject.md]] · [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Consolidate-Promotion.md]]
+- HITL mail labels → [[wiki/Engineering/AI-Native-Engineering/HITL-Mail-Human-Facing-Labels.md]]
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip (Outcome Done); factory-mcp 부재 → session-cookie REST create-once (`ticket.id` · POST≤1).
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone when child reopen.
+- pm-checkpoint: FRESH <30m → silence (no HC/ARC spam).

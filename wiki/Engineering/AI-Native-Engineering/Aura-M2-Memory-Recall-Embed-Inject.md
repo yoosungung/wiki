@@ -3,9 +3,9 @@ id: aura-m2-memory-recall-embed-inject
 title: "Aura M2: capture/embed · recall Warm RRF · agent inject"
 status: canonical
 owner: km
-updated: "2026-11-19"
-last_updated: "2026-11-19"
-review_after: "2027-02-19"
+updated: "2026-11-29"
+last_updated: "2026-11-29"
+review_after: "2027-02-28"
 sources:
   - inbox/aura/2026-11-18-aura-embedding-active-pin.md
   - ticket:827b233f-0d69-4ed6-934f-5201043aeeb2
@@ -32,6 +32,10 @@ sources:
   - inbox/pm/2026-11-19-aura-m2-recall-rpc-intent-pass.md
   - inbox/pm/2026-11-19-pm-checkpoint-aura-m2-embed-intent.md
   - inbox/pm/2026-11-19-pm-checkpoint-aura-m2-recall-under30.md
+  - inbox/aura/2026-11-29-memory-embeddings-upsert.md
+  - inbox/pm/2026-11-29-aura-m2-embed-pg-upsert-intent-pass.md
+  - ticket:ed4966a8-a601-4d5d-8069-3aaf432cd8cc
+  - https://github.com/yoosungung/aura/pull/64
 tags: ["Engineering", "Aura", "Memory", "RRF", "MQT"]
 type: wiki
 ---
@@ -58,3 +62,11 @@ Aura M2 memory path (after M1 schema). Inject contract + capture/embed/recall.
 - SELECT: short_term created_at DESC; BM25(`ts_rank`) + vector(`halfvec`/`<=>`) fused RRF k=60; graph stub empty until M4.
 - Tx: pooler + tenant GUC then `SET LOCAL` iterative_scan/ef_search/max_scan_tuples; tenant WHERE in ANN SQL; optional `query_embedding[]`.
 - Gate: `check-memory-recall.sh`.
+
+## Embed UPSERT (2026-11-29)
+
+- Embed path owns real PG write: `INSERT INTO memory_embeddings … ON CONFLICT (item_id, model_key) DO UPDATE` with `$n::halfvec` from Gateway `embedding[]`.
+- Active pin defaults `BAAI/bge-m3:1` / dims=1024; mismatch → `embedding_dims_mismatch` (no tx).
+- `short_term` still skips before GUC/INSERT (DDL CHECK + app guard).
+- Unit path = `RecordingClient` + `with_tenant_tx`; live Gateway HTTP / sqlx Pooler = follow-up.
+- Gate: `deploy/scripts/check-memory-embed.sh` (UPSERT SQL + no `accepted_stub`). PR #64 merged · ticket `ed4966a8`.
