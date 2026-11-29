@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-11-29 | Root: wiki/
+[META] Updated: 2026-11-30 | Root: wiki/
 
 ## 📂 CATEGORIES_MOC
 - AGENTS: [[wiki/Agents/000_Agents-MOC.md]]
@@ -52,6 +52,18 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-11-30 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 11-30 ops drain append (github empty×8 · radar/pub/people · roadmap aura Rust MS · checkpoint quiet/Approval)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 11-29···30 ops (radar `23771f9f` · pub PASS · people stub0)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 11-29···30 ops (aura Rust MS Approval hold · uni-semantic Phase4 dedup · crewrp/scanbooks no next ###)
+- [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Graph-Write.md]] — memory_nodes/edges UPSERT · walk caps (PR #66)
+- [[wiki/Engineering/AI-Native-Engineering/Aura-Control-Resolve-Pooler-Select.md]] — Deployment Pooler SELECT · Option A · won't-do Function image (PR #67/#69)
+- [[wiki/Agents/Text-to-SQL/PlanPool-Clarification-Commitment.md]] — arXiv:2610.02739 externalized clarification pool
+- Inbox drain: **23** (`status:inbox`) git rm — pm×18 · candidate×3 · aura×2
+- ALREADY_COVERED: LiteRT-LM **v0.20.0** · LightRAG stable **v1.5.8** · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음; new arXiv page PlanPool
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
 
 ### UPD 2026-11-29 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 11-29 ops drain append (github empty×8 · radar/pub/people · roadmap aura M2/M4 · checkpoint quiet×3)

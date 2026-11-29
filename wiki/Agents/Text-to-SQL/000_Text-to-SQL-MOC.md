@@ -22,6 +22,7 @@
 - [[wiki/Agents/Text-to-SQL/MEM-SQL-History-Aware-Memory.md]]
 - [[wiki/Agents/Text-to-SQL/Metadata-RAG.md]]
 - [[wiki/Agents/Text-to-SQL/Oracle-SOMA-SQL.md]]
+- [[wiki/Agents/Text-to-SQL/PlanPool-Clarification-Commitment.md]]
 - [[wiki/Agents/Text-to-SQL/PremSQL-Update-2026-04-09.md]]
 - [[wiki/Agents/Text-to-SQL/RefSql-Seal-for-EX-Mismatch.md]]
 - [[wiki/Agents/Text-to-SQL/RefSql-Unparser-Identifier-Quoting.md]]

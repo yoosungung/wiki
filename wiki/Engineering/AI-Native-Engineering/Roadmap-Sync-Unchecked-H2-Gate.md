@@ -3,10 +3,14 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-11-29"
-last_updated: "2026-11-29"
+updated: "2026-11-30"
+last_updated: "2026-11-30"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-11-30-roadmap-sync-0600.md
+  - inbox/pm/2026-11-30-roadmap-sync-0000.md
+  - inbox/pm/2026-11-29-roadmap-sync-1800.md
+  - inbox/pm/2026-11-29-roadmap-sync-1200.md
   - inbox/pm/2026-11-28-roadmap-sync-0600.md
   - inbox/pm/2026-11-28-roadmap-sync-0000.md
   - inbox/pm/2026-11-27-roadmap-sync-1800.md
@@ -33,6 +37,8 @@ sources:
   - inbox/pm/2026-11-21-roadmap-sync-1200.md
   - inbox/pm/2026-11-21-roadmap-sync.md
   - inbox/pm/2026-11-20-roadmap-sync.md
+  - ticket:032e2d9a-4542-4f34-8915-6478266a42c1
+  - ticket:b694c907-1663-4910-8087-4e25346fc200
   - ticket:ba31c9e8-b3a9-43a4-948a-fe02ded277e3
   - ticket:1d06f180-91a0-4af3-9234-1f445c3d18ea
   - ticket:31d5eee1-f30c-44ad-a10e-a21d4eb3dff4
@@ -254,6 +260,13 @@ type: "wiki"
 - **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (no `\bM\d+`) → `no next ###` freeze; invent 금지.
 - Sync never rewrites tenant ROADMAP; no invent reopen of MCP; done milestone not demoted when child checkbox reopens.
+
+## Ops 2026-11-29···30
+
+- **aura** current=`## 플랫폼 서비스 Rust 전환`; mile `032e2d9a` created → kickoff `b694c907` Intent pass (Pooler SELECT) → `waiting_for_approval` reuse (no promote); invent kickoff 금지; won't-do `ba106d9e` + Phase5 `- [-]` (PR #69).
+- **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (no `\bM\d+`) → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP; Approval authorize/park/close-defer pending → no remount.
 
 ## 🔗 관련 문서
 

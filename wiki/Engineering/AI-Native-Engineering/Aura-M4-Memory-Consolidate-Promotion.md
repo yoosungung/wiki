@@ -37,6 +37,7 @@ Ops summary only — L0 계약은 aura `ARCHITECTURE` §5 · `deploy/docs/memory
 
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M1-Memory-Pg-Pooler-Rls.md|Aura M1 memory partitions]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M2-Memory-Recall-Embed-Inject.md|Aura M2 recall/embed/inject]]
+- [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Graph-Write.md|Aura M4 graph write]]
 
 ## Soft-close + insert_promoted (2026-11-29)
 

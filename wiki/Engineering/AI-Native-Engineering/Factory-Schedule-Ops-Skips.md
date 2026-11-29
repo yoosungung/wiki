@@ -3,19 +3,31 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-11-29"
-last_updated: "2026-11-29"
+updated: "2026-11-30"
+last_updated: "2026-11-30"
 review_after: "2027-01-15"
 sources:
-  - inbox/pm/2026-11-28-github-issue-check-empty-skip.md
-  - inbox/pm/2026-11-28-issue-radar-today-intent-pass.md
-  - inbox/pm/2026-11-28-roadmap-sync-0600.md
-  - inbox/pm/2026-11-28-roadmap-sync-0000.md
-  - inbox/pm/2026-11-27-roadmap-sync-1800.md
-  - inbox/pm/2026-11-27-roadmap-sync-1200.md
-  - inbox/candidate/2026-11-28-issue-radar-today.md
-  - inbox/candidate/2026-11-28-publication-safety.md
-  - inbox/candidate/2026-11-27-people-ssot-curation-18h.md
+  - inbox/pm/2026-11-30-github-issue-check-empty-skip.md
+  - inbox/pm/2026-11-30-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-11-30-roadmap-sync-0600.md
+  - inbox/pm/2026-11-30-roadmap-sync-0000.md
+  - inbox/pm/2026-11-29-roadmap-sync-1800.md
+  - inbox/pm/2026-11-29-roadmap-sync-1200.md
+  - inbox/candidate/2026-11-30-issue-radar-today.md
+  - inbox/candidate/2026-11-30-publication-safety.md
+  - inbox/candidate/2026-11-29-people-ssot-curation-18h.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-quiet.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-quiet-under30.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-empty1.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-empty2.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-empty3-approval.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-m4-graph-write-quiet.md
+  - inbox/pm/2026-11-29-pm-checkpoint-aura-rust-kickoff-quiet.md
+  - ticket:87d9e0c4-b407-442b-91f2-0fdcd8c8f077
+  - ticket:d99bdef9-d68f-4fd7-a433-cf73985d3327
+  - ticket:704f8b22-9525-4b05-b9a2-67f5e0f5a487
+  - ticket:537c54d8-926f-4923-9381-b9408d6259f5
+  - ticket:032e2d9a-4542-4f34-8915-6478266a42c1
   - ticket:4015ad5a-5dd4-4a7f-8852-00dc19d8518f
   - ticket:ce2afbd5-3901-4831-9a34-2eeb81d8ef64
   - ticket:eb1a0d33-71bd-48fd-9638-b8a5038696fc
@@ -805,4 +817,25 @@ Durable rules reaffirmed:
 - people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone when child reopen.
+- pm-checkpoint: FRESH <30m → silence (no HC/ARC spam).
+
+### UPD 2026-11-30 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-11-29-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`da4d8bba`)
+- `inbox/candidate/2026-11-30-issue-radar-today.md` — items=10 · today.yaml `23771f9f…`
+- `inbox/candidate/2026-11-30-publication-safety.md` — PASS clean main `da4d8bba` · no push/Hugo
+- `inbox/pm/2026-11-30-issue-radar-today-intent-pass.md` — Intent pass · SHA 일치
+- `inbox/pm/2026-11-30-github-issue-check-empty-skip.md` — registry 8 · open=0 · skipped=8 · create-once REST (`87d9e0c4`)
+- `inbox/pm/2026-11-29-roadmap-sync-1200.md` / `…-1800.md` / `…-30-0000.md` / `…-30-0600.md` — crewrp/scanbooks no next ### · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` dedup · mile `ba31c9e8` stays done · **aura** Rust MS `032e2d9a` (kickoff `b694c907` → Approval hold · invent kickoff 금지)
+- `inbox/pm/2026-11-29-pm-checkpoint-aura-*.md` (quiet×4 · empty1/2 · empty3→Approval · rust-kickoff quiet · m4-graph quiet) — FRESH <30m silence / Approval park
+- Aura graph write → [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Graph-Write.md]]
+- control-resolve Pooler SELECT + won't-do Function image → [[wiki/Engineering/AI-Native-Engineering/Aura-Control-Resolve-Pooler-Select.md]]
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip (Outcome Done); factory-mcp 부재 → session-cookie REST create-once (`ticket.id` · POST≤1).
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone when child reopen; Approval authorize/park/close-defer pending → no remount kickoff.
 - pm-checkpoint: FRESH <30m → silence (no HC/ARC spam).

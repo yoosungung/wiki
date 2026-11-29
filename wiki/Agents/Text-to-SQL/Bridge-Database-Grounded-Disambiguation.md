@@ -36,3 +36,4 @@ type: "wiki"
 - [[wiki/Agents/Text-to-SQL/AskWise-Execution-Guided-Clarification.md]]
 - [[wiki/Agents/Text-to-SQL/DisGuAD-Disagreement-Guided-Ambiguity.md]]
 - [[wiki/Agents/Text-to-SQL/MEM-SQL-History-Aware-Memory.md]]
+- [[wiki/Agents/Text-to-SQL/PlanPool-Clarification-Commitment.md]]

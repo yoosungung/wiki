@@ -3,10 +3,17 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-11-29"
-last_updated: "2026-11-29"
+updated: "2026-11-30"
+last_updated: "2026-11-30"
 review_after: "2026-12-21"
 sources:
+  - inbox/candidate/2026-11-30-issue-radar-today.md
+  - inbox/candidate/2026-11-30-publication-safety.md
+  - inbox/candidate/2026-11-29-people-ssot-curation-18h.md
+  - inbox/pm/2026-11-30-issue-radar-today-intent-pass.md
+  - ticket:d99bdef9-d68f-4fd7-a433-cf73985d3327
+  - ticket:704f8b22-9525-4b05-b9a2-67f5e0f5a487
+  - ticket:537c54d8-926f-4923-9381-b9408d6259f5
   - inbox/candidate/2026-11-28-issue-radar-today.md
   - inbox/candidate/2026-11-28-publication-safety.md
   - inbox/candidate/2026-11-27-people-ssot-curation-18h.md
@@ -413,3 +420,9 @@ python agent/publication_gate.py --base origin/main
 - publication-safety 2026-11-29: exit 0 PASS; clean-main HEAD=`1e59d94e`==origin/main → Done without push/Hugo (ticket `cc772765`).
 - issue-radar-today 2026-11-29: items=**7**; `wiki/data/today.yaml` only SHA `da4d8bba…`; `generated_at` 2026-11-28T23:00:59Z; empty-overwrite 미발동; PM Intent pass `3c8d12f9`.
 - people-ssot 2026-11-28 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op (ticket `9cba12d4`). Hold: nonperson/place 1 · fragment/weak-role 5 · journalist/media 10 · no-URL 23.
+
+## Ops 2026-11-29···30
+
+- publication-safety 2026-11-30: exit 0 PASS; clean-main HEAD=`da4d8bba`==origin/main → Done without push/Hugo (ticket `704f8b22`).
+- issue-radar-today 2026-11-30: items=**10**; `wiki/data/today.yaml` only SHA `23771f9f…`; `generated_at` 2026-11-29T23:01:13Z; empty-overwrite 미발동; PM Intent pass `d99bdef9`.
+- people-ssot 2026-11-29 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op (ticket `537c54d8`).
