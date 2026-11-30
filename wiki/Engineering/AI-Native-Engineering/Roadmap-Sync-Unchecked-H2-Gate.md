@@ -3,10 +3,14 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-11-30"
-last_updated: "2026-11-30"
+updated: "2026-12-01"
+last_updated: "2026-12-01"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-01-roadmap-sync-0600.md
+  - inbox/pm/2026-12-01-roadmap-sync-0000.md
+  - inbox/pm/2026-11-30-roadmap-sync-1800.md
+  - inbox/pm/2026-11-30-roadmap-sync-1200.md
   - inbox/pm/2026-11-30-roadmap-sync-0600.md
   - inbox/pm/2026-11-30-roadmap-sync-0000.md
   - inbox/pm/2026-11-29-roadmap-sync-1800.md
@@ -267,6 +271,14 @@ type: "wiki"
 - **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (no `\bM\d+`) → `no next ###` freeze; invent 금지.
 - Sync never rewrites tenant ROADMAP; Approval authorize/park/close-defer pending → no remount.
+
+
+## Ops 2026-11-30···12-01
+
+- **aura** current=`## 플랫폼 서비스 Rust 전환`; mile `032e2d9a` `waiting_for_approval` reuse; open `- [ ]`×4 → markers/title dedup `created=0`; kickoff skipped (Approval hold); invent kickoff 금지.
+- **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (no `\bM\d+`) → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP; Approval authorize/park/close-defer pending → no remount. 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent.
 
 ## 🔗 관련 문서
 

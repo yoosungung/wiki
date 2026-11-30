@@ -3,10 +3,32 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-11-30"
-last_updated: "2026-11-30"
+updated: "2026-12-01"
+last_updated: "2026-12-01"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-01-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-01-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-01-roadmap-sync-0600.md
+  - inbox/pm/2026-12-01-roadmap-sync-0000.md
+  - inbox/pm/2026-11-30-roadmap-sync-1800.md
+  - inbox/pm/2026-11-30-roadmap-sync-1200.md
+  - inbox/candidate/2026-12-01-issue-radar-today.md
+  - inbox/candidate/2026-12-01-publication-safety.md
+  - inbox/candidate/2026-11-30-people-ssot-curation-18h.md
+  - inbox/aa/2026-11-30-aa-clean-weekly.md
+  - inbox/qa/2026-11-30-qa-bulk-weekly.md
+  - inbox/ta/2026-11-30-ta-load-weekly.md
+  - inbox/mm/2026-11-30-mm-topic-radar.md
+  - inbox/pm/2026-11-30-opendockit-mm-radar-hitl.md
+  - inbox/pm/2026-11-30-sql-mcp-velog-mm-radar-hitl.md
+  - ticket:9d3cc649-fffd-4e33-8c65-3fb1fbd44baf
+  - ticket:0440ddf2-a60a-488d-a092-671605d79ada
+  - ticket:3e8421f5-f86e-4906-9fe0-f2451af9b217
+  - ticket:0eeaa9f0-754f-4a99-8a8c-d5e4e08efdae
+  - ticket:a853978c-08a0-4a72-a5ee-7b7a3df8a037
+  - ticket:d424ca78-be1b-4918-92be-131dfc6201ad
+  - ticket:dd060b3f-04c2-4052-adc4-b66c4ea1e558
   - inbox/pm/2026-11-30-github-issue-check-empty-skip.md
   - inbox/pm/2026-11-30-issue-radar-today-intent-pass.md
   - inbox/pm/2026-11-30-roadmap-sync-0600.md
@@ -839,3 +861,24 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone when child reopen; Approval authorize/park/close-defer pending → no remount kickoff.
 - pm-checkpoint: FRESH <30m → silence (no HC/ARC spam).
+
+### UPD 2026-12-01 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-11-30-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`23771f9f`)
+- `inbox/candidate/2026-12-01-issue-radar-today.md` — items=10 · today.yaml `8569692c…`
+- `inbox/candidate/2026-12-01-publication-safety.md` — PASS clean main `23771f9f` · no push/Hugo
+- `inbox/pm/2026-12-01-issue-radar-today-intent-pass.md` — Intent pass · SHA 일치
+- `inbox/pm/2026-12-01-github-issue-check-empty-skip.md` — registry 8 · open=0 · skipped=8 · create-once REST (`9d3cc649`)
+- `inbox/pm/2026-11-30-roadmap-sync-1200.md` / `…-1800.md` / `…-12-01-0000.md` / `…-12-01-0600.md` — crewrp/scanbooks no next ### · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` dedup · mile `ba31c9e8` stays done · **aura** Rust MS `032e2d9a` Approval hold (invent kickoff 금지)
+- `inbox/aa|qa|ta/2026-11-30-*-weekly.md` — registry 8; quality.yaml missing → gate skip; NF New=0; aura ff-only refuse (unrelated histories)
+- `inbox/mm/2026-11-30-mm-topic-radar.md` + pm HITL (`opendockit`/`velog`) — rhwp_batch 4 + sql-mcp 5 candidates; 6 repos marketing.yaml skip; external post 금지
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip (Outcome Done); factory-mcp 부재 → session-cookie REST create-once (`ticket.id` · POST≤1).
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone when child reopen; Approval authorize/park/close-defer pending → no remount kickoff.
+- weekly NF / mm: missing `.factory/quality.yaml` or `marketing.yaml` → skip ≠ fail; unrelated-histories → no force.
+

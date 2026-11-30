@@ -3,10 +3,16 @@ id: tenant-marketing-yaml-persona-overlay-pattern
 title: "테넌트 marketing.yaml How/What 분리 및 마케팅 멘션 페르소나 오버레이 패턴"
 status: canonical
 owner: km
-updated: "2026-11-24"
-last_updated: "2026-11-24"
+updated: "2026-12-01"
+last_updated: "2026-12-01"
 review_after: "2027-02-17"
 sources:
+  - inbox/mm/2026-11-30-mm-topic-radar.md
+  - inbox/pm/2026-11-30-opendockit-mm-radar-hitl.md
+  - inbox/pm/2026-11-30-sql-mcp-velog-mm-radar-hitl.md
+  - ticket:dd060b3f-04c2-4052-adc4-b66c4ea1e558
+  - ticket:5cffd6de-5490-4099-ae71-a2acdcc58d7c
+  - ticket:48de9fd7-5581-4530-808b-6fc43b1d9122
   - inbox/mm/2026-11-23-mm-topic-radar.md
   - ticket:d812ca91-8e1b-4b58-bd2b-3c8980dedf2d
   - inbox/mm/2026-11-17-rhwp-batch-marketing-yaml.md
@@ -84,6 +90,15 @@ macmini seed: [[wiki/Engineering/AI-Native-Engineering/Mm-Macmini-Server-Deploy.
 - Ran weekly radar: `rhwp_batch` 5 candidates+drafts; `sql-mcp` 6 candidates+drafts (marketing.yaml on master after sync).
 - Skipped **6** repos missing `.factory/marketing.yaml` (aura also unrelated-histories on ff-only) → skip ≠ fail.
 - Dedupe kept prior `<!-- mm-radar:… -->` markers; **no external posts** (HITL draft-only). Outcome `d812ca91` Done create-once.
+
+
+## Ops 2026-11-30 (mm-topic-radar)
+
+- Ran weekly radar: `rhwp_batch` 4 + `sql-mcp` 5 new `<!-- mm-radar:… -->` candidates with HITL drafts.
+- Skipped **6** repos missing `.factory/marketing.yaml` (aura also unrelated-histories on ff-only) → skip ≠ fail.
+- Fresh themes: okky hwpdrawer/hwpx-precheck · OpenDocKit · Text-to-SQL validation/SchemaGate/Truejoin (draft-only).
+- PM HITL intake: OpenDocKit (`5cffd6de`) · velog Text-to-SQL LangGraph (`48de9fd7`) → `waiting_for_approval` · `@eric.yoo` post|skip; **no external posts**.
+- Outcome Done create-once `dd060b3f`.
 
 ## 🔗 관련 문서
 

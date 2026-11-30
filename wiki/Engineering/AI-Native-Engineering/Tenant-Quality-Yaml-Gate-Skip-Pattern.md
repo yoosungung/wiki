@@ -3,10 +3,15 @@ id: tenant-quality-yaml-gate-skip-pattern
 title: "테넌트 quality.yaml 게이트 키 누락 시 skip (NF 미생성)"
 status: canonical
 owner: km
-updated: "2026-11-24"
-last_updated: "2026-11-24"
+updated: "2026-12-01"
+last_updated: "2026-12-01"
 review_after: "2027-01-13"
 sources:
+  - inbox/aa/2026-11-30-aa-clean-weekly.md
+  - inbox/qa/2026-11-30-qa-bulk-weekly.md
+  - inbox/ta/2026-11-30-ta-load-weekly.md
+  - ticket:a853978c-08a0-4a72-a5ee-7b7a3df8a037
+  - ticket:d424ca78-be1b-4918-92be-131dfc6201ad
   - inbox/aa/2026-11-23-aa-clean-weekly.md
   - inbox/qa/2026-11-23-qa-bulk-weekly.md
   - ticket:d45f1c4c-be11-4d92-b3a1-277540559fd4
@@ -211,6 +216,19 @@ Registry **8** tip sync attempt: OK 7 (sw-factory/crewrp/sql-mcp/rhwp_batch/cand
 | :--- | :--- |
 | aa-clean-weekly | 8 repo no `clean_code:` → skip; High/Med=0; not a prod gate (ticket `d45f1c4c`) |
 | qa-bulk-weekly | 8 repo no `bulk_api`/`opik` → skip; factory `GET /api/health` 200 `qa: pass`; Opik N/A; NF=0 (ticket `90701013`) |
+
+Pattern reuse: missing yaml ≠ fail; aura unrelated-histories → [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] 계열 sync skip.
+
+
+## 2026-11-30 주간 NF (ta/aa/qa)
+
+Registry **8** tip sync attempt: OK 7–8 (ta: all 8 clean tip; aa/qa: OK 7, **aura** ff-only refuse ahead 125 / behind 230 unrelated histories — no force). Discover: 전 클라이언트 `.factory/quality.yaml` 게이트 키 없음 → skip; NF New=0.
+
+| 스케줄 | 결과 |
+| :--- | :--- |
+| ta-load-weekly | 8 repo no `load.command` → skip; NF=0; Active 없음 → orphan Outcome 금지 |
+| aa-clean-weekly | 8 repo no `clean_code:` → skip; High/Med=0; not a prod gate (ticket `a853978c`) |
+| qa-bulk-weekly | 8 repo no `bulk_api`/`opik` → skip; factory `GET /api/health` 200 `qa: pass`; Opik N/A; NF=0 (ticket `d424ca78`) |
 
 Pattern reuse: missing yaml ≠ fail; aura unrelated-histories → [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] 계열 sync skip.
 
