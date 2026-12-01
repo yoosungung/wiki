@@ -3,10 +3,27 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-01"
-last_updated: "2026-12-01"
+updated: "2026-12-02"
+last_updated: "2026-12-02"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-02-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-02-roadmap-sync-0000.md
+  - inbox/pm/2026-12-02-roadmap-sync-0600.md
+  - inbox/pm/2026-12-01-roadmap-sync-1200.md
+  - inbox/pm/2026-12-01-roadmap-sync-1800.md
+  - inbox/candidate/2026-12-02-issue-radar-today.md
+  - inbox/candidate/2026-12-02-publication-safety.md
+  - inbox/candidate/2026-12-01-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-01-pm-checkpoint-aura-empty3-approval.md
+  - inbox/pm/2026-12-01-pm-checkpoint-aura-live-pooler-kickoff.md
+  - inbox/pm/2026-12-01-aura-function-live-canary-wontdo.md
+  - ticket:4a7c63fb-23d9-4704-a8cb-eebb564a66a9
+  - ticket:7751e3ae-f376-4105-9e9a-5dd65dcd7c5b
+  - ticket:08cc233c-d733-483f-a864-0e4f52380667
+  - ticket:b841eec1-9027-4457-ab1a-6d13ce73e558
+  - ticket:d645c986-73da-46ed-a6e4-4e925f108f4e
+  - ticket:55dd8c98-b0b9-4bcd-a370-a47a8494e37f
   - inbox/pm/2026-12-01-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-01-issue-radar-today-intent-pass.md
   - inbox/pm/2026-12-01-roadmap-sync-0600.md
@@ -881,4 +898,23 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone when child reopen; Approval authorize/park/close-defer pending → no remount kickoff.
 - weekly NF / mm: missing `.factory/quality.yaml` or `marketing.yaml` → skip ≠ fail; unrelated-histories → no force.
+
+### UPD 2026-12-02 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-12-01-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`8569692c`)
+- `inbox/candidate/2026-12-02-issue-radar-today.md` — items=10 · today.yaml `6e9cc41e…`
+- `inbox/candidate/2026-12-02-publication-safety.md` — PASS clean main `8569692c` · no push/Hugo
+- `inbox/pm/2026-12-02-github-issue-check-empty-skip.md` — registry 8 · open=0 · skipped=8 · create-once REST (`7751e3ae`)
+- `inbox/pm/2026-12-01-roadmap-sync-1200.md` / `…-1800.md` / `…-12-02-0000.md` / `…-12-02-0600.md` — crewrp/scanbooks/aura incomplete 0 → no next ### · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` dedup · mile `ba31c9e8` stays done · **aura** Rust MS `032e2d9a` Approval hold → Function canary won't-do (`ce1cc1e6` / PR #73)
+- `inbox/pm/2026-12-01-pm-checkpoint-aura-*.md` (quiet×2 · empty1/2 · empty3→Approval · approval-hold×10 · live-pooler kickoff) — FRESH <30m silence / Approval park / silence clock on milestone only
+- control-resolve live sqlx + memory live Pooler/S3 + Function won't-do → [[wiki/Engineering/AI-Native-Engineering/Aura-Control-Resolve-Pooler-Select.md]] · [[wiki/Engineering/AI-Native-Engineering/Aura-Memory-Live-Pooler-S3.md]]
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip (Outcome Done); factory-mcp 부재 → session-cookie REST create-once (`ticket.id` · POST≤1).
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; Approval authorize/park/close-defer pending → no remount kickoff.
+- pm-checkpoint: FRESH <30m → silence; Approval-gated child empty tick not counted; board upsert does not reset silence clock.
 

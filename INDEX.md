@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-01 | Root: wiki/
+[META] Updated: 2026-12-02 | Root: wiki/
 
 ## 📂 CATEGORIES_MOC
 - AGENTS: [[wiki/Agents/000_Agents-MOC.md]]
@@ -52,6 +52,18 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-02 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-01···12-02 ops drain append (github empty×8 · radar/pub/people · roadmap aura Function won't-do · checkpoint Approval)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-01···12-02 ops (radar `6e9cc41e` · pub PASS `8569692c` · people stub0)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-01···12-02 ops (aura Function won't-do · uni-semantic Phase4 dedup · crewrp/scanbooks no next ###)
+- [[wiki/Engineering/AI-Native-Engineering/Aura-Control-Resolve-Pooler-Select.md]] — live sqlx PR #71 · Function canary won't-do PR #73
+- [[wiki/Engineering/AI-Native-Engineering/Aura-Memory-Live-Pooler-S3.md]] — memory SqlxClient+S3 PR #72
+- [[wiki/Agents/Text-to-SQL/Value-Semantics-Layer-VST.md]] — arXiv:2611.23629 VSL/VST operational semantics
+- Inbox drain: **30** (`status:inbox`) git rm — pm×24 · aura×3 · candidate×3
+- ALREADY_COVERED: LiteRT-LM **v0.20.0** · LightRAG stable **v1.5.8** · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음; new arXiv page Value Semantics Layer
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
 
 ### UPD 2026-12-01 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 11-30···12-01 ops drain append (github empty×8 · radar/pub/people · roadmap aura Rust MS · weekly NF/mm)
