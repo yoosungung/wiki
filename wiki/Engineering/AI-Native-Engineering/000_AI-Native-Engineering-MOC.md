@@ -137,6 +137,7 @@
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Consolidate-Promotion.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Graph-Write.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-Control-Resolve-Pooler-Select.md]]
+- [[wiki/Engineering/AI-Native-Engineering/Aura-M5-LLM-Gateway-Exact-Match-Cache.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Object-Store-Shared-Bucket-Path.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Pg-Pitr-Drill.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Compliance-Erase-Openbao-Transit.md]]

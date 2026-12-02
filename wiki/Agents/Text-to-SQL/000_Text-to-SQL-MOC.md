@@ -27,6 +27,7 @@
 - [[wiki/Agents/Text-to-SQL/PremSQL-Update-2026-04-09.md]]
 - [[wiki/Agents/Text-to-SQL/RefSql-Seal-for-EX-Mismatch.md]]
 - [[wiki/Agents/Text-to-SQL/RefSql-Unparser-Identifier-Quoting.md]]
+- [[wiki/Agents/Text-to-SQL/RubikSQL-HB-Knowledge-in-the-Loop.md]]
 - [[wiki/Agents/Text-to-SQL/SLM-SQL-IJCNLP-2026.md]]
 - [[wiki/Agents/Text-to-SQL/SRPI-Streaming-Text-to-SQL-Prompt-Induction.md]]
 - [[wiki/Agents/Text-to-SQL/Schema-Disjoint-Metadata-Parallel.md]]

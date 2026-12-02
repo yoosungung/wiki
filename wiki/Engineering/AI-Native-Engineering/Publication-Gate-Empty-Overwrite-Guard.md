@@ -3,10 +3,16 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-02"
-last_updated: "2026-12-02"
+updated: "2026-12-03"
+last_updated: "2026-12-03"
 review_after: "2026-12-21"
 sources:
+  - inbox/candidate/2026-12-03-issue-radar-today.md
+  - inbox/candidate/2026-12-03-publication-safety.md
+  - inbox/candidate/2026-12-02-people-ssot-curation-18h.md
+  - ticket:80cc4f1f-b4ca-46ee-a752-e191651f50e8
+  - ticket:2e9f794e-d3a4-4050-9abc-34629df56a1c
+  - ticket:d1af0821-a7fe-4249-9fd2-28fd41c40cff
   - inbox/candidate/2026-12-02-issue-radar-today.md
   - inbox/candidate/2026-12-02-publication-safety.md
   - inbox/candidate/2026-12-01-people-ssot-curation-18h.md
@@ -451,4 +457,10 @@ python agent/publication_gate.py --base origin/main
 - publication-safety 2026-12-02: exit 0 PASS; clean-main HEAD=`8569692c`==origin/main → Done without push/Hugo (ticket `d645c986`).
 - issue-radar-today 2026-12-02: items=**10**; `wiki/data/today.yaml` only SHA `6e9cc41e…`; `generated_at` 2026-12-01T23:01:02Z; empty-overwrite 미발동 (ticket `b841eec1`).
 - people-ssot 2026-12-01 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op (ticket `55dd8c98`).
+
+## Ops 2026-12-02···12-03
+
+- publication-safety 2026-12-03: exit 0 PASS; clean-main HEAD=`6e9cc41e`==origin/main → Done without push/Hugo (ticket `2e9f794e`).
+- issue-radar-today 2026-12-03: items=**6**; `wiki/data/today.yaml` only SHA `b88257cd…`; `generated_at` 2026-12-02T23:01:00Z; empty-overwrite 미발동 (ticket `80cc4f1f`).
+- people-ssot 2026-12-02 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op (ticket `d1af0821`).
 

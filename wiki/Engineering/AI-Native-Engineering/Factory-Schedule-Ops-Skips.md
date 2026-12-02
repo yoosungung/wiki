@@ -3,10 +3,25 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-02"
-last_updated: "2026-12-02"
+updated: "2026-12-03"
+last_updated: "2026-12-03"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-03-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-03-roadmap-sync-0000.md
+  - inbox/pm/2026-12-03-roadmap-sync-0600.md
+  - inbox/pm/2026-12-02-roadmap-sync-1200.md
+  - inbox/pm/2026-12-02-roadmap-sync-1800.md
+  - inbox/candidate/2026-12-03-issue-radar-today.md
+  - inbox/candidate/2026-12-03-publication-safety.md
+  - inbox/candidate/2026-12-02-people-ssot-curation-18h.md
+  - inbox/aura/2026-12-02-llm-gateway-exact-match-cache.md
+  - ticket:cffcda23-d80f-4351-89b3-ee572fe9b045
+  - ticket:034e851b-7423-4704-8b53-79d48e6c2eda
+  - ticket:80cc4f1f-b4ca-46ee-a752-e191651f50e8
+  - ticket:2e9f794e-d3a4-4050-9abc-34629df56a1c
+  - ticket:d1af0821-a7fe-4249-9fd2-28fd41c40cff
+  - ticket:1908f919-2230-478b-a383-90236df6178a
   - inbox/pm/2026-12-02-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-02-roadmap-sync-0000.md
   - inbox/pm/2026-12-02-roadmap-sync-0600.md
@@ -917,4 +932,21 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; Approval authorize/park/close-defer pending → no remount kickoff.
 - pm-checkpoint: FRESH <30m → silence; Approval-gated child empty tick not counted; board upsert does not reset silence clock.
+
+### UPD 2026-12-03 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-12-02-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`6e9cc41e`)
+- `inbox/candidate/2026-12-03-issue-radar-today.md` — items=6 · today.yaml `b88257cd…`
+- `inbox/candidate/2026-12-03-publication-safety.md` — PASS clean main `6e9cc41e` · no push/Hugo
+- `inbox/pm/2026-12-03-github-issue-check-empty-skip.md` — registry 8 · open=0 · empty skip; Cloudflare blocks python-urllib UA → curl+browser UA; Diagnosis 2× POST orphan → keep first Done · close second (create-once POST≤1) (`034e851b` / `ce7a6cda`)
+- `inbox/pm/2026-12-02-roadmap-sync-1200.md` / `…-1800.md` / `…-12-03-0000.md` / `…-12-03-0600.md` — **aura** M5 open×2 → created/reuse `1908f919` exact-match cache (`review` @pm) · `86f277dc` hard $ budget (backlog) · mile `e2df4d9a` done no demote · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` dedup · mile `ba31c9e8` stays done · crewrp/scanbooks no next ###
+- Aura M5 exact-match cache → [[wiki/Engineering/AI-Native-Engineering/Aura-M5-LLM-Gateway-Exact-Match-Cache.md]]
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip (Outcome Done); factory-mcp 부재 → session-cookie REST create-once (`ticket.id` · POST≤1); Cloudflare UA block → curl/browser-like UA; orphan second POST → close with pointer (never retry POST).
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; kickoff skipped while WIP dual-loop/`review`.
 

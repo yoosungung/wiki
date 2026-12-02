@@ -3,10 +3,14 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-02"
-last_updated: "2026-12-02"
+updated: "2026-12-03"
+last_updated: "2026-12-03"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-03-roadmap-sync-0600.md
+  - inbox/pm/2026-12-03-roadmap-sync-0000.md
+  - inbox/pm/2026-12-02-roadmap-sync-1800.md
+  - inbox/pm/2026-12-02-roadmap-sync-1200.md
   - inbox/pm/2026-12-02-roadmap-sync-0600.md
   - inbox/pm/2026-12-02-roadmap-sync-0000.md
   - inbox/pm/2026-12-01-roadmap-sync-1800.md
@@ -45,6 +49,9 @@ sources:
   - inbox/pm/2026-11-21-roadmap-sync-1200.md
   - inbox/pm/2026-11-21-roadmap-sync.md
   - inbox/pm/2026-11-20-roadmap-sync.md
+  - ticket:1908f919-2230-478b-a383-90236df6178a
+  - ticket:86f277dc-f360-4d42-91cc-1f8dab476431
+  - ticket:e2df4d9a-6355-4477-9b19-3565020b48f9
   - ticket:032e2d9a-4542-4f34-8915-6478266a42c1
   - ticket:b694c907-1663-4910-8087-4e25346fc200
   - ticket:ba31c9e8-b3a9-43a4-948a-fe02ded277e3
@@ -291,6 +298,13 @@ type: "wiki"
 - **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (no `\bM\d+`) → `no next ###` freeze; invent 금지. (aura also incomplete 0 on some ticks → same freeze.)
 - Sync never rewrites tenant ROADMAP; Approval authorize/park/close-defer pending → no remount. 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent (outcome `08cc233c` / `a03e55c7`).
+
+## Ops 2026-12-02···12-03
+
+- **aura** current=`## M5 — 엔터프라이즈 경화 (P2 잔여)`; open `- [ ]`×2 → created/reuse `1908f919` exact-match cache (kickoff → dual-loop → `review` @pm) · `86f277dc` hard $ budget (backlog); mile `e2df4d9a` board done → in_progress skipped (no demote); later ## (M6+) blocked; invent reopen 금지.
+- **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (S7-* / no `\bM\d+`) → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP; kickoff skipped while WIP dual-loop/`review`. 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent. Exact-match cache → [[wiki/Engineering/AI-Native-Engineering/Aura-M5-LLM-Gateway-Exact-Match-Cache.md]].
 
 ## 🔗 관련 문서
 

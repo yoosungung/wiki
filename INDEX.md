@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-02 | Root: wiki/
+[META] Updated: 2026-12-03 | Root: wiki/
 
 ## 📂 CATEGORIES_MOC
 - AGENTS: [[wiki/Agents/000_Agents-MOC.md]]
@@ -52,6 +52,17 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-03 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-02···12-03 ops drain append (github empty · radar/pub/people · roadmap aura M5 cache · create-once UA/orphan)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-02···12-03 ops (radar `b88257cd` · pub PASS `6e9cc41e` · people stub0)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-02···12-03 ops (aura M5 exact-match `review` · uni-semantic Phase4 dedup · crewrp/scanbooks no next ###)
+- [[wiki/Engineering/AI-Native-Engineering/Aura-M5-LLM-Gateway-Exact-Match-Cache.md]] — process-local TTL300 · NATS KV preferred · semantic Non-goal
+- [[wiki/Agents/Text-to-SQL/RubikSQL-HB-Knowledge-in-the-Loop.md]] — arXiv:2611.32772 HeavenBase knowledge-in-the-loop
+- Inbox drain: **9** (`status:inbox`) git rm — pm×5 · candidate×3 · aura×1
+- ALREADY_COVERED: LiteRT-LM **v0.20.0** · LightRAG stable **v1.5.8** · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음; new arXiv page RubikSQL-HB
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
 
 ### UPD 2026-12-02 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-01···12-02 ops drain append (github empty×8 · radar/pub/people · roadmap aura Function won't-do · checkpoint Approval)
