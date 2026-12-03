@@ -3,10 +3,16 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-03"
-last_updated: "2026-12-03"
+updated: "2026-12-04"
+last_updated: "2026-12-04"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-04-roadmap-sync-0600.md
+  - inbox/pm/2026-12-04-roadmap-sync-0000.md
+  - inbox/pm/2026-12-03-roadmap-sync-1800.md
+  - inbox/pm/2026-12-03-roadmap-sync-1200.md
+  - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
+  - ticket:cb907910-082a-4873-97e0-b02783ca20b0
   - inbox/pm/2026-12-03-roadmap-sync-0600.md
   - inbox/pm/2026-12-03-roadmap-sync-0000.md
   - inbox/pm/2026-12-02-roadmap-sync-1800.md
@@ -305,6 +311,13 @@ type: "wiki"
 - **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag — prefer ROADMAP `- [-]`).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (S7-* / no `\bM\d+`) → `no next ###` freeze; invent 금지.
 - Sync never rewrites tenant ROADMAP; kickoff skipped while WIP dual-loop/`review`. 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent. Exact-match cache → [[wiki/Engineering/AI-Native-Engineering/Aura-M5-LLM-Gateway-Exact-Match-Cache.md]].
+
+## Ops 2026-12-03···12-04
+
+- **aura** current=`## M5`; open `- [ ]`×2 → enqueue **403** (pm not project member on `4d6e26f6-…`); blocked → Approval hold on outcome `40baa8cc` (@eric.yoo / no remount). Prior M5 tickets `1908f919`/`86f277dc` remain; invent reopen 금지.
+- **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP; membership 403 ≠ invent. create-once reuse `40baa8cc` (orphan `192824e7` closed). 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent.
 
 ## 🔗 관련 문서
 

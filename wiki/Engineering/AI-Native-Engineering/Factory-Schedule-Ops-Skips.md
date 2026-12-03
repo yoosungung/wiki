@@ -3,10 +3,25 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-03"
-last_updated: "2026-12-03"
+updated: "2026-12-04"
+last_updated: "2026-12-04"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-04-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-04-roadmap-sync-0000.md
+  - inbox/pm/2026-12-04-roadmap-sync-0600.md
+  - inbox/pm/2026-12-03-roadmap-sync-1200.md
+  - inbox/pm/2026-12-03-roadmap-sync-1800.md
+  - inbox/pm/2026-12-04-issue-radar-today-intent-pass.md
+  - inbox/candidate/2026-12-04-issue-radar-today.md
+  - inbox/candidate/2026-12-04-publication-safety.md
+  - inbox/candidate/2026-12-03-people-ssot-curation-18h.md
+  - ticket:f3e0d3ad-a281-494e-b126-5c83910cb995
+  - ticket:7eca51c9-c89d-4987-9255-9f3bce80b033
+  - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
+  - ticket:d31abe5a-94e9-4c12-bcfd-4519f8796a16
+  - ticket:565f13ef-f20c-4a64-a2ad-b990e259c081
+  - ticket:08c42467-77b8-4dcc-9ad6-815a3e4f62c3
   - inbox/pm/2026-12-03-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-03-roadmap-sync-0000.md
   - inbox/pm/2026-12-03-roadmap-sync-0600.md
@@ -949,4 +964,22 @@ Durable rules reaffirmed:
 - people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; kickoff skipped while WIP dual-loop/`review`.
+
+### UPD 2026-12-04 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-12-03-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`b88257cd`)
+- `inbox/candidate/2026-12-04-issue-radar-today.md` — items=10 · today.yaml `20a0c590…` · `generated_at` 2026-12-03T23:01:01Z
+- `inbox/candidate/2026-12-04-publication-safety.md` — PASS clean main `b88257cd` · no push/Hugo
+- `inbox/pm/2026-12-04-issue-radar-today-intent-pass.md` — Intent pass · SHA 일치 (`d31abe5a`)
+- `inbox/pm/2026-12-04-github-issue-check-empty-skip.md` — registry 8 · open=0 · skipped=8 · create-once REST (`7eca51c9`); CF UA → curl+browser
+- `inbox/pm/2026-12-03-roadmap-sync-1200.md` / `…-1800.md` / `…-12-04-0000.md` / `…-12-04-0600.md` — **aura** M5 open×2 → enqueue **403** (pm not member on `4d6e26f6…`) · Approval hold outcome `40baa8cc` (@eric.yoo) · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` dedup · mile `ba31c9e8` stays done · crewrp/scanbooks no next ###
+- create-once: roadmap outcome reuse `40baa8cc`; duplicate orphan `192824e7` closed
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip (Outcome Done); factory-mcp 부재 → session-cookie REST create-once (`ticket.id` · POST≤1); Cloudflare UA block → curl/browser-like UA.
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; **pm membership 403 → enqueue blocked** (escalate human; no remount spam).
 

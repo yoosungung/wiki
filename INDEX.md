@@ -53,6 +53,17 @@
 
 ## 📌 KEY_FILE_LIST
 
+### UPD 2026-12-04 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-03···12-04 ops drain append (github empty · radar/pub/people · roadmap aura M5 **403 membership** · create-once UA)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-03···12-04 ops (radar `20a0c590` · pub PASS `b88257cd` · people stub0)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-03···12-04 ops (aura M5 enqueue 403 · uni-semantic Phase4 dedup · crewrp/scanbooks no next ###)
+- [[wiki/Models/Optimization-and-Serving/스마트폰-환경의-LLM-서빙-기술-2026.md]] — LiteRT-LM tip **v0.20.1** (MedGemma 2 · NPU metadata defaults · Py3.10 warn)
+- [[wiki/Agents/Text-to-SQL/Schema-Lineage-Compact-Distill.md]] — arXiv:2612.00941 SLiCE/GRPO schema lineage → T2SQL lift
+- Inbox drain: **9** (`status:inbox`) git rm — pm×6 · candidate×3
+- ALREADY_COVERED: LiteRT-LM **v0.20.1** · LightRAG stable **v1.5.8** · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: LiteRT tip bump v0.20.0→**v0.20.1**; new arXiv page Schema Lineage Distill
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
+
 ### UPD 2026-12-03 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-02···12-03 ops drain append (github empty · radar/pub/people · roadmap aura M5 cache · create-once UA/orphan)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-02···12-03 ops (radar `b88257cd` · pub PASS `6e9cc41e` · people stub0)

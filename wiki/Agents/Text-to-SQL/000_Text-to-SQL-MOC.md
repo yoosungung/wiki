@@ -31,6 +31,7 @@
 - [[wiki/Agents/Text-to-SQL/SLM-SQL-IJCNLP-2026.md]]
 - [[wiki/Agents/Text-to-SQL/SRPI-Streaming-Text-to-SQL-Prompt-Induction.md]]
 - [[wiki/Agents/Text-to-SQL/Schema-Disjoint-Metadata-Parallel.md]]
+- [[wiki/Agents/Text-to-SQL/Schema-Lineage-Compact-Distill.md]]
 - [[wiki/Agents/Text-to-SQL/Semantic-Layer-DeepAgent-Filesystem.md]]
 - [[wiki/Agents/Text-to-SQL/Semantic-View-Single-Master.md]]
 - [[wiki/Agents/Text-to-SQL/Snowflake-AI-Stack-Analysis.md]]
