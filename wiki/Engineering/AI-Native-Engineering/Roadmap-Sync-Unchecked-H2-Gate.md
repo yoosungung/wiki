@@ -3,16 +3,21 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-04"
-last_updated: "2026-12-04"
+updated: "2026-12-05"
+last_updated: "2026-12-05"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-05-roadmap-sync-0600.md
+  - inbox/pm/2026-12-05-roadmap-sync-0000.md
+  - inbox/pm/2026-12-04-roadmap-sync-1800.md
+  - inbox/pm/2026-12-04-roadmap-sync-1200.md
+  - evidence:factory.askwho.net-NXDOMAIN
+  - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
+  - ticket:cb907910-082a-4873-97e0-b02783ca20b0
   - inbox/pm/2026-12-04-roadmap-sync-0600.md
   - inbox/pm/2026-12-04-roadmap-sync-0000.md
   - inbox/pm/2026-12-03-roadmap-sync-1800.md
   - inbox/pm/2026-12-03-roadmap-sync-1200.md
-  - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
-  - ticket:cb907910-082a-4873-97e0-b02783ca20b0
   - inbox/pm/2026-12-03-roadmap-sync-0600.md
   - inbox/pm/2026-12-03-roadmap-sync-0000.md
   - inbox/pm/2026-12-02-roadmap-sync-1800.md
@@ -318,6 +323,13 @@ type: "wiki"
 - **uni-semantic** current=`## Phase 4`; open MCP `- [ ]` but marker on cancelled/done `d15d16f2` → dedup `created=0`; milestone `ba31c9e8` stays done (doc lag).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail → `no next ###` freeze; invent 금지.
 - Sync never rewrites tenant ROADMAP; membership 403 ≠ invent. create-once reuse `40baa8cc` (orphan `192824e7` closed). 12:00 / 18:00 / 00:00 / 06:00 KST re-runs idempotent.
+
+## Ops 2026-12-04···12-05
+
+- **aura** would-be current=`## M5`; open `- [ ]`×2. 12-04: enqueue still **403** membership. 12-05: `factory.askwho.net` **NXDOMAIN** → REST/mcp unreachable → ticket create/dedup/`add_comment` 불가; enqueue **0** (no invent).
+- **uni-semantic** would-be current=`## Phase 4`; open MCP `- [ ]` + cancelled/done marker `d15d16f2` → expected dedup; mile `ba31c9e8` stays done (doc lag).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP. Platform DNS blocker → Outcome seal deferred (`@eric` CF custom-domain). 12:00 / 18:00 / 00:00 / 06:00 KST re-runs remain idempotent when API returns.
 
 ## 🔗 관련 문서
 
