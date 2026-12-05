@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-05 | Root: wiki/
+[META] Updated: 2026-12-06 | Root: wiki/
 
 ## 📂 CATEGORIES_MOC
 - AGENTS: [[wiki/Agents/000_Agents-MOC.md]]
@@ -52,6 +52,16 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-06 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-05···12-06 ops drain append (github empty + **factory NXDOMAIN** · radar/pub/people · roadmap API-down)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-05···12-06 ops (radar `b6f57eb4` · pub PASS `7dccb769` · people stub0)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-05···12-06 ops (factory NXDOMAIN · aura M5 would-be open×2 no enqueue · uni-semantic Phase4 dedup · crewrp/scanbooks no next ###)
+- [[wiki/Agents/Text-to-SQL/FlexSQL-Flexible-Exploration-Execution.md]] — arXiv:2605.02815 flexible exploration+execution (Spider2-Snow 65.4%)
+- Inbox drain: **8** (`status:inbox`) git rm — pm×5 · candidate×3
+- ALREADY_COVERED: LiteRT-LM **v0.20.1** · LightRAG stable **v1.5.8** · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음; new arXiv page FlexSQL; **factory.askwho.net NXDOMAIN** → Outcome create-once 불가 (POST 재시도 금지)
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
 
 ### UPD 2026-12-05 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-04···12-05 ops drain append (github empty + **factory NXDOMAIN** · radar/pub/people · roadmap API-down)

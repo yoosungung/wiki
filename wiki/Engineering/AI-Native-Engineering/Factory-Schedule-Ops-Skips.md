@@ -3,10 +3,19 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-05"
-last_updated: "2026-12-05"
+updated: "2026-12-06"
+last_updated: "2026-12-06"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-06-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-06-roadmap-sync-0000.md
+  - inbox/pm/2026-12-06-roadmap-sync-0600.md
+  - inbox/pm/2026-12-05-roadmap-sync-1200.md
+  - inbox/pm/2026-12-05-roadmap-sync-1800.md
+  - inbox/candidate/2026-12-06-issue-radar-today.md
+  - inbox/candidate/2026-12-06-publication-safety.md
+  - inbox/candidate/2026-12-05-people-ssot-curation-18h.md
+  - evidence:factory.askwho.net-NXDOMAIN
   - inbox/pm/2026-12-05-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-05-roadmap-sync-0000.md
   - inbox/pm/2026-12-05-roadmap-sync-0600.md
@@ -15,7 +24,6 @@ sources:
   - inbox/candidate/2026-12-05-issue-radar-today.md
   - inbox/candidate/2026-12-05-publication-safety.md
   - inbox/candidate/2026-12-04-people-ssot-curation-18h.md
-  - evidence:factory.askwho.net-NXDOMAIN
   - ticket:f3e0d3ad-a281-494e-b126-5c83910cb995
   - ticket:7eca51c9-c89d-4987-9255-9f3bce80b033
   - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
@@ -1003,6 +1011,23 @@ Ops / schedule evidence folded (no new durable rule beyond existing pages):
 - `inbox/pm/2026-12-05-github-issue-check-empty-skip.md` — registry 8 · open=0 · empty skip; Outcome create-once 실패 (`factory.askwho.net` **NXDOMAIN**); POST 재시도·orphan 금지
 - `inbox/pm/2026-12-04-roadmap-sync-1200.md` / `…-1800.md` / `…-12-05-0000.md` / `…-12-05-0600.md` — **aura** M5 would-be open×2; 12-04 ticks still **403** membership; 12-05 ticks **API down** (NXDOMAIN) → enqueue 0 · uni-semantic Phase4 MCP open + done/cancelled `d15d16f2` expected dedup · mile `ba31c9e8` stays done · crewrp/scanbooks no next ###
 - Platform blocker: CF authoritative + 1.1.1.1 **NXDOMAIN** for `factory.askwho.net` — factory-mcp 부재 + REST 불가 → `@eric` custom-domain restore (`deploy/SETUP.md`)
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; factory-mcp 부재 → REST create-once (`ticket.id` · POST≤1); **host NXDOMAIN → Outcome 봉인 불가, POST 재시도 금지**.
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo (ticket evidence optional when API down — record in wiki).
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; membership 403 / API-down → enqueue blocked (escalate human; no remount spam).
+
+### UPD 2026-12-06 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-12-05-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`7dccb769`) · **ticket IO blocked** (factory NXDOMAIN)
+- `inbox/candidate/2026-12-06-issue-radar-today.md` — items=10 · today.yaml `b6f57eb4…` · `generated_at` 2026-12-05T23:01:12Z · empty-overwrite 미발동 · **ticket IO blocked**
+- `inbox/candidate/2026-12-06-publication-safety.md` — PASS clean main `7dccb769` · no push/Hugo · **ticket IO blocked**
+- `inbox/pm/2026-12-06-github-issue-check-empty-skip.md` — registry 8 · open=0 · empty skip; Outcome create-once 봉인 (`factory.askwho.net` **NXDOMAIN**); POST 재시도·orphan 금지
+- `inbox/pm/2026-12-05-roadmap-sync-1200.md` / `…-1800.md` / `…-12-06-0000.md` / `…-12-06-0600.md` — **aura** M5 would-be open×2 · uni-semantic Phase4 MCP expected dedup · crewrp/scanbooks no next ### · **API down** → enqueue 0
+- Platform blocker: CF authoritative + public resolvers **NXDOMAIN** for `factory.askwho.net` — factory-mcp 부재 + REST 불가 → `@eric` custom-domain restore (`deploy/SETUP.md`)
 
 Durable rules reaffirmed:
 - github-issue-check open=0 → explicit empty skip; factory-mcp 부재 → REST create-once (`ticket.id` · POST≤1); **host NXDOMAIN → Outcome 봉인 불가, POST 재시도 금지**.
