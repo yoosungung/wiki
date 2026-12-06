@@ -55,3 +55,9 @@ updated: "2026-09-15"
 - **Configuration storage** 신설 (`LIGHTRAG_CONFIG_STORAGE`): workspace별 embedding baseline 기록 — **기존 workspace에서 임베딩 모델 변경 시 기동 거부**.
 - Redis KV는 config storage 비허용 → Redis 배포는 JsonKV 기본 + startup warning.
 - 릴리스: https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8
+
+## 5b. Watch: v1.5.9rc1 (2026-12-06)
+
+- RC only — **stable tip still v1.5.8**. Prod upgrade 금지; copy data에서만 시험.
+- Highlights: `lightrag` / `lightrag-cli` REST client · embedding tokenizer=`EMBEDDING_TOKENIZER` · `POSTGRES_AUTO_MIGRATE=false` DML-only.
+- 릴리스: https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1

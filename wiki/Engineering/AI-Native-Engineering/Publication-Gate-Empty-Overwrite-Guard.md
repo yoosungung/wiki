@@ -3,14 +3,18 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-06"
-last_updated: "2026-12-06"
+updated: "2026-12-07"
+last_updated: "2026-12-07"
 review_after: "2026-12-21"
 sources:
+  - inbox/candidate/2026-12-07-issue-radar-today.md
+  - inbox/candidate/2026-12-07-publication-safety.md
+  - inbox/candidate/2026-12-06-people-ssot-curation-18h.md
+  - evidence:factory.askwho.net-NXDOMAIN
+  - sha:8d0e7598a16e4dae3b2f87732b2c0abd60677f3c
   - inbox/candidate/2026-12-06-issue-radar-today.md
   - inbox/candidate/2026-12-06-publication-safety.md
   - inbox/candidate/2026-12-05-people-ssot-curation-18h.md
-  - evidence:factory.askwho.net-NXDOMAIN
   - inbox/candidate/2026-12-05-issue-radar-today.md
   - inbox/candidate/2026-12-05-publication-safety.md
   - inbox/candidate/2026-12-04-people-ssot-curation-18h.md
@@ -496,4 +500,10 @@ python agent/publication_gate.py --base origin/main
 - publication-safety 2026-12-06: exit 0 PASS; clean-main HEAD=`7dccb769`==origin/main → Done without push/Hugo; **Outcome ticket blocked** (`factory.askwho.net` NXDOMAIN).
 - issue-radar-today 2026-12-06: items=**10**; `wiki/data/today.yaml` only SHA `b6f57eb4…`; `generated_at` 2026-12-05T23:01:12Z; empty-overwrite 미발동; ticket IO blocked (NXDOMAIN).
 - people-ssot 2026-12-05 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op; ticket IO blocked (NXDOMAIN).
+
+## Ops 2026-12-06···12-07
+
+- publication-safety 2026-12-07: exit 0 PASS; clean-main HEAD=`b6f57eb4`==origin/main → Done without push/Hugo; **Outcome ticket blocked** (`factory.askwho.net` NXDOMAIN).
+- issue-radar-today 2026-12-07: items=**9**; `wiki/data/today.yaml` only SHA `8d0e7598…`; `generated_at` 2026-12-06T23:01:05Z; empty-overwrite 미발동; ticket IO blocked (NXDOMAIN).
+- people-ssot 2026-12-06 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op (`b6f57eb4`); ticket IO blocked (NXDOMAIN).
 

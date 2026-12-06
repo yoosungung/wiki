@@ -3,10 +3,20 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-06"
-last_updated: "2026-12-06"
+updated: "2026-12-07"
+last_updated: "2026-12-07"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-07-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-07-roadmap-sync-0000.md
+  - inbox/pm/2026-12-07-roadmap-sync-0600.md
+  - inbox/pm/2026-12-06-roadmap-sync-1200.md
+  - inbox/pm/2026-12-06-roadmap-sync-1800.md
+  - inbox/candidate/2026-12-07-issue-radar-today.md
+  - inbox/candidate/2026-12-07-publication-safety.md
+  - inbox/candidate/2026-12-06-people-ssot-curation-18h.md
+  - inbox/rhwp_batch/2026-12-07-rhwp-upstream-v0.9.2-vendor-nest.md
+  - evidence:factory.askwho.net-NXDOMAIN
   - inbox/pm/2026-12-06-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-06-roadmap-sync-0000.md
   - inbox/pm/2026-12-06-roadmap-sync-0600.md
@@ -15,7 +25,13 @@ sources:
   - inbox/candidate/2026-12-06-issue-radar-today.md
   - inbox/candidate/2026-12-06-publication-safety.md
   - inbox/candidate/2026-12-05-people-ssot-curation-18h.md
-  - evidence:factory.askwho.net-NXDOMAIN
+  - ticket:f3e0d3ad-a281-494e-b126-5c83910cb995
+  - ticket:7eca51c9-c89d-4987-9255-9f3bce80b033
+  - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
+  - ticket:d31abe5a-94e9-4c12-bcfd-4519f8796a16
+  - ticket:565f13ef-f20c-4a64-a2ad-b990e259c081
+  - ticket:08c42467-77b8-4dcc-9ad6-815a3e4f62c3
+  - ticket:9b028fd3-a3f0-46d6-80f8-a5eeade141a2
   - inbox/pm/2026-12-05-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-05-roadmap-sync-0000.md
   - inbox/pm/2026-12-05-roadmap-sync-0600.md
@@ -24,13 +40,6 @@ sources:
   - inbox/candidate/2026-12-05-issue-radar-today.md
   - inbox/candidate/2026-12-05-publication-safety.md
   - inbox/candidate/2026-12-04-people-ssot-curation-18h.md
-  - ticket:f3e0d3ad-a281-494e-b126-5c83910cb995
-  - ticket:7eca51c9-c89d-4987-9255-9f3bce80b033
-  - ticket:40baa8cc-efd9-41fc-9eab-90b1a5564930
-  - ticket:d31abe5a-94e9-4c12-bcfd-4519f8796a16
-  - ticket:565f13ef-f20c-4a64-a2ad-b990e259c081
-  - ticket:08c42467-77b8-4dcc-9ad6-815a3e4f62c3
-  - ticket:9b028fd3-a3f0-46d6-80f8-a5eeade141a2
   - inbox/pm/2026-12-04-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-04-roadmap-sync-0000.md
   - inbox/pm/2026-12-04-roadmap-sync-0600.md
@@ -1027,6 +1036,24 @@ Ops / schedule evidence folded (no new durable rule beyond existing pages):
 - `inbox/candidate/2026-12-06-publication-safety.md` — PASS clean main `7dccb769` · no push/Hugo · **ticket IO blocked**
 - `inbox/pm/2026-12-06-github-issue-check-empty-skip.md` — registry 8 · open=0 · empty skip; Outcome create-once 봉인 (`factory.askwho.net` **NXDOMAIN**); POST 재시도·orphan 금지
 - `inbox/pm/2026-12-05-roadmap-sync-1200.md` / `…-1800.md` / `…-12-06-0000.md` / `…-12-06-0600.md` — **aura** M5 would-be open×2 · uni-semantic Phase4 MCP expected dedup · crewrp/scanbooks no next ### · **API down** → enqueue 0
+- Platform blocker: CF authoritative + public resolvers **NXDOMAIN** for `factory.askwho.net` — factory-mcp 부재 + REST 불가 → `@eric` custom-domain restore (`deploy/SETUP.md`)
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; factory-mcp 부재 → REST create-once (`ticket.id` · POST≤1); **host NXDOMAIN → Outcome 봉인 불가, POST 재시도 금지**.
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo (ticket evidence optional when API down — record in wiki).
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; membership 403 / API-down → enqueue blocked (escalate human; no remount spam).
+
+### UPD 2026-12-07 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/candidate/2026-12-06-people-ssot-curation-18h.md` — stub→curated 0 · residual stub 39 · clean no-op (`b6f57eb4`) · **ticket IO blocked** (factory NXDOMAIN)
+- `inbox/candidate/2026-12-07-issue-radar-today.md` — items=9 · today.yaml `8d0e7598…` · `generated_at` 2026-12-06T23:01:05Z · empty-overwrite 미발동 · **ticket IO blocked**
+- `inbox/candidate/2026-12-07-publication-safety.md` — PASS clean main `b6f57eb4` · no push/Hugo · **ticket IO blocked**
+- `inbox/pm/2026-12-07-github-issue-check-empty-skip.md` — registry 8 · open=0 · empty skip; Outcome create-once 봉인 (`factory.askwho.net` **NXDOMAIN**); POST 재시도·orphan 금지
+- `inbox/pm/2026-12-06-roadmap-sync-1200.md` / `…-1800.md` / `…-12-07-0000.md` / `…-12-07-0600.md` — **aura** M5 would-be open×2 · uni-semantic Phase4 MCP expected dedup · crewrp/scanbooks no next ### · **API down** → enqueue 0
+- `inbox/rhwp_batch/2026-12-07-rhwp-upstream-v0.9.2-vendor-nest.md` → [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.2-Upstream-Vendor.md]] (PR #10 · gate 20 passed · tag after merge)
 - Platform blocker: CF authoritative + public resolvers **NXDOMAIN** for `factory.askwho.net` — factory-mcp 부재 + REST 불가 → `@eric` custom-domain restore (`deploy/SETUP.md`)
 
 Durable rules reaffirmed:

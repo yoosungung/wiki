@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-06 | Root: wiki/
+[META] Updated: 2026-12-07 | Root: wiki/
 
 ## 📂 CATEGORIES_MOC
 - AGENTS: [[wiki/Agents/000_Agents-MOC.md]]
@@ -52,6 +52,18 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-07 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-06···12-07 ops drain append (github empty + **factory NXDOMAIN** · radar/pub/people · roadmap API-down · rhwp v0.9.2)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-06···12-07 ops (radar `8d0e7598` · pub PASS `b6f57eb4` · people stub0)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-06···12-07 ops (factory NXDOMAIN · aura M5 would-be open×2 no enqueue · uni-semantic Phase4 dedup · crewrp/scanbooks no next ###)
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.2-Upstream-Vendor.md]] — upstream v0.9.2 vendor nest · PR #10 · gate 20 passed
+- [[wiki/Agents/Text-to-SQL/DecoSearch-Complexity-Aware-Routing.md]] — arXiv:2606.17821 complexity-aware routing + DAG repair (BIRD 70.53% / Spider 88.31%)
+- [[wiki/RAG/LightRAG-Summary-2026.md]] — watch **v1.5.9rc1** (stable tip still **v1.5.8**)
+- Inbox drain: **9** (`status:inbox`) git rm — pm×5 · candidate×3 · rhwp_batch×1
+- ALREADY_COVERED: LiteRT-LM **v0.20.1** · LightRAG stable **v1.5.8** (rc `v1.5.9rc1`) · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: stable tip bump 없음; new arXiv page DecoSearch; LightRAG RC note; **factory.askwho.net NXDOMAIN** → Outcome create-once 불가 (POST 재시도 금지)
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
 
 ### UPD 2026-12-06 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-05···12-06 ops drain append (github empty + **factory NXDOMAIN** · radar/pub/people · roadmap API-down)

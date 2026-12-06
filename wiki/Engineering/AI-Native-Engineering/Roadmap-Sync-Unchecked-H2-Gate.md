@@ -3,15 +3,19 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-06"
-last_updated: "2026-12-06"
+updated: "2026-12-07"
+last_updated: "2026-12-07"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-07-roadmap-sync-0600.md
+  - inbox/pm/2026-12-07-roadmap-sync-0000.md
+  - inbox/pm/2026-12-06-roadmap-sync-1800.md
+  - inbox/pm/2026-12-06-roadmap-sync-1200.md
+  - evidence:factory.askwho.net-NXDOMAIN
   - inbox/pm/2026-12-06-roadmap-sync-0600.md
   - inbox/pm/2026-12-06-roadmap-sync-0000.md
   - inbox/pm/2026-12-05-roadmap-sync-1800.md
   - inbox/pm/2026-12-05-roadmap-sync-1200.md
-  - evidence:factory.askwho.net-NXDOMAIN
   - inbox/pm/2026-12-05-roadmap-sync-0600.md
   - inbox/pm/2026-12-05-roadmap-sync-0000.md
   - inbox/pm/2026-12-04-roadmap-sync-1800.md
@@ -341,6 +345,13 @@ type: "wiki"
 - **uni-semantic** would-be current=`## Phase 4`; open MCP `- [ ]` + cancelled/done marker `d15d16f2` → expected dedup; mile `ba31c9e8` stays done (doc lag).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (`S7-*` no `\bM\d+` / no `###`) → `no next ###` freeze; invent 금지.
 - Sync never rewrites tenant ROADMAP. `factory.askwho.net` **NXDOMAIN** persists → Outcome seal deferred (`@eric` CF custom-domain). 12:00 / 18:00 / 00:00 / 06:00 KST re-runs remain idempotent when API returns.
+
+## Ops 2026-12-06···12-07
+
+- **aura** would-be current=`## M5 — 엔터프라이즈 경화 (P2 잔여)`; open `- [ ]`×2 (LLM Gateway exact-match cache · tenant hard $ budget). Prior markers/`1908f919`/`86f277dc` — API down → enqueue **0** (no invent; no remount).
+- **uni-semantic** would-be current=`## Phase 4`; open MCP `- [ ]` + marker `<!-- roadmap:uni-semantic:… -->` → expected dedup `created=0`; mile `ba31c9e8` stays done (doc lag).
+- **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (`S7-*` no `\bM\d+` / no `###`) → `no next ###` freeze; invent 금지.
+- Sync never rewrites tenant ROADMAP. `factory.askwho.net` **NXDOMAIN** persists → Outcome seal deferred (`@eric` CF custom-domain / `deploy/SETUP.md`). 12:00 / 18:00 / 00:00 / 06:00 KST re-runs remain idempotent when API returns.
 
 ## 🔗 관련 문서
 
