@@ -133,6 +133,7 @@
 - [[wiki/Engineering/AI-Native-Engineering/Mm-Macmini-Server-Deploy.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Sql-Mcp-Lane-Mm-Gap.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Scanbooks-M3-Pipeline-Ort-Temp-Smoke.md]]
+- [[wiki/Engineering/AI-Native-Engineering/Aura-Ghcr-Tenant-Cd-Host-Cutover.md]] — host `apply-ghcr-pin` · no Actions kubeconfig
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M0-Runtime-Nats-Keda-Fission.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Consolidate-Promotion.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Aura-M4-Memory-Graph-Write.md]]

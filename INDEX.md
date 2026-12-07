@@ -1,6 +1,7 @@
 # KM_INDEX_AGENT_v1
 [META] Updated: 2026-12-07 | Root: wiki/
 
+
 ## 📂 CATEGORIES_MOC
 - AGENTS: [[wiki/Agents/000_Agents-MOC.md]]
 - MODELS: [[wiki/Models/000_Models-MOC.md]]
@@ -52,6 +53,9 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-07 (km catch-up promote)
+- [[wiki/Engineering/AI-Native-Engineering/Aura-Ghcr-Tenant-Cd-Host-Cutover.md]] — aura tenant_cd = `driver: host` + `apply-ghcr-pin.sh`; no `AURA_KUBECONFIG`/Actions apply (ticket a234c488; prior `wiki/aura/…` cite was phantom)
 
 ### UPD 2026-12-07 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-06···12-07 ops drain append (github empty + **factory NXDOMAIN** · radar/pub/people · roadmap API-down · rhwp v0.9.2)
