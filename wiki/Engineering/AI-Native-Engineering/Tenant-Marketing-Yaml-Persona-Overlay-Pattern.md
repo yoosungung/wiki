@@ -1,10 +1,11 @@
 ---
+
 id: tenant-marketing-yaml-persona-overlay-pattern
 title: "테넌트 marketing.yaml How/What 분리 및 마케팅 멘션 페르소나 오버레이 패턴"
 status: canonical
 owner: km
-updated: "2026-12-01"
-last_updated: "2026-12-01"
+updated: "2026-12-09"
+last_updated: "2026-12-09"
 review_after: "2027-02-17"
 sources:
   - inbox/mm/2026-11-30-mm-topic-radar.md
@@ -28,6 +29,10 @@ sources:
   - ticket:10f46195-065c-4646-9eb6-be985ae784c0
   - ticket:4004190c-c649-48dd-957d-548aae12bb69
   - ticket:38cef2e7-441a-42ca-8e89-66597bc22c95
+  - inbox/mm/2026-12-07-mm-topic-radar.md
+  - evidence:factory.askwho.net-NXDOMAIN
+  - https://news.hada.io/topic?id=38504
+  - https://dev.to/ygilany/askdb-ai-written-sql-and-charts-without-ai-seeing-your-data-2jdm
 tags: ["Engineering", "AI-Native", "Persona", "Factory", "Marketing", "Skip"]
 type: "wiki"
 ---
@@ -99,6 +104,15 @@ macmini seed: [[wiki/Engineering/AI-Native-Engineering/Mm-Macmini-Server-Deploy.
 - Fresh themes: okky hwpdrawer/hwpx-precheck · OpenDocKit · Text-to-SQL validation/SchemaGate/Truejoin (draft-only).
 - PM HITL intake: OpenDocKit (`5cffd6de`) · velog Text-to-SQL LangGraph (`48de9fd7`) → `waiting_for_approval` · `@eric.yoo` post|skip; **no external posts**.
 - Outcome Done create-once `dd060b3f`.
+
+
+
+## Ops 2026-12-07 (mm-topic-radar)
+
+- Ran weekly radar: `rhwp_batch` 2 + `sql-mcp` 4 new candidates with HITL drafts (On문서 HWPX MCP · kordoc · AskDB · Athena 가드 · QueryWeaver · sqlize MCP).
+- Skipped **6** repos missing `.factory/marketing.yaml` (aura also unrelated-histories on ff-only) → skip ≠ fail.
+- Dedupe: OpenDocKit / schemagate / aiyg-291 prior markers.
+- **External posts: 0**. factory write / Outcome create blocked (`factory.askwho.net` NXDOMAIN) — drafts staged in inbox only; POST 재시도 금지.
 
 ## 🔗 관련 문서
 

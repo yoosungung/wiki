@@ -1,10 +1,11 @@
 ---
+
 id: uni-semantic-phase4-emitter
 title: "uni-semantic Phase 4: Emitter + slg CLI (MCP cancelled)"
 status: canonical
 owner: km
-updated: "2026-11-15"
-last_updated: "2026-11-15"
+updated: "2026-12-09"
+last_updated: "2026-12-09"
 review_after: "2027-02-14"
 sources:
   - inbox/uni-semantic/2026-11-14-slg-cli-convert-schema-diff.md
@@ -29,6 +30,10 @@ sources:
   - ticket:9abce257
   - https://docs.getdbt.com/docs/build/semantic-models
   - https://docs.cube.dev/docs/data-modeling/concepts/syntax
+  - inbox/uni-semantic/2026-12-08-ir-mcp-sql-mcp-emit.md
+  - ticket:17a0fce7-385f-44ae-ac3b-c1804308c937
+  - ticket:566c422f-428e-457d-8f96-777993a0a35e
+  - https://github.com/yoosungung/uni-semantic/pull/19
 tags: ["Engineering", "uni-semantic", "Phase4", "Emitter", "dbt", "Cube"]
 type: wiki
 ---
@@ -77,6 +82,16 @@ Parent milestone `ba31c9e8` — ROADMAP `## Phase 4 — 에코시스템 · MCP �
 
 - Emitter + MCP(cancelled) + slg all sealed on board; milestone `ba31c9e8` closeout는 별도(waiting_for_approval 유지·미강등 가능).
 
+
+
+
+## IR→sql-mcp emit adapter (Intent pass · PR #19)
+
+- Crate `uni_semantic_mcp`: `emit_sql_mcp_documents` / `emit_sql_mcp_ndjson` — **emit-only** (not a sql-mcp server).
+- Strip IR-only keys for sql-mcp `additionalProperties:false`: `role_playing`, `snowflake_path`, `unresolved`.
+- Keep `cube.hierarchies` (sql-mcp adopt). Lookup: emit JSON → sql-mcp `POST /api/meta` → MCP `list_tables`/`describe_table`.
+- Evidence: `cargo test -p uni_semantic_mcp` 6 passed; full `cargo test` green. Ticket `17a0fce7` done; mile `566c422f` done.
+- ROADMAP Phase 4 incomplete `- [ ]` → **0** after this slice; roadmap-sync pass-gate / `no next ###`.
 
 ## 관련
 

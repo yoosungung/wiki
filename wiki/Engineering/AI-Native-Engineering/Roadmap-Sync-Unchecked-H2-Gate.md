@@ -1,10 +1,11 @@
 ---
+
 id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-07"
-last_updated: "2026-12-07"
+updated: "2026-12-09"
+last_updated: "2026-12-09"
 review_after: "2027-02-19"
 sources:
   - inbox/pm/2026-12-07-roadmap-sync-0600.md
@@ -161,6 +162,16 @@ sources:
   - ticket:17c772a6-69b8-44e7-9e54-d204197d4d29
   - ticket:4e06191b-e1c9-4a8d-8020-770c51f4fb04
   - ticket:a2fa7813-38e6-41a2-8b4b-8c26dcc06694
+  - inbox/pm/2026-12-09-roadmap-sync-0600.md
+  - inbox/pm/2026-12-09-roadmap-sync-0000.md
+  - inbox/pm/2026-12-08-roadmap-sync-1800.md
+  - inbox/pm/2026-12-08-roadmap-sync-1200.md
+  - inbox/pm/2026-12-08-roadmap-sync-0600.md
+  - inbox/pm/2026-12-08-roadmap-sync-0000.md
+  - inbox/pm/2026-12-07-roadmap-sync-1800.md
+  - inbox/pm/2026-12-07-roadmap-sync-1200.md
+  - ticket:566c422f-428e-457d-8f96-777993a0a35e
+  - ticket:17a0fce7-385f-44ae-ac3b-c1804308c937
 tags: ["Engineering", "AI-Native", "Roadmap", "Leantime", "Sync"]
 type: "wiki"
 ---
@@ -352,6 +363,14 @@ type: "wiki"
 - **uni-semantic** would-be current=`## Phase 4`; open MCP `- [ ]` + marker `<!-- roadmap:uni-semantic:… -->` → expected dedup `created=0`; mile `ba31c9e8` stays done (doc lag).
 - **crewrp / scanbooks**: incomplete `##` 0 → pass-gate; Next `###` resolve fail (`S7-*` no `\bM\d+` / no `###`) → `no next ###` freeze; invent 금지.
 - Sync never rewrites tenant ROADMAP. `factory.askwho.net` **NXDOMAIN** persists → Outcome seal deferred (`@eric` CF custom-domain / `deploy/SETUP.md`). 12:00 / 18:00 / 00:00 / 06:00 KST re-runs remain idempotent when API returns.
+
+
+## Ops 2026-12-07···09
+
+- **2026-12-07** (registry 4; `factory.askwho.net` **NXDOMAIN**): aura M5 would-be open×2 no enqueue; uni-semantic Phase4 MCP open → expected dedup; crewrp/scanbooks `no next ###`. Enqueue **0**.
+- **2026-12-08 00:00**: registry 3 (crewrp/uni-semantic/scanbooks). uni-semantic Phase4 open MCP `- [ ]` → mile `566c422f` + child `17a0fce7` (`ir-mcp-sql-mcp-nl2sql-single-schema`) kickoff. crewrp/scanbooks `no next ###`.
+- **2026-12-08 06:00···18:00 / 2026-12-09 00:00···06:00**: uni-semantic Phase4 incomplete=`0` (all `[x]` incl. emit adapter) → pass-gate; Next `###` 없음 → `no next ###`. Existing `566c422f`/`17a0fce7` already `done` (marker dedup). crewrp/scanbooks unchanged freeze.
+- Sync never rewrites tenant ROADMAP. Ticketless schedule → orphan Outcome 금지. factory-mcp 부재 → REST `factory.didim.app` when host resolves.
 
 ## 🔗 관련 문서
 

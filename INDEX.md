@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-07 | Root: wiki/
+[META] Updated: 2026-12-09 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,18 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-09 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-07···12-09 ops drain (github empty · radar/pub/people · mm drafts · **factory.didim.app REST OK**)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-07···12-09 ops (radar `b07a744b`/`0718a7a8` · pub PASS · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-07···12-09 ops (askwho NXDOMAIN → uni-semantic emit kickoff `17a0fce7` → Phase4 incomplete=0 / no next ###)
+- [[wiki/Engineering/AI-Native-Engineering/Uni-Semantic-Phase4-Emitter.md]] — IR→sql-mcp emit adapter PR #19 (`uni_semantic_mcp`)
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]] — 12-07 weekly ta/aa/qa skip (aura diverge · askwho NXDOMAIN)
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Marketing-Yaml-Persona-Overlay-Pattern.md]] — 12-07 mm-topic-radar drafts (factory write blocked)
+- Inbox drain: **24** (`status:inbox`) git rm — pm×13 · candidate×6 · aa×1 · qa×1 · ta×1 · mm×1 · uni-semantic×1
+- ALREADY_COVERED: LiteRT-LM **v0.20.1** · LightRAG stable **v1.5.8** (rc `v1.5.9rc1`) · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음 (wiki-first); external arXiv page 없음
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
 
 ### UPD 2026-12-07 (km catch-up promote)
 - [[wiki/Engineering/AI-Native-Engineering/Aura-Ghcr-Tenant-Cd-Host-Cutover.md]] — aura tenant_cd = `driver: host` + `apply-ghcr-pin.sh`; no `AURA_KUBECONFIG`/Actions apply (ticket a234c488; prior `wiki/aura/…` cite was phantom)

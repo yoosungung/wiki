@@ -1,10 +1,11 @@
 ---
+
 id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-07"
-last_updated: "2026-12-07"
+updated: "2026-12-09"
+last_updated: "2026-12-09"
 review_after: "2026-12-21"
 sources:
   - inbox/candidate/2026-12-07-issue-radar-today.md
@@ -272,7 +273,6 @@ sources:
   - ticket:a78a10d3-4b9e-4799-8d9d-1fd52c39c4b2
   - ticket:5fc4eccd-551a-46f0-8fd6-c04605f8eb95
   - ticket:728f38a8-53d0-45e1-aa6d-7b2870714ce2
-
   - inbox/candidate/2026-11-29-issue-radar-today.md
   - inbox/candidate/2026-11-29-publication-safety.md
   - inbox/candidate/2026-11-28-people-ssot-curation-18h.md
@@ -280,6 +280,14 @@ sources:
   - ticket:3c8d12f9-e709-43ce-b7ac-de852df106d8
   - ticket:cc772765-923d-4282-a34b-fd9931c9a338
   - ticket:9cba12d4-e1f4-4aa7-be69-53f743c8e232
+  - inbox/candidate/2026-12-09-issue-radar-today.md
+  - inbox/candidate/2026-12-09-publication-safety.md
+  - inbox/candidate/2026-12-08-issue-radar-today.md
+  - inbox/candidate/2026-12-08-publication-safety.md
+  - inbox/candidate/2026-12-08-people-ssot-curation-18h.md
+  - inbox/candidate/2026-12-07-people-ssot-curation-18h.md
+  - sha:0718a7a80b6a1d5937e1cd8b704348192b7381c7
+  - sha:b07a744b8a2b0d83f021ce723f20dd7b04e62b6e
 tags: ["Engineering", "AI-Native", "Publish", "Safety", "Git"]
 type: "wiki"
 ---
@@ -507,3 +515,9 @@ python agent/publication_gate.py --base origin/main
 - issue-radar-today 2026-12-07: items=**9**; `wiki/data/today.yaml` only SHA `8d0e7598…`; `generated_at` 2026-12-06T23:01:05Z; empty-overwrite 미발동; ticket IO blocked (NXDOMAIN).
 - people-ssot 2026-12-06 18h: stub→curated **0**; residual stub **39** (allowlist URL 없음) → 부족≠실패; content diff 0 no-op (`b6f57eb4`); ticket IO blocked (NXDOMAIN).
 
+## Ops 2026-12-07···09
+
+- people-ssot 2026-12-07 / 12-08: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`8d0e7598` / `b07a744b`). 부족≠실패.
+- issue-radar 2026-12-08: items=10 · today.yaml **`b07a744b`** · `generated_at` 2026-12-07T23:02:44Z · empty-overwrite 미발동.
+- issue-radar 2026-12-09: items=10 · today.yaml **`0718a7a8`** · `generated_at` 2026-12-08T23:01:29Z · empty-overwrite 미발동.
+- publication-safety 2026-12-08 / 12-09: exit 0 PASS; clean-main Done without push/Hugo.

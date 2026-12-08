@@ -1,10 +1,11 @@
 ---
+
 id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-07"
-last_updated: "2026-12-07"
+updated: "2026-12-09"
+last_updated: "2026-12-09"
 review_after: "2027-01-15"
 sources:
   - inbox/pm/2026-12-07-github-issue-check-empty-skip.md
@@ -452,6 +453,19 @@ sources:
   - inbox/candidate/2026-11-29-issue-radar-today.md
   - inbox/candidate/2026-11-29-publication-safety.md
   - inbox/candidate/2026-11-28-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-09-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-08-github-issue-check-empty-skip.md
+  - inbox/candidate/2026-12-09-issue-radar-today.md
+  - inbox/candidate/2026-12-09-publication-safety.md
+  - inbox/candidate/2026-12-08-issue-radar-today.md
+  - inbox/candidate/2026-12-08-publication-safety.md
+  - inbox/candidate/2026-12-08-people-ssot-curation-18h.md
+  - inbox/candidate/2026-12-07-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-09-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-08-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-08-people-ssot-curation-intent-pass.md
+  - inbox/mm/2026-12-07-mm-topic-radar.md
+  - evidence:factory.didim.app-rest-ok
 tags: ["Engineering", "AI-Native", "Factory", "Schedules"]
 type: "wiki"
 ---
@@ -1062,3 +1076,20 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo (ticket evidence optional when API down — record in wiki).
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; no invent reopen; freeze when no next `###` M-id; sync never demotes done milestone; membership 403 / API-down → enqueue blocked (escalate human; no remount spam).
 
+### UPD 2026-12-09 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/pm/2026-12-08-github-issue-check-empty-skip.md` / `…-12-09-…` — registry 6 · open=0 · explicit empty skip; Outcome sealed on Active (`3ab64324` / `e49c9bd2`); factory-mcp 부재 → REST `factory.didim.app` + session.cookie
+- `inbox/candidate/2026-12-08-issue-radar-today.md` — items=10 · today.yaml `b07a744b` · `generated_at` 2026-12-07T23:02:44Z · empty-overwrite 미발동; PM intent-pass `f9b2c9b6`
+- `inbox/candidate/2026-12-09-issue-radar-today.md` — items=10 · today.yaml `0718a7a8` · `generated_at` 2026-12-08T23:01:29Z · empty-overwrite 미발동; PM intent-pass `ed8e0846`
+- `inbox/candidate/2026-12-08-publication-safety.md` / `…-12-09-…` — PASS clean-main (`8d0e7598` → `b07a744b`); no push/Hugo; empty-overwrite N/A
+- `inbox/candidate/2026-12-07-people-ssot-curation-18h.md` / `…-12-08-…` — stub→curated 0 · residual stub 39 · clean no-op; PM intent-pass `d392ff4b` (12-08); 12-07 ticket IO blocked (askwho NXDOMAIN)
+- `inbox/mm/2026-12-07-mm-topic-radar.md` — HAS yaml: rhwp_batch/sql-mcp; SKIP 6 missing yaml; drafts staged but Outcome create blocked (askwho NXDOMAIN); see marketing overlay page
+- Platform: `factory.didim.app` REST OK (askwho NXDOMAIN era ended for km Outcome). Cursor `factory` MCP namespace still often absent → REST fallback.
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; factory-mcp 부재 → REST create-once (`ticket.id` · POST≤1).
+- people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; freeze when no next `###` M-id; invent reopen 금지.
