@@ -3,9 +3,9 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-09-22"
-last_updated: "2026-09-22"
-review_after: "2026-12-21"
+updated: "2026-12-10"
+last_updated: "2026-12-10"
+review_after: "2027-03-10"
 sources:
   - inbox/aa/2026-09-22-github-issue-check-empty-skip.md
   - inbox/pm/2026-09-22-github-issue-check-empty-skip.md
@@ -195,6 +195,8 @@ sources:
   - ticket:1962
   - ticket:1964
   - ticket:1966
+  - inbox/pm/2026-12-10-github-issue-check-empty-skip.md
+  - ticket:d403449f-34c8-4c8c-9c64-03ca53f59ba5
 tags: ["Engineering", "AI-Native", "GitHub", "Leantime", "Intake"]
 type: "wiki"
 ---
@@ -229,6 +231,12 @@ type: "wiki"
 - MCP discovery 실패 시 JSON-RPC fallback으로 seal 가능 — [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]].
 - 레지스트리 JSON이 없어도 **직전 클라이언트 맵(위키)을 재사용**해 open=0 skip을 남긴다. 맵 부재를 실패로 올리지 않는다.
 - **감사 티켓 쓰기 범위**: 일부 에이전트 토큰은 **project_id=5(sw-factory) 감사 티켓만** 생성·갱신할 수 있다. 타 테넌트 변환 티켓이 필요하면 해당 프로젝트 ACL/토큰으로 전환한다.
+
+## Ops 2026-12-10
+
+- Registry `.cursor/github-issues-registry.json` **6** repos (client_id+project_id only; invent 금지).
+- `gh issue list --state open --limit 50` → all open=0 → created=[] · commented=[] · skipped=sw-factory,crewrp,sql-mcp,candidate.win,uni-semantic,scanbooks (**실패 아님**).
+- Actions/CD 감시는 ta 소관(미수행). Outcome ticket `d403449f`.
 
 ## 🔗 관련 문서
 

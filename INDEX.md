@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-09 | Root: wiki/
+[META] Updated: 2026-12-10 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,22 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+
+### UPD 2026-12-10 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-09···12-10 ops drain (github empty · radar/pub/people · roadmap no next ### · factory REST OK)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-09···12-10 ops (radar `f81d925a` · pub PASS `0718a7a8` · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-09···12-10 ops (incomplete H2=0 · no next ### · crewrp plain-bullet S7 비enqueue)
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 12-10 open=0 explicit skip (registry 6)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Pass-Gate-Human-Approval.md]] — `review_after` refresh (stale 2026-11-14 → 2027-03-10)
+- [[wiki/Models/Optimization-and-Serving/스마트폰-환경의-LLM-서빙-기술-2026.md]] — LiteRT-LM tip **v0.20.2** (Metal 31-buffer · MSVC C-API)
+- [[wiki/RAG/LightRAG-Summary-2026.md]] — watch **v1.5.9rc2** (stable tip still **v1.5.8**)
+- Inbox drain: **10** (`status:inbox`) git rm — pm×7 · candidate×3
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc `v1.5.9rc2`) · Graphiti tip **v0.32.1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: LiteRT tip bump v0.20.1→**v0.20.2**; LightRAG watch rc1→**rc2**; external arXiv page 없음
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
+- Phantom discard: prior Active comment SHA `5f5c311` / `wiki/agent-protocols/stack-overview.md` **not on remote** — superseded by this push
+
 
 ### UPD 2026-12-09 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-07···12-09 ops drain (github empty · radar/pub/people · mm drafts · **factory.didim.app REST OK**)

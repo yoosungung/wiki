@@ -3,9 +3,9 @@ id: roadmap-pass-gate-human-approval
 title: "ROADMAP pass-gate: 인간 Approval 후 다음 마일스톤"
 status: canonical
 owner: km
-updated: "2026-10-05"
-last_updated: "2026-10-05"
-review_after: "2026-11-14"
+updated: "2026-12-10"
+last_updated: "2026-12-10"
+review_after: "2027-03-10"
 sources:
   - ticket:516
   - schedule:pm-roadmap-sync
@@ -37,3 +37,8 @@ Human may approve **freeze/maintenance only** (no next milestone). Seal `<!-- ro
 - [[wiki/Engineering/AI-Native-Engineering/Orphan-Milestone-Close-After-Children-Done.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Spend-Alert-Human-Approval-Triage.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Agentic-Software-Factory.md]]
+
+## Review note 2026-12-10
+
+- `review_after` refreshed after stale (was 2026-11-14). Rule unchanged: human Approval before next milestone parent.
+- 2026-12-09···10 roadmap-sync: all-checked H2 + no next `###` M-id → freeze / no pass-gate ticket (see [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]]).

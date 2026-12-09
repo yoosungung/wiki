@@ -9,8 +9,8 @@ tags:
   - graphrag_implementation
 type: wiki
 status: draft
-last_updated: "2026-11-24"
-updated: "2026-09-15"
+last_updated: "2026-12-10"
+updated: "2026-12-10"
 ---
 
 # LightRAG: 단순하고 빠른 검색 증강 생성
@@ -61,3 +61,9 @@ updated: "2026-09-15"
 - RC only — **stable tip still v1.5.8**. Prod upgrade 금지; copy data에서만 시험.
 - Highlights: `lightrag` / `lightrag-cli` REST client · embedding tokenizer=`EMBEDDING_TOKENIZER` · `POSTGRES_AUTO_MIGRATE=false` DML-only.
 - 릴리스: https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1
+
+## 5c. Watch: v1.5.9rc2 (2026-12-09)
+
+- RC only — **stable tip still v1.5.8**. Prod upgrade 금지; copy data에서만 시험. Prior watch `v1.5.9rc1` notes still apply for upgrades from ≤v1.5.8.
+- Highlights since rc1: `lightrag-mcp` stdio adapter (read-only tools default; writes via `--allow-write`) · `migrate_kv_storage` JSON→Postgres without re-index · DOCX smart heading (numbered outlines / Korean).
+- 릴리스: https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2

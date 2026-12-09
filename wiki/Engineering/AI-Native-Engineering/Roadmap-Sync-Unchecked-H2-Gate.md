@@ -4,8 +4,8 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-09"
-last_updated: "2026-12-09"
+updated: "2026-12-10"
+last_updated: "2026-12-10"
 review_after: "2027-02-19"
 sources:
   - inbox/pm/2026-12-07-roadmap-sync-0600.md
@@ -172,6 +172,11 @@ sources:
   - inbox/pm/2026-12-07-roadmap-sync-1200.md
   - ticket:566c422f-428e-457d-8f96-777993a0a35e
   - ticket:17a0fce7-385f-44ae-ac3b-c1804308c937
+  - inbox/pm/2026-12-09-roadmap-sync-1200.md
+  - inbox/pm/2026-12-09-roadmap-sync-1800.md
+  - inbox/pm/2026-12-10-roadmap-sync-0000.md
+  - inbox/pm/2026-12-10-roadmap-sync-0600.md
+  - https://github.github.io/gfm/#task-list-items-extension
 tags: ["Engineering", "AI-Native", "Roadmap", "Leantime", "Sync"]
 type: "wiki"
 ---
@@ -371,6 +376,13 @@ type: "wiki"
 - **2026-12-08 00:00**: registry 3 (crewrp/uni-semantic/scanbooks). uni-semantic Phase4 open MCP `- [ ]` → mile `566c422f` + child `17a0fce7` (`ir-mcp-sql-mcp-nl2sql-single-schema`) kickoff. crewrp/scanbooks `no next ###`.
 - **2026-12-08 06:00···18:00 / 2026-12-09 00:00···06:00**: uni-semantic Phase4 incomplete=`0` (all `[x]` incl. emit adapter) → pass-gate; Next `###` 없음 → `no next ###`. Existing `566c422f`/`17a0fce7` already `done` (marker dedup). crewrp/scanbooks unchanged freeze.
 - Sync never rewrites tenant ROADMAP. Ticketless schedule → orphan Outcome 금지. factory-mcp 부재 → REST `factory.didim.app` when host resolves.
+
+## Ops 2026-12-09···10
+
+- **2026-12-09 12:00 / 18:00 · 2026-12-10 00:00 / 06:00** (registry 3: crewrp / uni-semantic / scanbooks): every `##` has zero `- [ ]` → current milestone none; pass-gate would be last closed `##` (crewrp `미결정`, uni-semantic `구현 시 작업 규칙`, scanbooks `다음 액션`) but Next `###` lacks `\bM(\d+)\b` → **no next ###**. Tickets created **0**.
+- crewrp S7-08···S7-20: `###` 아래 plain bullet + `상태: todo` — GFM task list(`- [ ]`/`- [x]`) 아님 → enqueue 안 함.
+- uni-semantic Phase4 mile `566c422f` + IR-MCP child `17a0fce7` already `done` (marker 유지). crewrp/scanbooks open roadmap markers 0.
+- Sync never rewrites tenant ROADMAP. factory-mcp 부재 → REST `factory.didim.app` + session.cookie.
 
 ## 🔗 관련 문서
 

@@ -4,8 +4,8 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-09"
-last_updated: "2026-12-09"
+updated: "2026-12-10"
+last_updated: "2026-12-10"
 review_after: "2027-01-15"
 sources:
   - inbox/pm/2026-12-07-github-issue-check-empty-skip.md
@@ -466,6 +466,17 @@ sources:
   - inbox/pm/2026-12-08-people-ssot-curation-intent-pass.md
   - inbox/mm/2026-12-07-mm-topic-radar.md
   - evidence:factory.didim.app-rest-ok
+  - inbox/pm/2026-12-09-roadmap-sync-1200.md
+  - inbox/pm/2026-12-09-roadmap-sync-1800.md
+  - inbox/pm/2026-12-10-roadmap-sync-0000.md
+  - inbox/pm/2026-12-10-roadmap-sync-0600.md
+  - inbox/pm/2026-12-10-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-09-people-ssot-curation-intent-pass.md
+  - inbox/pm/2026-12-10-issue-radar-today-intent-pass.md
+  - inbox/candidate/2026-12-09-people-ssot-curation-18h.md
+  - inbox/candidate/2026-12-10-issue-radar-today.md
+  - inbox/candidate/2026-12-10-publication-safety.md
+  - https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.2
 tags: ["Engineering", "AI-Native", "Factory", "Schedules"]
 type: "wiki"
 ---
@@ -1093,3 +1104,20 @@ Durable rules reaffirmed:
 - people-ssot: allowlist miss → residual stubs OK (부족≠실패); empty content diff → no commit.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; cancelled/done marker → dedup; freeze when no next `###` M-id; invent reopen 금지.
+
+### UPD 2026-12-10 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages):
+
+- `inbox/pm/2026-12-10-github-issue-check-empty-skip.md` — registry 6 · open=0 · explicit empty skip (sw-factory,crewrp,sql-mcp,candidate.win,uni-semantic,scanbooks); ticket `d403449f`; factory-mcp 부재 → REST
+- `inbox/pm/2026-12-09-roadmap-sync-1200.md` / `…-1800.md` · `inbox/pm/2026-12-10-roadmap-sync-0000.md` / `…-0600.md` — crewrp/uni-semantic/scanbooks incomplete H2=`0` · **no next ###** · tickets created 0; crewrp S7 `###` plain bullet(비-GFM) enqueue 안 함
+- `inbox/candidate/2026-12-10-issue-radar-today.md` — items=10 · today.yaml `f81d925a` · `generated_at` 2026-12-09T23:01:36Z · empty-overwrite 미발동; PM intent-pass `cbe410b9`
+- `inbox/candidate/2026-12-10-publication-safety.md` — PASS clean-main (`0718a7a8`==origin/main); no push/Hugo; empty-overwrite N/A; ticket `97eaf786`
+- `inbox/candidate/2026-12-09-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual stub 39 · content diff 0 (`0718a7a8`); 부족≠실패; ticket `5caadaf2`
+- Platform: Cursor `factory` MCP namespace still often absent → Worker REST + persona session.cookie (`factory.didim.app`).
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.
+- people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; plain bullet under `###` ≠ GFM task → no enqueue; freeze when no next `###` M-id.
