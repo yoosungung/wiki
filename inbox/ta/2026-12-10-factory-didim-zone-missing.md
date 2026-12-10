@@ -1,18 +1,18 @@
 ---
 id: inbox-ta-factory-didim-zone-missing
 agent: ta
-ticket_id: 95d7c24c-b078-4419-9b4c-8c901756c8ae
+ticket_id: 00049df7-42f1-427c-8b30-fcff7b4df2db
 updated: 2026-12-10
 status: inbox
 sources:
-  - ticket:95d7c24c-b078-4419-9b4c-8c901756c8ae
+  - ticket:00049df7-42f1-427c-8b30-fcff7b4df2db
   - https://github.com/yoosungung/sw-factory/actions/runs/48537394983
   - wiki/Engineering/Infrastructure-and-DevOps/Factory-Workers-Single-Env-CD.md
+  - https://github.com/yoosungung/sw-factory/blob/main/deploy/SETUP.md
 ---
 
-# Factory Deploy: didim.app zone not in CF account
+# Factory Deploy: didim.app zone missing on token account
 
-- After restoring live D1 `database_id`, `d1 migrations apply --remote` succeeds.
-- `wrangler deploy` with route/custom_domain `factory.didim.app` fails: **Could not find zone for factory.didim.app** (token account candydate).
-- Unblock: put `didim.app` zone (proxied) on the Deploy Cloudflare account, or point `CLOUDFLARE_*` secrets at the account that already owns that zone; then re-run `deploy.yml` on main.
-- `/api/health` on the old Worker may still 200 until a successful redeploy.
+- After D1 `database_id` restore (PR #68), **Apply D1 migrations** succeeds; **Deploy Worker** fails with wrangler `Could not find zone for factory.didim.app`.
+- Cause class: Actions Cloudflare token/account cannot see zone `didim.app` while `wrangler.jsonc` uses `custom_domain` for that hostname (cutover from `factory.askwho.net`).
+- Human grant: put `didim.app` in the same CF account as `sw-factory-workers`, or extend token Zone/Workers Routes; then re-run Deploy — do not claim `prod:` on failed workflow.
