@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-10 | Root: wiki/
+[META] Updated: 2026-12-11 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,23 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+
+### UPD 2026-12-11 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-10···12-11 ops drain (github empty×8 · radar/pub/people · aura M5 enqueue→doc-lag · factory REST OK)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-10···12-11 ops (radar `6f39c847` · pub PASS `f81d925a` · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-10 freeze → 12-11 00:00 aura M5 recreate/kickoff → 06:00 Done≠ROADMAP doc-lag
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 12-11 open=0 explicit skip (registry 8)
+- [[wiki/Engineering/Infrastructure-and-DevOps/Factory-Workers-Single-Env-CD.md]] — didim.app hostname · disabled_manually · zone/account · D1 id traps
+- [[wiki/Engineering/Infrastructure-and-DevOps/Cloudflare-D1-Migrations-Before-Worker-Deploy.md]] — CF 7404 wrong `database_id`
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Account-Soft-Delete.md]] — `users.deleted_at` policy + PR #67 / Deploy `fed5262`
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Settings-Danger-Zone-Width.md]] — Space/Project `.settings-form.danger-block` 720px
+- [[wiki/Engineering/AI-Native-Engineering/Factory-SPA-Page-Scroll.md]] — `/account` gutter padding (PR #69)
+- Inbox drain: **29** (`status:inbox`) git rm — pm×18 · candidate×3 · ta×6 · qa×1 · sw-factory×1
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc `v1.5.9rc2`) · Graphiti tip **v0.32.1** / watch **v1.0.0rc1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음 (Graphiti 1.0rc1 watch only); PyPI litert-lm still **0.20.1** vs GH **v0.20.2**
+- Left non-status:inbox: `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` · `inbox/pm/2026-11-19-aura-m4-sync-enqueued.md`
+
 
 
 ### UPD 2026-12-10 (km-researcher)

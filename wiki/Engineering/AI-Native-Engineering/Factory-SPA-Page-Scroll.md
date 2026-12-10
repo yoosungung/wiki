@@ -3,7 +3,7 @@ id: factory-spa-page-scroll
 title: "Factory SPA: `.main` overflow + `.page-scroll` 스크롤포트"
 status: canonical
 owner: km
-updated: "2026-10-05"
+updated: "2026-12-11"
 review_after: "2027-01-04"
 sources:
   - inbox/pm/2026-10-03-admin-page-scroll.md
@@ -20,6 +20,9 @@ sources:
   - inbox/pm/2026-10-04-backlog-timeline-page-scroll-gap.md
   - inbox/sw-factory/2026-10-04-backlog-timeline-page-scroll.md
   - ticket:8d8acba4-c49a-421a-9255-5bafd72f8706
+  - inbox/pm/2026-12-10-pm-checkpoint-account-gutter-intent-pass.md
+  - ticket:95d7c24c-b078-4419-9b4c-8c901756c8ae
+  - https://github.com/yoosungung/sw-factory/pull/69
 tags: ["Engineering", "AI-Native", "Factory", "SPA", "CSS"]
 type: "wiki"
 ---
@@ -54,3 +57,7 @@ type: "wiki"
 
 - AA: layout/CSS만 → trust boundary 아님. sw-factory에 `.factory/quality.yaml` 없으면 `security.command` mechanical skip([[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]]).
 - QA: live overflow 체인 + 로컬 `e2e/admin.spec.ts` / list scroll specs. `/admin` 테이블 E2E는 admin 세션 필요(비admin은 `/` 리다이렉트).
+
+## Account gutter (2026-12-10)
+
+- `/account` already uses `.page-scroll`. Follow-up PR #69: `.page-scroll:not(.settings-main) > .settings-form { padding: 0 24px 24px }` aligns with `.page-header` (no settings nav — Non-goal).

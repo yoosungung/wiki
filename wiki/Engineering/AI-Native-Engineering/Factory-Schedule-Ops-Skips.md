@@ -4,8 +4,8 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-10"
-last_updated: "2026-12-10"
+updated: "2026-12-11"
+last_updated: "2026-12-11"
 review_after: "2027-01-15"
 sources:
   - inbox/pm/2026-12-07-github-issue-check-empty-skip.md
@@ -477,6 +477,17 @@ sources:
   - inbox/candidate/2026-12-10-issue-radar-today.md
   - inbox/candidate/2026-12-10-publication-safety.md
   - https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.2
+  - inbox/pm/2026-12-11-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-11-roadmap-sync-0000-aura-m5.md
+  - inbox/pm/2026-12-11-roadmap-sync-0600.md
+  - inbox/pm/2026-12-10-roadmap-sync-1200.md
+  - inbox/pm/2026-12-10-roadmap-sync-1800.md
+  - inbox/candidate/2026-12-11-issue-radar-today.md
+  - inbox/candidate/2026-12-11-publication-safety.md
+  - inbox/candidate/2026-12-10-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-10-pm-checkpoint-swf-qa-handoffs.md
+  - inbox/pm/2026-12-10-account-soft-delete-done.md
+  - inbox/pm/2026-12-10-danger-zone-width-done.md
 tags: ["Engineering", "AI-Native", "Factory", "Schedules"]
 type: "wiki"
 ---
@@ -1121,3 +1132,23 @@ Durable rules reaffirmed:
 - people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; plain bullet under `###` ≠ GFM task → no enqueue; freeze when no next `###` M-id.
+
+### UPD 2026-12-11 (km-wiki drain)
+
+Ops / schedule evidence folded (durable rules mostly unchanged; new CD/FE pages linked):
+
+- `inbox/pm/2026-12-11-github-issue-check-empty-skip.md` — registry **8** · open=0 · explicit empty skip; Outcome reuse `02d5f2f8`; factory-mcp 부재 → REST
+- `inbox/pm/2026-12-10-roadmap-sync-1200.md` / `…-1800.md` — crewrp/uni-semantic/scanbooks incomplete H2=`0` · **no next ###** · tickets 0
+- `inbox/pm/2026-12-11-roadmap-sync-0000-aura-m5.md` — **aura** M5 open×2 enqueue (mile `cfc9f7d3` + children `3da6345e`/`e4c17e88`); registry stale project_id → live `/api/projects` IDs
+- `inbox/pm/2026-12-11-roadmap-sync-0600.md` — aura M5 still open in ROADMAP but mile/children already **done** → **dedup skip**; **doc-lag trap** (factory Done ≠ ROADMAP checkbox; sync never rewrites ROADMAP → escalate `@eric` once)
+- `inbox/candidate/2026-12-11-issue-radar-today.md` + PM intent-pass — items=10 · today.yaml `6f39c847` · empty-overwrite 미발동
+- `inbox/candidate/2026-12-11-publication-safety.md` — PASS clean-main (`f81d925a`) · no push/Hugo
+- `inbox/candidate/2026-12-10-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual stub 39 · content diff 0 (`f81d925a`); 부족≠실패
+- pm-checkpoint / product closeouts → [[wiki/Engineering/AI-Native-Engineering/Factory-Account-Soft-Delete.md]] · [[wiki/Engineering/AI-Native-Engineering/Factory-Settings-Danger-Zone-Width.md]] · CD traps on [[wiki/Engineering/Infrastructure-and-DevOps/Factory-Workers-Single-Env-CD.md]]
+- Platform: Cursor `factory` MCP namespace still often absent → Worker REST + persona session.cookie (`factory.didim.app`). CF 1010 without browser User-Agent on some REST paths.
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.
+- people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; plain bullet under `###` ≠ GFM task → no enqueue; freeze when no next `###` M-id; **factory Done ≠ ROADMAP checkbox** (doc lag) → escalate human; sync never rewrites ROADMAP.

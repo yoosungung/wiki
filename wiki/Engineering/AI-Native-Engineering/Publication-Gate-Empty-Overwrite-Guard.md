@@ -4,8 +4,8 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-10"
-last_updated: "2026-12-10"
+updated: "2026-12-11"
+last_updated: "2026-12-11"
 review_after: "2027-01-10"
 sources:
   - inbox/candidate/2026-12-07-issue-radar-today.md
@@ -294,6 +294,12 @@ sources:
   - inbox/pm/2026-12-09-people-ssot-curation-intent-pass.md
   - inbox/pm/2026-12-10-issue-radar-today-intent-pass.md
   - sha:f81d925a30a09930806d649c81a489c90da05fc5
+  - inbox/candidate/2026-12-11-issue-radar-today.md
+  - inbox/candidate/2026-12-11-publication-safety.md
+  - inbox/candidate/2026-12-10-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-11-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-10-people-ssot-curation-intent-pass.md
+  - sha:6f39c84783166e66f553cdb207f80bec75432ebd
 tags: ["Engineering", "AI-Native", "Publish", "Safety", "Git"]
 type: "wiki"
 ---
@@ -533,3 +539,9 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-09 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`0718a7a8`). 부족≠실패. PM intent-pass on Active `5caadaf2`.
 - issue-radar 2026-12-10: items=10 · today.yaml **`f81d925a`** · `generated_at` 2026-12-09T23:01:36Z · empty-overwrite 미발동; PM intent-pass `cbe410b9`.
 - publication-safety 2026-12-10: exit 0 PASS; clean-main HEAD=`0718a7a8`==origin/main → Done without push/Hugo.
+
+## Ops 2026-12-10···11
+
+- people-ssot 2026-12-10 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`f81d925a`). 부족≠실패. PM intent-pass on Active `fccab381`.
+- issue-radar 2026-12-11: items=10 · today.yaml **`6f39c847`** · `generated_at` 2026-12-10T23:00:59Z · empty-overwrite 미발동; PM intent-pass `516e5152`.
+- publication-safety 2026-12-11: exit 0 PASS; clean-main HEAD=`f81d925a`==origin/main → Done without push/Hugo (ticket `64b975d5`).

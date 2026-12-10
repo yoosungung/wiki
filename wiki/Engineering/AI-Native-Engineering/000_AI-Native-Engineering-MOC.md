@@ -85,6 +85,8 @@
 - [[wiki/Engineering/AI-Native-Engineering/Persona-Bundle-When-Agents-Yaml-Missing.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Playwright-Frontend-UI-Smoke-Pattern.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]]
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Settings-Danger-Zone-Width.md]]
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Account-Soft-Delete.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Quality-Yaml-Clean-Code-CI-Align.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Quartz-Mermaid-Node-Label-List-Parse.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Roadmap-Pass-Gate-Human-Approval.md]]

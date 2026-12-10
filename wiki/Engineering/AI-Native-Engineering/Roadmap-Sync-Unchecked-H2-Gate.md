@@ -4,8 +4,8 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-10"
-last_updated: "2026-12-10"
+updated: "2026-12-11"
+last_updated: "2026-12-11"
 review_after: "2027-02-19"
 sources:
   - inbox/pm/2026-12-07-roadmap-sync-0600.md
@@ -177,6 +177,13 @@ sources:
   - inbox/pm/2026-12-10-roadmap-sync-0000.md
   - inbox/pm/2026-12-10-roadmap-sync-0600.md
   - https://github.github.io/gfm/#task-list-items-extension
+  - inbox/pm/2026-12-10-roadmap-sync-1200.md
+  - inbox/pm/2026-12-10-roadmap-sync-1800.md
+  - inbox/pm/2026-12-11-roadmap-sync-0000-aura-m5.md
+  - inbox/pm/2026-12-11-roadmap-sync-0600.md
+  - ticket:3da6345e-1ae9-42e3-8947-d8c248cfcc8a
+  - ticket:e4c17e88-9092-4ae6-a8eb-244293919ea5
+  - ticket:cfc9f7d3-f1e1-4127-a85e-93a25cad67bd
 tags: ["Engineering", "AI-Native", "Roadmap", "Leantime", "Sync"]
 type: "wiki"
 ---
@@ -383,6 +390,14 @@ type: "wiki"
 - crewrp S7-08···S7-20: `###` 아래 plain bullet + `상태: todo` — GFM task list(`- [ ]`/`- [x]`) 아님 → enqueue 안 함.
 - uni-semantic Phase4 mile `566c422f` + IR-MCP child `17a0fce7` already `done` (marker 유지). crewrp/scanbooks open roadmap markers 0.
 - Sync never rewrites tenant ROADMAP. factory-mcp 부재 → REST `factory.didim.app` + session.cookie.
+
+
+## Ops 2026-12-10···11
+
+- **2026-12-10 12:00 / 18:00** (registry 3: crewrp / uni-semantic / scanbooks): every `##` incomplete=`0` → **no next ###**; tickets created **0**. crewrp S7 plain-bullet under `###` still non-GFM → no enqueue.
+- **2026-12-11 00:00**: registry restored to include **aura**. workspace registry `project_id` stale (403) → live `GET /api/projects` IDs. **aura** current=`## M5` open `- [ ]`×2 → mile `cfc9f7d3` `in_progress` + children exact-match cache `3da6345e` (kickoff @aura_dev) · hard $ budget `e4c17e88` (backlog WIP=1). Prior wiki ticket ids not_found → recreated. crewrp/uni-semantic/scanbooks still **no next ###**.
+- **2026-12-11 06:00**: aura ROADMAP still shows open×2 but mile/children already **done** → **dedup skip** (no demote). **Doc-lag trap:** factory Done ≠ ROADMAP checkbox; everyday sync keeps treating M5 as current until tenant marks `[x]`/`[-]`/`[~]`. Sync never rewrites ROADMAP — escalate `@eric` once.
+- Sync never rewrites tenant ROADMAP. factory-mcp 부재 → REST `factory.didim.app` + session.cookie (browser User-Agent may be required vs CF 1010).
 
 ## 🔗 관련 문서
 

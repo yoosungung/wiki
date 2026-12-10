@@ -3,8 +3,8 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-10"
-last_updated: "2026-12-10"
+updated: "2026-12-11"
+last_updated: "2026-12-11"
 review_after: "2027-03-10"
 sources:
   - inbox/aa/2026-09-22-github-issue-check-empty-skip.md
@@ -197,6 +197,8 @@ sources:
   - ticket:1966
   - inbox/pm/2026-12-10-github-issue-check-empty-skip.md
   - ticket:d403449f-34c8-4c8c-9c64-03ca53f59ba5
+  - inbox/pm/2026-12-11-github-issue-check-empty-skip.md
+  - ticket:02d5f2f8-5643-4e97-a5a7-e7442cd77c67
 tags: ["Engineering", "AI-Native", "GitHub", "Leantime", "Intake"]
 type: "wiki"
 ---
@@ -237,6 +239,14 @@ type: "wiki"
 - Registry `.cursor/github-issues-registry.json` **6** repos (client_id+project_id only; invent 금지).
 - `gh issue list --state open --limit 50` → all open=0 → created=[] · commented=[] · skipped=sw-factory,crewrp,sql-mcp,candidate.win,uni-semantic,scanbooks (**실패 아님**).
 - Actions/CD 감시는 ta 소관(미수행). Outcome ticket `d403449f`.
+
+
+## Ops 2026-12-11
+
+- Registry `.cursor/github-issues-registry.json` **8** repos (sw-factory, crewrp, sql-mcp, rhwp_batch, aura, candidate.win, uni-semantic, scanbooks).
+- `gh issue list --state open --limit 50` → all open=0 → created=[] · skipped=8 (**실패 아님**).
+- Same-day Outcome reuse `02d5f2f8` (create-once). Stored registry `project_id` may 403 vs live `/api/projects` — irrelevant when intake create=0.
+- Actions/CD 감시는 ta 소관.
 
 ## 🔗 관련 문서
 

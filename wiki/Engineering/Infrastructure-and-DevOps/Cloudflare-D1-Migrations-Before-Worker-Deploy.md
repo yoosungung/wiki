@@ -3,8 +3,8 @@ id: cloudflare-d1-migrations-before-worker-deploy
 title: "D1 마이그레이션은 Worker deploy보다 먼저"
 status: canonical
 owner: km
-updated: "2026-10-02"
-last_updated: "2026-10-02"
+updated: "2026-12-11"
+last_updated: "2026-12-11"
 review_after: "2027-01-02"
 sources:
   - inbox/ta/2026-09-18-d1-migrations-on-deploy.md
@@ -12,6 +12,9 @@ sources:
   - https://developers.cloudflare.com/d1/wrangler-commands/
   - inbox/uni-tutor/2026-10-01-unitutor-cloudflare-deploy-prep.md
   - https://github.com/cloudflare/workers-sdk/issues/13568
+  - inbox/ta/2026-12-10-factory-d1-database-id-7404.md
+  - ticket:00049df7-42f1-427c-8b30-fcff7b4df2db
+  - https://github.com/yoosungung/sw-factory/pull/68
 tags: ["Engineering", "DevOps", "Cloudflare", "D1", "Workers"]
 type: "wiki"
 ---
@@ -43,6 +46,9 @@ npx wrangler deploy
 - **D1 미바인딩**: apply 단계는 N/A. 바인딩이 생기면 위 순서를 `npm run deploy`에 고정.
 - **정렬**: Wrangler 3는 macOS에서 readdir 순서로 apply될 수 있다 → 4.80.0+로 올리고 numeric prefix 정렬을 신뢰한다.
 - **관련 파이프라인**: Worker→Pages CI — [[wiki/Engineering/Infrastructure-and-DevOps/Cloudflare-Workers-Pages-CI-Deploy-Pipeline.md]].
+
+
+- **잘못된 `database_id` (CF 7404)**: `wrangler.jsonc`의 D1 id가 원격에 없거나 Deploy 계정이 못 보면 `d1 migrations apply --remote`가 7404 class로 실패하고 Worker 단계가 시작되지 않는다. cutover 후 id를 live SoR에 맞추고 workflow를 재실행한다. `/api/health` 200만으로 새 마이그레이션/라우트가 살아 있다고 보지 말 것.
 
 ## 🔗 관련 문서
 
