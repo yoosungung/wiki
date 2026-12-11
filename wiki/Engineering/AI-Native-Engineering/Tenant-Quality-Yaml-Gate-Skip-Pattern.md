@@ -4,8 +4,8 @@ id: tenant-quality-yaml-gate-skip-pattern
 title: "테넌트 quality.yaml 게이트 키 누락 시 skip (NF 미생성)"
 status: canonical
 owner: km
-updated: "2026-12-09"
-last_updated: "2026-12-09"
+updated: "2026-12-12"
+last_updated: "2026-12-12"
 review_after: "2027-01-13"
 sources:
   - inbox/aa/2026-11-30-aa-clean-weekly.md

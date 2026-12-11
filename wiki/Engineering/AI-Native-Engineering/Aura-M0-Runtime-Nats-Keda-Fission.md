@@ -57,5 +57,6 @@ M0 first slice = **cluster install + sample Warm paths**. Streams/MQT wire-up/DL
 
 ## 🔗 Related
 
+- [[wiki/Engineering/AI-Native-Engineering/Aura-M5-DLQ-Replay-Ops.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Wiki-Synthesis-Policy.md]]

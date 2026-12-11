@@ -3,10 +3,12 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-11"
-last_updated: "2026-12-11"
+updated: "2026-12-12"
+last_updated: "2026-12-12"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2026-12-12-github-issue-check-empty-skip.md
+  - ticket:c2ac5e7f-6a28-4c78-afb4-efadd1979e14
   - inbox/aa/2026-09-22-github-issue-check-empty-skip.md
   - inbox/pm/2026-09-22-github-issue-check-empty-skip.md
   - inbox/qa/2026-09-22-github-issue-check-empty-skip.md
@@ -247,6 +249,13 @@ type: "wiki"
 - `gh issue list --state open --limit 50` → all open=0 → created=[] · skipped=8 (**실패 아님**).
 - Same-day Outcome reuse `02d5f2f8` (create-once). Stored registry `project_id` may 403 vs live `/api/projects` — irrelevant when intake create=0.
 - Actions/CD 감시는 ta 소관.
+
+
+## Ops 2026-12-12
+
+- Registry `.cursor/github-issues-registry.json` **8** repos; GH open issues = 0 → explicit skip (no create/comment). Outcome `c2ac5e7f`.
+- Workspace registry `project_id` patched to live Factory API ids; `deploy/agents.yaml` repos[] may still be stale (seed overwrite risk).
+- Actions/CD failure watch remains ta (out of scope).
 
 ## 🔗 관련 문서
 

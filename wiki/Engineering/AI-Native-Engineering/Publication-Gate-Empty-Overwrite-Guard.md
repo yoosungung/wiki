@@ -4,10 +4,21 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-11"
-last_updated: "2026-12-11"
+updated: "2026-12-12"
+last_updated: "2026-12-12"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-12-issue-radar-today.md
+  - inbox/candidate/2026-12-12-publication-safety.md
+  - inbox/candidate/2026-12-11-people-ssot-curation-18h.md
+  - inbox/candidate/2026-12-07-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-12-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-11-people-ssot-curation-intent-pass.md
+  - ticket:5bd340d2-7b8a-432e-be93-ebf198c1e615
+  - ticket:3d220dce-2f37-4638-8f99-8b4b07c72f10
+  - ticket:ab40f5a7-a379-4c65-b58c-5768252384be
+  - sha:ea92ada7a90785ddbd8d2d8ce482f41ebc863f4f
+  - sha:6f39c84783166e66f553cdb207f80bec75432ebd
   - inbox/candidate/2026-12-07-issue-radar-today.md
   - inbox/candidate/2026-12-07-publication-safety.md
   - inbox/candidate/2026-12-06-people-ssot-curation-18h.md
@@ -545,3 +556,11 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-10 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`f81d925a`). 부족≠실패. PM intent-pass on Active `fccab381`.
 - issue-radar 2026-12-11: items=10 · today.yaml **`6f39c847`** · `generated_at` 2026-12-10T23:00:59Z · empty-overwrite 미발동; PM intent-pass `516e5152`.
 - publication-safety 2026-12-11: exit 0 PASS; clean-main HEAD=`f81d925a`==origin/main → Done without push/Hugo (ticket `64b975d5`).
+
+## Ops 2026-12-11···12
+
+- people-ssot 2026-12-11 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`6f39c847`). 부족≠실패. PM intent-pass on Active `ab40f5a7`.
+- people-ssot 2026-12-07 18h (late drain): stub→curated **0**; residual stub **39**; `factory.askwho.net` NXDOMAIN → ticket IO blocked that day.
+- issue-radar 2026-12-12: items=10 · today.yaml **`ea92ada7`** · `generated_at` 2026-12-11T23:01:03Z · empty-overwrite 미발동; PM intent-pass `5bd340d2`.
+- publication-safety 2026-12-12: exit 0 PASS; clean-main HEAD=`6f39c847`==origin/main → Done without push/Hugo (ticket `3d220dce`).
+

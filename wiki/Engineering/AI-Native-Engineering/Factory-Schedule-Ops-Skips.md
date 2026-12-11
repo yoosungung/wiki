@@ -4,10 +4,33 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-11"
-last_updated: "2026-12-11"
+updated: "2026-12-12"
+last_updated: "2026-12-12"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-12-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-12-roadmap-sync.md
+  - inbox/pm/2026-12-12-roadmap-sync-0000.md
+  - inbox/pm/2026-12-11-roadmap-sync-1200.md
+  - inbox/pm/2026-12-11-roadmap-sync-1800.md
+  - inbox/pm/2026-12-12-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-11-people-ssot-curation-intent-pass.md
+  - inbox/candidate/2026-12-12-issue-radar-today.md
+  - inbox/candidate/2026-12-12-publication-safety.md
+  - inbox/candidate/2026-12-11-people-ssot-curation-18h.md
+  - inbox/candidate/2026-12-07-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-07-roadmap-sync-1200.md
+  - inbox/pm/2026-12-07-roadmap-sync-1800.md
+  - inbox/aa/2026-12-07-aa-clean-weekly.md
+  - inbox/qa/2026-12-07-qa-bulk-weekly.md
+  - inbox/ta/2026-12-07-ta-load-weekly.md
+  - inbox/mm/2026-12-07-mm-topic-radar.md
+  - ticket:2db88d13-9d27-497f-aaed-ab02507e47f0
+  - ticket:c2ac5e7f-6a28-4c78-afb4-efadd1979e14
+  - ticket:5bd340d2-7b8a-432e-be93-ebf198c1e615
+  - ticket:3d220dce-2f37-4638-8f99-8b4b07c72f10
+  - ticket:ab40f5a7-a379-4c65-b58c-5768252384be
+  - ticket:cfc9f7d3-f1e1-4127-a85e-93a25cad67bd
   - inbox/pm/2026-12-07-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-07-roadmap-sync-0000.md
   - inbox/pm/2026-12-07-roadmap-sync-0600.md
@@ -1152,3 +1175,23 @@ Durable rules reaffirmed:
 - people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; plain bullet under `###` ≠ GFM task → no enqueue; freeze when no next `###` M-id; **factory Done ≠ ROADMAP checkbox** (doc lag) → escalate human; sync never rewrites ROADMAP.
+
+### UPD 2026-12-12 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages + DLQ replay page):
+
+- `inbox/pm/2026-12-12-github-issue-check-empty-skip.md` — registry **8** · open=0 · explicit empty skip; Outcome `c2ac5e7f`; workspace registry `project_id` drift vs live API (seed overwrite risk on `deploy/agents.yaml`); factory-mcp 부재 → REST
+- `inbox/pm/2026-12-11-roadmap-sync-1200.md` / `…-1800.md` / `…-12-12-0000.md` / `…-12-12-roadmap-sync.md` — **aura** M5 ROADMAP open×2 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` **done** → **dedup skip**; doc-lag (factory Done ≠ checkbox); fork `didim-app-team/aura` `[x]` ≠ registry SSOT; crewrp/uni-semantic/scanbooks **no next ###**
+- `inbox/candidate/2026-12-12-issue-radar-today.md` + PM intent-pass — items=10 · today.yaml `ea92ada7` · `generated_at` 2026-12-11T23:01:03Z · empty-overwrite 미발동
+- `inbox/candidate/2026-12-12-publication-safety.md` — PASS clean-main (`6f39c847`) · no push/Hugo; Outcome `3d220dce` done
+- `inbox/candidate/2026-12-11-people-ssot-curation-18h.md` + PM intent-pass · `…-12-07-…` — stub→curated 0 · residual stub 39 · content diff 0; 부족≠실패
+- `inbox/aa|qa|ta/2026-12-07-*-weekly.md` · `inbox/mm/2026-12-07-mm-topic-radar.md` — quality/marketing yaml miss → skip (NF≠fail); askwho NXDOMAIN era for those ticks; see quality/marketing pages
+- `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` → [[wiki/Engineering/AI-Native-Engineering/Aura-M5-DLQ-Replay-Ops.md]]
+- Platform: Cursor `factory` MCP namespace often absent → Worker REST + persona session.cookie (`factory.didim.app`). create-once: same title/day reuse · POST≤1 (오늘 orphan dups sealed/noted on Active).
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.
+- people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id.
+

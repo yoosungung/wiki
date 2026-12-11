@@ -880,3 +880,8 @@
 | 2026-10-11 | ALREADY_COVERED | wiki/ | 1 | 스마트폰-환경의-LLM-서빙-기술-2026 §3.3 (v0.18.0) |
 | 2026-10-11 | CLEANUP | Root | 8 | D-2+ daily 2026-10-02…09 삭제; D-0(10-11)·D-1(10-10) 유지 |
 | 2026-10-11 | LINT | Root / wiki | ALL | INDEX META 2026-10-11; 데일리·연구_주제_관리 비고 갱신 |
+
+## 2026-12-12 km-wiki
+- SYNTHESIZE AgentSM + Aura-M5-DLQ-Replay-Ops
+- INBOX_DRAIN 17+2
+- ALREADY_COVERED tips unchanged

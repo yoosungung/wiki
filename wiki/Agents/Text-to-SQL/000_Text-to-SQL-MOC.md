@@ -7,6 +7,7 @@
 - [[wiki/Agents/Text-to-SQL/2026-04-26-T2SQL-Trends-Update.md]]
 - [[wiki/Agents/Text-to-SQL/AV-SQL-Agentic-Views-Spider-2-0.md]]
 - [[wiki/Agents/Text-to-SQL/Agentic-Semantic-Layer.md]]
+- [[wiki/Agents/Text-to-SQL/AgentSM-Semantic-Memory-Text-to-SQL.md]]
 - [[wiki/Agents/Text-to-SQL/Arctic-Text2SQL-R1-Reinforcement-Learning.md]]
 - [[wiki/Agents/Text-to-SQL/AskWise-Execution-Guided-Clarification.md]]
 - [[wiki/Agents/Text-to-SQL/Bridge-Database-Grounded-Disambiguation.md]]

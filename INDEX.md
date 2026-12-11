@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-11 | Root: wiki/
+[META] Updated: 2026-12-12 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,21 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+
+### UPD 2026-12-12 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-11···12-12 ops drain (github empty×8 · radar/pub/people · aura M5 doc-lag · weekly NF/mm · factory REST OK)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-11···12-12 ops (radar `ea92ada7` · pub PASS `6f39c847` · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-11/12 aura M5 Done≠ROADMAP doc-lag · crewrp/uni/scanbooks no next ###
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 12-12 open=0 explicit skip (registry 8)
+- [[wiki/Engineering/AI-Native-Engineering/Aura-M5-DLQ-Replay-Ops.md]] — DLQ replay dry_run/confirm · refuse aura.dlq.* loop
+- [[wiki/Agents/Text-to-SQL/AgentSM-Semantic-Memory-Text-to-SQL.md]] — arXiv:2601.15709 trajectory semantic memory (Spider2 Lite 44.8%)
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]] — 12-07 weekly NF drain (aa/qa/ta)
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Marketing-Yaml-Persona-Overlay-Pattern.md]] — 12-07 mm-topic-radar (factory write blocked that day)
+- Inbox drain: **17** (`status:inbox`) + **2** legacy non-status (aura DLQ · pm aura-m4 enqueue note) git rm
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc `v1.5.9rc2`) · Graphiti tip **v0.32.1** / watch **v1.0.0rc1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: new arXiv page AgentSM; tip bump 없음 (ALREADY_COVERED 유지)
+
 
 
 ### UPD 2026-12-11 (km-researcher)

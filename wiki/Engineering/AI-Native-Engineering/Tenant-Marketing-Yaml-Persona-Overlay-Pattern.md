@@ -4,8 +4,8 @@ id: tenant-marketing-yaml-persona-overlay-pattern
 title: "테넌트 marketing.yaml How/What 분리 및 마케팅 멘션 페르소나 오버레이 패턴"
 status: canonical
 owner: km
-updated: "2026-12-09"
-last_updated: "2026-12-09"
+updated: "2026-12-12"
+last_updated: "2026-12-12"
 review_after: "2027-02-17"
 sources:
   - inbox/mm/2026-11-30-mm-topic-radar.md
