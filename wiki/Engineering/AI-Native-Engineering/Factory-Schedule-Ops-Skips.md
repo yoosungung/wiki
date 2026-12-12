@@ -4,10 +4,27 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-12"
-last_updated: "2026-12-12"
+updated: "2026-12-13"
+last_updated: "2026-12-13"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-13-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-13-roadmap-sync-0000.md
+  - inbox/pm/2026-12-13-roadmap-sync-0600.md
+  - inbox/pm/2026-12-12-roadmap-sync-1200.md
+  - inbox/pm/2026-12-12-roadmap-sync-1800.md
+  - inbox/pm/2026-12-12-people-ssot-curation-intent-pass.md
+  - inbox/candidate/2026-12-13-issue-radar-today.md
+  - inbox/candidate/2026-12-13-publication-safety.md
+  - inbox/candidate/2026-12-12-people-ssot-curation-18h.md
+  - ticket:175eb4f0-398a-4358-b6c1-fb31069ea5c2
+  - ticket:c8753c22-3ba2-458c-9561-82d45d7268cf
+  - ticket:cfc9f7d3-f1e1-4127-a85e-93a25cad67bd
+  - ticket:6ebeefc0-c3e5-437b-a518-2094c1463cbb
+  - ticket:4f74cf01-ea27-460c-a46c-ac979461cb0a
+  - ticket:b991383b-1c5b-4784-822d-68e4280a012c
+  - sha:70ae8db6cbb10aef19c96301587464fdc2558706
+  - evidence:factory.didim.app-rest-ok
   - inbox/pm/2026-12-12-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-12-roadmap-sync.md
   - inbox/pm/2026-12-12-roadmap-sync-0000.md
@@ -1188,6 +1205,23 @@ Ops / schedule evidence folded (no new durable rule beyond existing pages + DLQ 
 - `inbox/aa|qa|ta/2026-12-07-*-weekly.md` · `inbox/mm/2026-12-07-mm-topic-radar.md` — quality/marketing yaml miss → skip (NF≠fail); askwho NXDOMAIN era for those ticks; see quality/marketing pages
 - `inbox/aura/2026-11-19-dlq-replay-ops-runbook.md` → [[wiki/Engineering/AI-Native-Engineering/Aura-M5-DLQ-Replay-Ops.md]]
 - Platform: Cursor `factory` MCP namespace often absent → Worker REST + persona session.cookie (`factory.didim.app`). create-once: same title/day reuse · POST≤1 (오늘 orphan dups sealed/noted on Active).
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.
+- people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id.
+
+### UPD 2026-12-13 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages + MERIT research page):
+
+- `inbox/pm/2026-12-13-github-issue-check-empty-skip.md` — registry **8** · open=0 · explicit empty skip; Outcome `c8753c22` Done; factory-mcp 부재 → REST
+- `inbox/pm/2026-12-12-roadmap-sync-1200.md` / `…-1800.md` / `…-12-13-0000.md` / `…-12-13-0600.md` — **aura** M5 ROADMAP open×2 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` **done** → **dedup skip**; doc-lag; crewrp/uni-semantic/scanbooks **no next ###**; ticketless → outcome on M5 mile (no orphan)
+- `inbox/candidate/2026-12-13-issue-radar-today.md` — items=9 · today.yaml **`70ae8db6`** · `generated_at` 2026-12-12T23:01:18Z · empty-overwrite 미발동
+- `inbox/candidate/2026-12-13-publication-safety.md` — PASS clean-main (`ea92ada7`) · no push/Hugo; Outcome `4f74cf01`
+- `inbox/candidate/2026-12-12-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual stub 39 · content diff 0; 부족≠실패; ticket `b991383b`
+- Platform: Cursor `factory` MCP namespace often absent → Worker REST + persona session.cookie (`factory.didim.app`). create-once: same title/day reuse · POST≤1.
 
 Durable rules reaffirmed:
 - github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.

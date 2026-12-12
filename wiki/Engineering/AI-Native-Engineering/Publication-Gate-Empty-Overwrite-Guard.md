@@ -4,10 +4,19 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-12"
-last_updated: "2026-12-12"
+updated: "2026-12-13"
+last_updated: "2026-12-13"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-13-issue-radar-today.md
+  - inbox/candidate/2026-12-13-publication-safety.md
+  - inbox/candidate/2026-12-12-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-12-people-ssot-curation-intent-pass.md
+  - ticket:6ebeefc0-c3e5-437b-a518-2094c1463cbb
+  - ticket:4f74cf01-ea27-460c-a46c-ac979461cb0a
+  - ticket:b991383b-1c5b-4784-822d-68e4280a012c
+  - sha:70ae8db6cbb10aef19c96301587464fdc2558706
+  - sha:ea92ada7a90785ddbd8d2d8ce482f41ebc863f4f
   - inbox/candidate/2026-12-12-issue-radar-today.md
   - inbox/candidate/2026-12-12-publication-safety.md
   - inbox/candidate/2026-12-11-people-ssot-curation-18h.md
@@ -563,4 +572,10 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-07 18h (late drain): stub→curated **0**; residual stub **39**; `factory.askwho.net` NXDOMAIN → ticket IO blocked that day.
 - issue-radar 2026-12-12: items=10 · today.yaml **`ea92ada7`** · `generated_at` 2026-12-11T23:01:03Z · empty-overwrite 미발동; PM intent-pass `5bd340d2`.
 - publication-safety 2026-12-12: exit 0 PASS; clean-main HEAD=`6f39c847`==origin/main → Done without push/Hugo (ticket `3d220dce`).
+
+## Ops 2026-12-12···13
+
+- people-ssot 2026-12-12 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`ea92ada7`). 부족≠실패. PM intent-pass on Active `b991383b`.
+- issue-radar 2026-12-13: items=**9** · today.yaml **`70ae8db6`** · `generated_at` 2026-12-12T23:01:18Z · empty-overwrite 미발동 (ticket `6ebeefc0`).
+- publication-safety 2026-12-13: exit 0 PASS; clean-main HEAD=`ea92ada7`==origin/main → Done without push/Hugo (ticket `4f74cf01`).
 

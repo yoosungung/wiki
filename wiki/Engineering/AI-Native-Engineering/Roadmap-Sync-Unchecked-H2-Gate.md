@@ -4,10 +4,16 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-12"
-last_updated: "2026-12-12"
+updated: "2026-12-13"
+last_updated: "2026-12-13"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-12-roadmap-sync-1200.md
+  - inbox/pm/2026-12-12-roadmap-sync-1800.md
+  - inbox/pm/2026-12-13-roadmap-sync-0000.md
+  - inbox/pm/2026-12-13-roadmap-sync-0600.md
+  - ticket:cfc9f7d3-f1e1-4127-a85e-93a25cad67bd
+  - https://github.com/yoosungung/aura/blob/c1127f5/ROADMAP.md
   - inbox/pm/2026-12-12-roadmap-sync.md
   - inbox/pm/2026-12-12-roadmap-sync-0000.md
   - inbox/pm/2026-12-11-roadmap-sync-1200.md
@@ -443,3 +449,10 @@ type: "wiki"
 - **1203 sync:** aura current=`## M3` (1× optional F1 `- [ ]`); mile+child already **done** → dedup `created=0`; **M4 blocked** (doc lag, not a sync bug). crewrp/scanbooks incomplete 0 → `no next ###`; uni-semantic Phase 4 MCP open → dedup.
 - Ticket `502e7094`: F1을 일시 `[x] (미실시…)`로 닫아 M3 incomplete=0 (PR #45) → 이후 **안 A 채택** (`[-]`/`[~]`); skill SoR `roadmap-sync.md` + aura PR #46 F1→`[-]` + 범례.
 - 교훈: 선택 게이트 미발화 항목을 `[ ]`로 두면 다음 `##`가 영구 스톨. 미실시는 `- [-]` (+ 사유).
+
+## Ops 2026-12-12···13
+
+- **2026-12-12 12:00 / 18:00 · 2026-12-13 00:00 / 06:00** (registry 4: aura / crewrp / uni-semantic / scanbooks): **aura** current=`## M5` open `- [ ]`×2 @c1127f5 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` already **done** → **dedup skip** · created=0 · no demote · kickoff N/A. Doc-lag: factory Done ≠ ROADMAP checkbox; sync never rewrites ROADMAP.
+- **crewrp / uni-semantic / scanbooks**: incomplete H2=0 → pass-gate → **no next ###** (`\bM{n}` missing) → invent 금지.
+- Ticketless schedule → outcome on M5 mile (no orphan Outcome). factory-mcp 부재 → REST+session.cookie.
+

@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-12 | Root: wiki/
+[META] Updated: 2026-12-13 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,17 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+
+### UPD 2026-12-13 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-12···12-13 ops drain (github empty×8 · radar/pub/people · aura M5 doc-lag · factory REST OK)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-12···12-13 ops (radar `70ae8db6` · pub PASS `ea92ada7` · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-12/13 aura M5 Done≠ROADMAP doc-lag · crewrp/uni/scanbooks no next ###
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 12-13 open=0 explicit skip (registry 8)
+- [[wiki/Agents/Text-to-SQL/MERIT-Dual-Level-Memory-Retrieval.md]] — arXiv:2606.00547 episode+turn RL retrieval (BIRD-Interact)
+- Inbox drain: **9** (`status:inbox`) git rm
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc `v1.5.9rc2`) · Graphiti tip **v0.32.1** / watch **v1.0.0rc1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: new arXiv page MERIT; tip bump 없음 (ALREADY_COVERED 유지)
 
 
 ### UPD 2026-12-12 (km-researcher)
