@@ -3,10 +3,13 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-13"
-last_updated: "2026-12-13"
+updated: "2026-12-14"
+last_updated: "2026-12-14"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2026-12-14-github-issue-check-empty-skip.md
+  - ticket:45b4ccee-108e-497c-bb3e-eea9e6c1e832
+  - ticket:7952fed0-c3da-4820-acaf-703e9c6c7bdf
   - inbox/pm/2026-12-13-github-issue-check-empty-skip.md
   - ticket:c8753c22-3ba2-458c-9561-82d45d7268cf
   - inbox/pm/2026-12-12-github-issue-check-empty-skip.md
@@ -264,6 +267,13 @@ type: "wiki"
 - Registry `.cursor/github-issues-registry.json` **8** repos (sw-factory, crewrp, sql-mcp, rhwp_batch, aura, candidate.win, uni-semantic, scanbooks); invent 금지.
 - `gh issue list --state open` → all open=0 → created=[] · commented=[] · explicit skip (실패 아님). Outcome `c8753c22` Done; create-once `ticket.id` unwrap.
 - Actions/CD failure watch remains ta (out of scope).
+
+## Ops 2026-12-14
+
+- Registry `.cursor/github-issues-registry.json` **8** repos (`client_id`+`project_id` only); invent 금지.
+- `gh issue list --state open --limit 50` → all open=0 → created=[] · explicit skip (실패 아님). Outcome `7952fed0`.
+- Actions/CD failure watch remains ta (out of scope).
+
 
 ## 🔗 관련 문서
 

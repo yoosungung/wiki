@@ -4,10 +4,25 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-13"
-last_updated: "2026-12-13"
+updated: "2026-12-14"
+last_updated: "2026-12-14"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-14-github-issue-check-empty-skip.md
+  - inbox/pm/2026-12-14-roadmap-sync-0000.md
+  - inbox/pm/2026-12-14-roadmap-sync-0600.md
+  - inbox/pm/2026-12-13-roadmap-sync-1200.md
+  - inbox/pm/2026-12-13-roadmap-sync-1800.md
+  - inbox/pm/2026-12-13-people-ssot-curation-intent-pass.md
+  - inbox/candidate/2026-12-14-issue-radar-today.md
+  - inbox/candidate/2026-12-14-publication-safety.md
+  - inbox/candidate/2026-12-13-people-ssot-curation-18h.md
+  - ticket:45b4ccee-108e-497c-bb3e-eea9e6c1e832
+  - ticket:7952fed0-c3da-4820-acaf-703e9c6c7bdf
+  - ticket:52160241-852e-4096-a282-a0a985d063fc
+  - ticket:9e204e87-c19e-40bb-a824-f2100ff1c344
+  - ticket:a0f00f0e-3b19-4797-ba0a-2d0157d1db43
+  - sha:13ac0231b485051e48a5c20bf5924a404ef7a74d
   - inbox/pm/2026-12-13-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-13-roadmap-sync-0000.md
   - inbox/pm/2026-12-13-roadmap-sync-0600.md
@@ -1229,3 +1244,20 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id.
 
+
+### UPD 2026-12-14 (km-wiki drain)
+
+Ops / schedule evidence folded (no new durable rule beyond existing pages + EnterpriseMem-Bench research page):
+
+- `inbox/pm/2026-12-14-github-issue-check-empty-skip.md` — registry **8** · open=0 · explicit empty skip; Outcome `7952fed0`; factory-mcp 부재 → REST
+- `inbox/pm/2026-12-13-roadmap-sync-1200.md` / `…-1800.md` / `…-12-14-0000.md` / `…-12-14-0600.md` — **aura** M5 ROADMAP open×2 @c1127f5 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` **done** → **dedup skip**; doc-lag; **fork drift**: didim-app-team/aura M5 cache+budget `[x]` vs yoosungung open (registry clone stays yoosungung until catch-up); crewrp/uni-semantic/scanbooks **no next ###**; ticketless → outcome on M5 mile
+- `inbox/candidate/2026-12-14-issue-radar-today.md` — items=10 · today.yaml **`13ac0231`** · `generated_at` 2026-12-13T23:01:15Z · empty-overwrite 미발동
+- `inbox/candidate/2026-12-14-publication-safety.md` — PASS clean-main (`70ae8db6`) · no push/Hugo; Outcome `9e204e87`
+- `inbox/candidate/2026-12-13-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual stub 39 · content diff 0 @`70ae8db6`; 부족≠실패; ticket `52160241`
+- Platform: Cursor `factory` MCP namespace often absent → Worker REST + persona session.cookie (`factory.didim.app`). create-once: same title/day reuse · POST≤1.
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.
+- people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id; registry fork tip is SoR until upstream ROADMAP catches up.
