@@ -1,13 +1,21 @@
 ---
 
+
 id: tenant-quality-yaml-gate-skip-pattern
 title: "테넌트 quality.yaml 게이트 키 누락 시 skip (NF 미생성)"
 status: canonical
 owner: km
-updated: "2026-12-12"
-last_updated: "2026-12-12"
+updated: "2026-12-15"
+last_updated: "2026-12-15"
 review_after: "2027-01-13"
 sources:
+  - inbox/aa/2026-12-14-aa-clean-weekly.md
+  - inbox/qa/2026-12-14-qa-bulk-weekly.md
+  - inbox/ta/2026-12-14-ta-load-weekly.md
+  - ticket:b76b425a-09b4-431b-871c-20b19ba49682
+  - ticket:554a3bf0-9b6a-4c6c-ad73-a4b86bc70972
+  - ticket:c33019ab-56c3-4d0f-adc0-d8d6784bd839
+  - ticket:92792578-ddcc-4d77-9c8b-c61754cf73fc
   - inbox/aa/2026-11-30-aa-clean-weekly.md
   - inbox/qa/2026-11-30-qa-bulk-weekly.md
   - inbox/ta/2026-11-30-ta-load-weekly.md
@@ -263,3 +271,11 @@ Pattern reuse: missing yaml ≠ fail; aura unrelated-histories → [[wiki/Engine
 - [[wiki/Engineering/AI-Native-Engineering/MCP-Python-Package-Skew-Import-Failure.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Wiki-Synthesis-Policy.md]]
 - [[wiki/Agents/Text-to-SQL/Spider2-Quality-Gate-nl2sql.md]]
+
+## 2026-12-14 주간 NF (ta/aa/qa)
+
+- Registry **8**: quality.yaml 전수 부재 → clean_code / bulk_api·opik / load.command **skip** (≠ fail); High/Med NF New=0.
+- Sync notes: **ta** tip sync OK; **aa** aura diverged (ahead/behind) → ff-only fail (blocker on Outcome only); **qa** sw-factory dirty WT (`package-lock.json`, no stash) + aura diverged.
+- Factory health (qa): `GET /api/health` → 200 `ok` — `qa: pass health`.
+- Pattern unchanged: missing yaml gate key → skip, no NF.
+

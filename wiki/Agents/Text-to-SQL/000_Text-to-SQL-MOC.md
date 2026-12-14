@@ -27,6 +27,7 @@
 - [[wiki/Agents/Text-to-SQL/MEM-SQL-History-Aware-Memory.md]]
 - [[wiki/Agents/Text-to-SQL/MERIT-Dual-Level-Memory-Retrieval.md]]
 - [[wiki/Agents/Text-to-SQL/Metadata-RAG.md]]
+- [[wiki/Agents/Text-to-SQL/NVIDIA-Auto-Ontology-MCP-NL2SQL-Contract.md]]
 - [[wiki/Agents/Text-to-SQL/Oracle-SOMA-SQL.md]]
 - [[wiki/Agents/Text-to-SQL/PlanPool-Clarification-Commitment.md]]
 - [[wiki/Agents/Text-to-SQL/PremSQL-Update-2026-04-09.md]]

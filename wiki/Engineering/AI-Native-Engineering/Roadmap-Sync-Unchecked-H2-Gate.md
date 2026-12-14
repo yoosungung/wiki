@@ -1,13 +1,21 @@
 ---
 
+
 id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-14"
-last_updated: "2026-12-14"
+updated: "2026-12-15"
+last_updated: "2026-12-15"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-14-roadmap-sync-1200.md
+  - inbox/pm/2026-12-14-roadmap-sync-1800.md
+  - inbox/pm/2026-12-15-roadmap-sync-0000.md
+  - inbox/pm/2026-12-15-roadmap-sync-0600.md
+  - ticket:b76b425a-09b4-431b-871c-20b19ba49682
+  - ticket:cfc9f7d3-f1e1-4127-a85e-93a25cad67bd
+  - https://github.com/yoosungung/aura/blob/c1127f5/ROADMAP.md
   - inbox/pm/2026-12-13-roadmap-sync-1200.md
   - inbox/pm/2026-12-13-roadmap-sync-1800.md
   - inbox/pm/2026-12-14-roadmap-sync-0000.md
@@ -469,3 +477,11 @@ type: "wiki"
 - **Fork drift**: didim-app-team/aura M5 cache+budget already `[x]`; registry clone (yoosungung) remains SoR until upstream ROADMAP catches up — sync does not rewrite ROADMAP / does not switch fork tip ad hoc.
 - **crewrp / uni-semantic / scanbooks**: incomplete H2=0 → pass-gate → **no next ###** → invent 금지.
 - Ticketless schedule → outcome on M5 mile (no orphan Outcome). factory-mcp 부재 → REST+session.cookie.
+
+## Ops 2026-12-14···15
+
+- **2026-12-14 12:00 / 18:00 · 2026-12-15 00:00 / 06:00** (registry 4): **aura** current=`## M5` open `- [ ]`×2 @c1127f5 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` already **done** → **dedup skip** · created=0 · no demote · kickoff N/A.
+- **Fork drift**: didim-app-team/aura M5 cache+budget already `[x]` (tips vary by run); registry clone (yoosungung) remains SoR until upstream ROADMAP catches up — sync does not rewrite ROADMAP.
+- **crewrp / uni-semantic / scanbooks**: incomplete H2=0 → pass-gate → **no next ###** → invent 금지. Some runs: registry `project_id` 403 (membership) → parse-only.
+- Ticketless schedule → outcome on M5 mile (no orphan Outcome). factory-mcp 부재 → REST+session.cookie.
+

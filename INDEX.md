@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-13 | Root: wiki/
+[META] Updated: 2026-12-15 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,20 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-15 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-14···12-15 ops drain (github empty×8 · radar/pub/people · aura M5 doc-lag + fork drift · aa/qa/ta quality skip · mm MCP hits)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-14···12-15 ops (radar `9600c1e5` · pub PASS `13ac0231` · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-14/15 aura M5 Done≠ROADMAP doc-lag · didim fork `[x]` drift · crewrp/uni/scanbooks no next ###
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 12-15 open=0 explicit skip (registry 8)
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]] — 12-14 weekly NF: quality.yaml 0/8 → skip
+- [[wiki/Agents/Text-to-SQL/NVIDIA-Auto-Ontology-MCP-NL2SQL-Contract.md]] — MCP question vs SQL contract + Auto Ontology latency tradeoff
+- Inbox drain: **13** (`status:inbox`) git rm
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc tip `v1.5.9rc2`) · Graphiti tip **v0.32.1** / watch **v1.0.0rc1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: new Auto Ontology / MCP NL2SQL contract page; tip bump 없음 (ALREADY_COVERED 유지)
+
+
+
 
 ### UPD 2026-12-14 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-13···12-14 ops drain (github empty×8 · radar/pub/people · aura M5 doc-lag + fork drift · factory REST OK)

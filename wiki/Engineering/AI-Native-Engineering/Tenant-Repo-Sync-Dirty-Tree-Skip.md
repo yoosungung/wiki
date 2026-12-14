@@ -1,12 +1,16 @@
 ---
+
 id: tenant-repo-sync-dirty-tree-skip
 title: "tenant-repo-sync: dirty working tree → skip sync (no stash)"
 status: canonical
 owner: km
-updated: "2026-11-03"
-last_updated: "2026-11-03"
+updated: "2026-12-15"
+last_updated: "2026-12-15"
 review_after: "2027-01-05"
 sources:
+  - inbox/qa/2026-12-14-qa-bulk-weekly.md
+  - inbox/aa/2026-12-14-aa-clean-weekly.md
+  - ticket:b76b425a-09b4-431b-871c-20b19ba49682
   - inbox/qa/2026-11-02-qa-bulk-weekly.md
   - inbox/aa/2026-11-02-aa-clean-weekly.md
   - inbox/qa/2026-10-26-qa-bulk-weekly.md
@@ -50,6 +54,13 @@ type: "wiki"
 - 레지스트리 4 repo (`sw-factory` / `crewrp` / `sql-mcp` / `rhwp_batch`; `uni-tutor`는 레지스트리 밖).
 - `qa-bulk-weekly`에서 `sw-factory` dirty (`package.json`/`package-lock.json`, no stash, HEAD `690c726` behind `origin/main` `8e6f8af` by 72) → skip sync (`origin/main`도 `quality.yaml` 부재).
 - `crewrp` (`47f0340`), `sql-mcp` (`37da574`), `rhwp_batch` (`642974c`): clean sync 후 `quality.yaml` 없음 → `bulk_api`/`opik`/`clean_code` skip; factory `GET /api/health` 200 `{"ok":true,"service":"sw-factory-workers"}`.
+
+
+## 2026-12-14 사례 (qa / aa)
+
+- `qa-bulk-weekly`: `sw-factory` dirty (`package-lock.json`, no stash) → skip sync; `aura` diverged (ahead 125 / behind 250) → ff-only 불가.
+- `aa-clean-weekly`: tip sync 7/8 OK; **aura** diverged → ff-only 실패 (stash/force 금지; blocker only on schedule Outcome).
+- Diverged main ≠ dirty WT — both are non-force skips; gate still skip when quality.yaml absent → NF=0.
 
 ## 🔗 관련 문서
 

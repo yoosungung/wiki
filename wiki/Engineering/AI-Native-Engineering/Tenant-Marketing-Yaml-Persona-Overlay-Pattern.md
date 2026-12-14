@@ -1,13 +1,20 @@
 ---
 
+
 id: tenant-marketing-yaml-persona-overlay-pattern
 title: "테넌트 marketing.yaml How/What 분리 및 마케팅 멘션 페르소나 오버레이 패턴"
 status: canonical
 owner: km
-updated: "2026-12-12"
-last_updated: "2026-12-12"
+updated: "2026-12-15"
+last_updated: "2026-12-15"
 review_after: "2027-02-17"
 sources:
+  - inbox/mm/2026-12-14-mm-topic-radar.md
+  - ticket:b76b425a-09b4-431b-871c-20b19ba49682
+  - ticket:1984df3c-dc78-4266-b1aa-9a6ca2f46752
+  - https://dev.to/nlqueries/comparing-nl2sql-tools-that-integrate-with-mcp-clients-8b7
+  - https://dev.to/maruhana/text-to-sql-for-data-that-cant-leave-auto-ontology-on-sql-server-with-a-local-llm-vs-passing-21bh
+  - https://github.com/NVIDIA/auto-ontology
   - inbox/mm/2026-11-30-mm-topic-radar.md
   - inbox/pm/2026-11-30-opendockit-mm-radar-hitl.md
   - inbox/pm/2026-11-30-sql-mcp-velog-mm-radar-hitl.md
@@ -120,3 +127,11 @@ macmini seed: [[wiki/Engineering/AI-Native-Engineering/Mm-Macmini-Server-Deploy.
 - [[wiki/Engineering/AI-Native-Engineering/Persona-Bundle-When-Agents-Yaml-Missing.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]]
 - [[wiki/Engineering/AI-Native-Engineering/Wiki-Synthesis-Policy.md]]
+
+## Ops 2026-12-14 (mm-topic-radar)
+
+- Registry 6 synced; only **sql-mcp** had `.factory/marketing.yaml` → ran; **5** missing-yaml skips (≠ fail).
+- Fresh public hits (≤30d): MCP NL2SQL tool-contract compare · local Auto Ontology vs full-schema dump · enterprise benchmark gap · safe local Text-to-SQL · NVIDIA Auto Ontology semantic layer.
+- HITL drafts only on factory candidate; **external posts: 0**. Outcome `1984df3c` Done (create-once).
+- Research promote: [[wiki/Agents/Text-to-SQL/NVIDIA-Auto-Ontology-MCP-NL2SQL-Contract.md]].
+
