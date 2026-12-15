@@ -5,10 +5,17 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-16"
+last_updated: "2026-12-16"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-16-roadmap-sync-0000-empty-registry.md
+  - inbox/pm/2026-12-16-roadmap-sync-0600-empty-registry.md
+  - inbox/pm/2026-12-15-roadmap-sync-1800.md
+  - ticket:e730d959-4798-4872-b376-e3bbacca8a1d
+  - ticket:cfc9f7d3-f1e1-4127-a85e-93a25cad67bd
+  - file:.cursor/roadmap-registry.json
+  - file:deploy/agents.yaml
   - inbox/pm/2026-12-15-roadmap-sync-1200.md
   - inbox/pm/2026-12-14-roadmap-sync-1200.md
   - inbox/pm/2026-12-14-roadmap-sync-1800.md
@@ -485,4 +492,9 @@ type: "wiki"
 - **Fork drift**: didim-app-team/aura M5 cache+budget already `[x]` (tips vary by run); registry clone (yoosungung) remains SoR until upstream ROADMAP catches up — sync does not rewrite ROADMAP.
 - **crewrp / uni-semantic / scanbooks**: incomplete H2=0 → pass-gate → **no next ###** → invent 금지. Some runs: registry `project_id` 403 (membership) → parse-only.
 - Ticketless schedule → outcome on M5 mile (no orphan Outcome). factory-mcp 부재 → REST+session.cookie.
+
+## Ops 2026-12-15···16
+
+- **2026-12-15 18:00** (prior registry path): **aura** current=`## M5` open `- [ ]`×2 @c1127f5 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` already **done** → **dedup skip** · created=0 · no demote · kickoff N/A. crewrp/uni-semantic/scanbooks **no next ###**. Outcome on M5 mile (ticketless).
+- **2026-12-16 00:00 / 06:00**: `.cursor/roadmap-registry.json` = `{"repos": []}` → skill **empty-registry no-op** (tickets created=0). `deploy/agents.yaml` `pm.roadmaps[]` still lists crewrp · aura · uni-semantic · scanbooks but was **not materialized** into registry; factory development+git visible (bpm · loom · aura/`aura_dev` · rhwp-batch) also unseeded. Prior mile `cfc9f7d3` get_ticket → **404** (stale agents.yaml project_id drift). Ops: re-seed/writeDerivedRegistries before next sync can enqueue.
 

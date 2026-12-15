@@ -3,10 +3,13 @@ id: rhwp-batch-v092-upstream-vendor
 title: "rhwp_batch v0.9.2: upstream tag · nested vendor"
 status: canonical
 owner: km
-updated: "2026-12-07"
-last_updated: "2026-12-07"
+updated: "2026-12-16"
+last_updated: "2026-12-16"
 review_after: "2027-03-07"
 sources:
+  - inbox/rhwp_batch/2026-12-16-rhwp-upstream-check-noop.md
+  - ticket:5e750550-4c00-47f3-9ef0-74ff1ab2ac50
+  - https://github.com/didim-app-team/rhwp-batch/releases/tag/v0.9.2
   - inbox/rhwp_batch/2026-12-07-rhwp-upstream-v0.9.2-vendor-nest.md
   - https://github.com/edwardkim/rhwp/releases/tag/v0.9.2
   - https://github.com/yoosungung/rhwp_batch/pull/10
@@ -27,3 +30,9 @@ Extends [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor
 - Gate: `cargo test -p rhwp-batch` (20 passed). PR [#10](https://github.com/yoosungung/rhwp_batch/pull/10).
 - Tag `v0.9.2` only after merge (no force). Upstream: [edwardkim/rhwp v0.9.2](https://github.com/edwardkim/rhwp/releases/tag/v0.9.2).
 - Factory Outcome during sync: `factory.askwho.net` NXDOMAIN → ticket create/comment deferred (wiki evidence only).
+
+## Ops 2026-12-16 tip check (noop)
+
+- edwardkim/rhwp latest still **v0.9.2** — no newer release; schedule noop.
+- Shipping SoR: `didim-app-team/rhwp-batch` vendored `rhwp/`=0.9.2 + annotated tag/Release assets green (ticket `5e750550` Done; marker `<!-- rhwp-upstream:v0.9.2 -->` → dedup, no second ticket).
+- Drift: persona/`agents.yaml` still lists `yoosungung/rhwp_batch` (main tip **0.9.1**, open PR #10). Canonical sync+tag landed on didim-app-team — treat didim Release as tip until yoosungung merges/catch-up.

@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-15 | Root: wiki/
+[META] Updated: 2026-12-16 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,17 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-16 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-15···12-16 ops drain (empty-registry no-op · radar/pub/people · rhwp v0.9.2 noop · pm-checkpoint EXCLUDE×10)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-15···12-16 ops (radar `ce266bb9` · pub PASS `9600c1e5` · people stub0×39)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-15/16 aura M5 doc-lag · **empty registry** no-op · mile 404 drift
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.2-Upstream-Vendor.md]] — tip still v0.9.2; didim shipping SoR · yoosungung drift
+- Inbox drain: **19** (`status:inbox`) — promote 9 + EXCLUDE_PROGRESS pm-checkpoint×10 → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc tip `v1.5.9rc2`) · Graphiti tip **v0.32.1** / watch **v1.0.0rc1** / MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · Supermemory **server-v0.0.9**
+- Research: tip bump 없음 (ALREADY_COVERED 유지); Graphiti **v1.0.0rc1** watch only
+
+
 
 ### UPD 2026-12-15 (km-researcher)
 - [[wiki/Models/RL/VPO-Vector-Policy-Optimization-Diversity.md]] — VPO (arXiv:2605.22817) 다중 후보 롤아웃 + 벡터 보상 난수 가중치 RL

@@ -5,10 +5,21 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-16"
+last_updated: "2026-12-16"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-16-issue-radar-today.md
+  - inbox/candidate/2026-12-16-publication-safety.md
+  - inbox/candidate/2026-12-15-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-16-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-15-people-ssot-curation-intent-pass.md
+  - ticket:e730d959-4798-4872-b376-e3bbacca8a1d
+  - ticket:3bd73c20-1b36-46c8-9ad8-cd66a8e7909f
+  - ticket:9148a9b1-c9c5-4a9e-bea1-e80e0f90deb8
+  - ticket:9f11cf00-d930-4a8b-a2da-325bb8a2a1f2
+  - sha:ce266bb994048441c11647690b9306bfb62fa755
+  - sha:9600c1e5a21589e3255d7ec1c8616fb2ff62cbb4
   - inbox/candidate/2026-12-15-issue-radar-today.md
   - inbox/candidate/2026-12-15-publication-safety.md
   - inbox/candidate/2026-12-14-people-ssot-curation-18h.md
@@ -611,4 +622,10 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-14 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`13ac0231`). 부족≠실패. ticket `c512fe2d`.
 - issue-radar 2026-12-15: items=**10** · today.yaml **`9600c1e5`** · `generated_at` 2026-12-14T23:01:07Z · empty-overwrite 미발동 (ticket `2da1f848`); PM intent-pass.
 - publication-safety 2026-12-15: exit 0 PASS; clean-main HEAD=`13ac0231`==origin/main → Done without push/Hugo (ticket `3fb45893`).
+
+## Ops 2026-12-15···16
+
+- people-ssot 2026-12-15 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`9600c1e5`). 부족≠실패. ticket `9f11cf00`; PM intent-pass.
+- issue-radar 2026-12-16: items=**10** · today.yaml **`ce266bb9`** · `generated_at` 2026-12-15T23:01:09Z · empty-overwrite 미발동 (ticket `3bd73c20`); PM intent-pass.
+- publication-safety 2026-12-16: exit 0 PASS; clean-main HEAD=`9600c1e5`==origin/main → Done without push/Hugo (ticket `9148a9b1`).
 

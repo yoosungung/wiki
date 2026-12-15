@@ -5,10 +5,25 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-16"
+last_updated: "2026-12-16"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-16-roadmap-sync-0000-empty-registry.md
+  - inbox/pm/2026-12-16-roadmap-sync-0600-empty-registry.md
+  - inbox/pm/2026-12-15-roadmap-sync-1800.md
+  - inbox/pm/2026-12-16-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-15-people-ssot-curation-intent-pass.md
+  - inbox/candidate/2026-12-16-issue-radar-today.md
+  - inbox/candidate/2026-12-16-publication-safety.md
+  - inbox/candidate/2026-12-15-people-ssot-curation-18h.md
+  - inbox/rhwp_batch/2026-12-16-rhwp-upstream-check-noop.md
+  - ticket:e730d959-4798-4872-b376-e3bbacca8a1d
+  - ticket:3bd73c20-1b36-46c8-9ad8-cd66a8e7909f
+  - ticket:9148a9b1-c9c5-4a9e-bea1-e80e0f90deb8
+  - ticket:9f11cf00-d930-4a8b-a2da-325bb8a2a1f2
+  - ticket:5e750550-4c00-47f3-9ef0-74ff1ab2ac50
+  - sha:ce266bb994048441c11647690b9306bfb62fa755
   - inbox/pm/2026-12-15-github-issue-check-empty-skip.md
   - inbox/pm/2026-12-14-roadmap-sync-1200.md
   - inbox/pm/2026-12-14-roadmap-sync-1800.md
@@ -1297,4 +1312,24 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id; registry fork tip is SoR until upstream ROADMAP catches up.
 - quality.yaml / marketing.yaml 부재 → skip ≠ fail (NF New=0).
+
+### UPD 2026-12-16 (km-wiki drain)
+
+Ops / schedule evidence folded (durable: empty-registry no-op + rhwp tip still v0.9.2):
+
+- `inbox/pm/2026-12-16-roadmap-sync-0000-empty-registry.md` / `…-0600-…` — registry `repos:[]` → **empty-registry no-op**; agents.yaml roadmaps not materialized; mile `cfc9f7d3` 404 drift
+- `inbox/pm/2026-12-15-roadmap-sync-1800.md` — aura M5 doc-lag dedup skip · crewrp/uni/scanbooks no next ###
+- `inbox/candidate/2026-12-16-issue-radar-today.md` + PM intent-pass — items=10 · today.yaml **`ce266bb9`** · empty-overwrite 미발동; Outcome `3bd73c20`
+- `inbox/candidate/2026-12-16-publication-safety.md` — PASS clean-main (`9600c1e5`) · no push/Hugo; Outcome `9148a9b1`
+- `inbox/candidate/2026-12-15-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual 39 · no commit; ticket `9f11cf00`
+- `inbox/rhwp_batch/2026-12-16-rhwp-upstream-check-noop.md` — upstream still **v0.9.2**; shipping `didim-app-team/rhwp-batch` tagged; `yoosungung/rhwp_batch` drift (main 0.9.1, PR #10); marker ticket `5e750550` Done → dedup
+- EXCLUDE_PROGRESS: pm-checkpoint×10 (scanbooks MCP retest quiet/empty/`waiting_for_approval` status logs) → `git rm` only
+- Platform: factory MCP available this session (`get_ticket`/`create_ticket`); create-once title/day reuse · POST≤1 (MCP status=`in_progress` 400 → REST default backlog then PATCH).
+
+Durable rules reaffirmed:
+- github-issue-check open=0 → explicit empty skip; create-once = `ticket.id` · same title/day reuse · POST≤1.
+- people-ssot: allowlist miss → residual stubs OK; empty content diff → no commit.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id; **empty registry → no-op** (reseed Ops, not New fail).
+- rhwp upstream tip unchanged → noop + marker Done dedup (no second ticket).
 

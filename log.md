@@ -893,3 +893,11 @@
 | 2026-12-15 | ALREADY_COVERED | wiki/ | 5 | LiteRT-LM v0.20.2; WebLLM v0.2.89; Graphiti v0.32.1/mcp-v1.1.5; LightRAG v1.5.8; Supermemory server-v0.0.9 |
 | 2026-12-15 | CLEANUP | raw/, Root | 12 | 합성 완료 `raw/*.md` 11건 삭제; D-3 데일리(`2026-12-12.md`) 삭제; D-0(`2026-12-15.md`) 생성 |
 | 2026-12-15 | LINT | Root / wiki | ALL | `INDEX.md`, `log.md`, `연구_주제_관리.md` 동기화 및 YAML/KaTeX/경로 링크 무결성 점검 완료 |
+
+## 2026-12-16 km-wiki
+| 2026-12-16 | INBOX_DRAIN | inbox/{pm,candidate,rhwp_batch} | 19 | promote 9 → Ops/PubGate/Roadmap/Rhwp; EXCLUDE_PROGRESS pm-checkpoint×10; git rm |
+| 2026-12-16 | RESEARCH | 연구_주제_관리.md | 12 | wiki-first+웹 tip: LiteRT-LM v0.20.2 · WebLLM v0.2.89 · Graphiti v0.32.1/v1.0.0rc1/mcp-v1.1.5 · LightRAG v1.5.8/v1.5.9rc2 · Supermemory server-v0.0.9 |
+| 2026-12-16 | ALREADY_COVERED | wiki/ | 5 | tip bump 없음 (Graphiti v1.0.0rc1 watch only) |
+| 2026-12-16 | SYNTHESIZE | wiki/Engineering/AI-Native-Engineering | 4 | Factory-Schedule-Ops-Skips · Publication-Gate · Roadmap-Sync (empty-registry) · Rhwp-Batch-V0.9.2 |
+| 2026-12-16 | CLEANUP | inbox/, Root | 19+1 | inbox 19 git rm; D-0 `2026-12-16.md` 생성; D-1 `2026-12-15.md` 유지 |
+| 2026-12-16 | LINT | Root / wiki | ALL | INDEX META · 연구_주제_관리 비고 · log 동기화 |
