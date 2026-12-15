@@ -9,6 +9,7 @@ updated: "2026-12-15"
 last_updated: "2026-12-15"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-15-roadmap-sync-1200.md
   - inbox/pm/2026-12-14-roadmap-sync-1200.md
   - inbox/pm/2026-12-14-roadmap-sync-1800.md
   - inbox/pm/2026-12-15-roadmap-sync-0000.md

@@ -55,6 +55,18 @@
 ## 📌 KEY_FILE_LIST
 
 ### UPD 2026-12-15 (km-researcher)
+- [[wiki/Models/RL/VPO-Vector-Policy-Optimization-Diversity.md]] — VPO (arXiv:2605.22817) 다중 후보 롤아웃 + 벡터 보상 난수 가중치 RL
+- [[wiki/Models/SFT/Deletion-Tuning-and-Ultra-Compact-Adapters.md]] — Deletion Tuning (arXiv:2611.10866) 비트마스크 사후학습 + GCMP
+- [[wiki/Agents/Multi-Agent-and-Orchestration/Formal-Verified-Multi-Agent-Discovery-Protocol.md]] — Google 형식 검증 양자 프로그램 멀티 에이전트 협업 프로토콜 (arXiv:2611.09822)
+- [[wiki/Engineering/AI-Native-Engineering/Problem-Reduction-Formal-Verification-Lean.md]] — 문제 환원(RTL/C → Lean) 기반 형식 검증 (Harmonic Aristotle)
+- [[wiki/Agents/Memory-and-Cognition/SelfGraph-HydraDB-Versioned-Grounding.md]] — SelfGraph & HydraDB 응답 전 그래프 검증 및 `known_at` 시점 버저닝
+- [[wiki/Business/Trends/Synthetic-Consumers-Semantic-Similarity-Rating.md]] — 합성 소비자 및 의미 유사도 평가 SSR (arXiv:2510.08338)
+- [[wiki/Business/Trends/Commerce-AI-Evaluation-and-Structured-Product-Data.md]] — WeMM-Ecom (arXiv:2611.30662), BenchMint (arXiv:2611.29367) 및 커머스 읽기 병목
+- [[wiki/Models/Optimization-and-Serving/SLM-Production-Patterns-and-Guardrails.md]] — HF DecisionPipeline, SLM 3패턴, Ammu 1.0, TOON 포맷
+- [[wiki/Models/Optimization/ATTUNE-Agentic-LLM-Training-Throughput-Tuning.md]] — ATTUNE 에이전틱 LLM 학습 처리량 자동 튜닝
+- [[wiki/Models/Multimodal-and-Vision/vLLM-Omni-and-LLM2Vec-Gen-Serving.md]] — vLLM-Omni, LLM2Vec-Gen, Vision Intern 소형 탐지기 패턴
+- [[wiki/Agents/Evaluations/AI-Agent-6-Failure-Modes-and-Prompt-Sensitivity.md]] — AI 에이전트 6대 실패 패턴(MAST) 및 패밀리별 프롬프트 민감도
+- [[wiki/Models/Optimization-and-Serving/스마트폰-환경의-LLM-서빙-기술-2026.md]] — Gemma 4 PLE/Shared KV/Dual RoPE 아키텍처 및 에지 LLM 서베이 보강
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-14···12-15 ops drain (github empty×8 · radar/pub/people · aura M5 doc-lag + fork drift · aa/qa/ta quality skip · mm MCP hits)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — 12-14···12-15 ops (radar `9600c1e5` · pub PASS `13ac0231` · people stub0×39)
 - [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — 12-14/15 aura M5 Done≠ROADMAP doc-lag · didim fork `[x]` drift · crewrp/uni/scanbooks no next ###

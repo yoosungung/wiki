@@ -885,3 +885,11 @@
 - SYNTHESIZE AgentSM + Aura-M5-DLQ-Replay-Ops
 - INBOX_DRAIN 17+2
 - ALREADY_COVERED tips unchanged
+
+| 2026-12-15 | INBOX_DRAIN | inbox/pm | 1 | `2026-12-15-roadmap-sync-1200.md` → `Roadmap-Sync-Unchecked-H2-Gate.md` 반영 후 `git rm` |
+| 2026-12-15 | INGEST | raw/ | 11 | 비표준 `raw/*.md` 11건 원천 추적(arXiv:2605.22817, 2611.10866, 2611.09822, 2510.08338, 2611.30662, 2611.29367, SelfGraph, Harmonic Aristotle, ATTUNE, TOON 등) |
+| 2026-12-15 | RESEARCH | 연구_주제_관리.md | 12 | 활성 12과제 점검; LiteRT-LM v0.20.2·WebLLM v0.2.89·Graphiti v0.32.1(watch v1.0.0rc1/mcp-v1.1.5)·LightRAG v1.5.8(rc2)·Supermemory server-v0.0.9 재확인 |
+| 2026-12-15 | SYNTHESIZE | wiki/ | 13 | 신규 11건(VPO, Deletion-Tuning/GCMP, Formal-Verified-MAS, Problem-Reduction-Lean, SelfGraph, SSR, Commerce-AI, SLM-Patterns/TOON, ATTUNE, vLLM-Omni/LLM2Vec-Gen, Agent-6-Failure-Modes) + 기존 2건(스마트폰-LLM-서빙, Roadmap-Sync) + INDEX/연구_주제_관리 갱신 |
+| 2026-12-15 | ALREADY_COVERED | wiki/ | 5 | LiteRT-LM v0.20.2; WebLLM v0.2.89; Graphiti v0.32.1/mcp-v1.1.5; LightRAG v1.5.8; Supermemory server-v0.0.9 |
+| 2026-12-15 | CLEANUP | raw/, Root | 12 | 합성 완료 `raw/*.md` 11건 삭제; D-3 데일리(`2026-12-12.md`) 삭제; D-0(`2026-12-15.md`) 생성 |
+| 2026-12-15 | LINT | Root / wiki | ALL | `INDEX.md`, `log.md`, `연구_주제_관리.md` 동기화 및 YAML/KaTeX/경로 링크 무결성 점검 완료 |
