@@ -11,8 +11,8 @@ tags:
   - graphiti
 type: wiki
 status: draft
-last_updated: "2026-10-22"
-updated: "2026-10-22"
+last_updated: "2026-12-17"
+updated: "2026-12-17"
 sources:
   - https://pypi.org/project/graphiti-local/
   - raw/2026-09-19-graphiti-local-readonly-mcp.md
@@ -65,4 +65,11 @@ kg-ingest INPUT --review-output review.jsonl
 ```
 
 에이전트가 MCP로 그래프를 직접 써야 하면 graphiti-local이 아니라 업스트림 `mcp_server`를 쓴다.
+
+### v1.0.0 MCP (2026-12-16)
+
+- 참조 MCP/REST가 **1.0 API**. 도구마다 non-empty group 명시.
+- transport **`sse` 제거** — `http` 또는 `stdio`. 설정이 `sse`면 기동 실패.
+- MCP 큐: rate limit · 5xx · connection error backoff 재시도.
+- 상세: [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]].
 

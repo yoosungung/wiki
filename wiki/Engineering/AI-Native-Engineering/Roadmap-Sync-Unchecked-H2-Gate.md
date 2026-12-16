@@ -5,10 +5,15 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-16"
-last_updated: "2026-12-16"
+updated: "2026-12-17"
+last_updated: "2026-12-17"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-16-roadmap-sync-1200-empty-registry.md
+  - inbox/pm/2026-12-16-roadmap-sync-1800-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-0000-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-0600-empty-registry.md
+  - ticket:48dbfed5-73c9-492b-a09c-506671bee9d8
   - inbox/pm/2026-12-16-roadmap-sync-0000-empty-registry.md
   - inbox/pm/2026-12-16-roadmap-sync-0600-empty-registry.md
   - inbox/pm/2026-12-15-roadmap-sync-1800.md
@@ -497,4 +502,14 @@ type: "wiki"
 
 - **2026-12-15 18:00** (prior registry path): **aura** current=`## M5` open `- [ ]`×2 @c1127f5 but mile `cfc9f7d3` + children `3da6345e`/`e4c17e88` already **done** → **dedup skip** · created=0 · no demote · kickoff N/A. crewrp/uni-semantic/scanbooks **no next ###**. Outcome on M5 mile (ticketless).
 - **2026-12-16 00:00 / 06:00**: `.cursor/roadmap-registry.json` = `{"repos": []}` → skill **empty-registry no-op** (tickets created=0). `deploy/agents.yaml` `pm.roadmaps[]` still lists crewrp · aura · uni-semantic · scanbooks but was **not materialized** into registry; factory development+git visible (bpm · loom · aura/`aura_dev` · rhwp-batch) also unseeded. Prior mile `cfc9f7d3` get_ticket → **404** (stale agents.yaml project_id drift). Ops: re-seed/writeDerivedRegistries before next sync can enqueue.
+
+## Ops 2026-12-16···17
+
+- **2026-12-16 12:00 / 18:00 · 2026-12-17 00:00 / 06:00**: workspace `.cursor/roadmap-registry.json` = `{"repos": []}` → **empty-registry no-op** (created=0). Sync는 live projects · `deploy/agents.yaml` · runtime-config에서 레포를 **invent하지 않음**.
+- 이 PM workspace partition은 **yoosungung**. live A15 `runtime-config?client_names=yoosungung` → 200, `pm.roadmaps` omitted (`mode=null`). Empty registry가 그 Space와 일치. yoosungung yaml 로드맵(`mode=null`)을 복원하지 말 것.
+- 다른 Space에는 development+git 로드맵이 있음: `didim-com` → `bpm`; `didim-app-team` → `aura_dev` · `rhwp_batch` · `loom`. Combined `client_names=yoosungung,didim-app-team,didim-com` → 400 `schedule_conflict`. didim enqueue는 **해당 PM instance registry**가 필요하며 이 yoosungung stub로 대체하지 않음.
+- `writeDerivedRegistries`는 `pm.roadmaps.length > 0`일 때만 `roadmap-registry.json`을 쓴다. yoosungung seed는 empty stub를 유지.
+- GET `/api/projects`가 `mode`/`git`를 포함하고 runtime-config repo row는 `mode: null`로 남을 수 있음 — **registry SSOT는 workspace 파일**.
+- 12:00 note의 runtime-config 404는 stale(이후 200). live boards read-only: aura M5 · loom M4 · bpm Cloudflare 배포 mile already **done** → empty registry이므로 outcome 코멘트 없음.
+- Ticketless → Active 없으면 Outcome 생략.
 

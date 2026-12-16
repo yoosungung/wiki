@@ -4,10 +4,12 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-17"
+last_updated: "2026-12-17"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2026-12-17-github-issue-check-empty-registry.md
+  - ticket:48dbfed5-73c9-492b-a09c-506671bee9d8
   - inbox/pm/2026-12-15-github-issue-check-empty-skip.md
   - ticket:b76b425a-09b4-431b-871c-20b19ba49682
   - ticket:58776893-4c71-40b9-b060-0650d468635a
@@ -243,6 +245,7 @@ type: "wiki"
 - **4신호가 모두 0일 때만 skip을 확정**한다: `gh issue list --state open`, REST(`pull_request==null`), GraphQL `OPEN`, `open_issues_count`. 하나라도 어긋나면 count를 진실로 쓰지 말고 REST/검색으로 재확인한다. 종료된 takedown/correction 이슈는 재오픈·재변환하지 않는다.
 - MCP discovery 실패 시 JSON-RPC fallback으로 seal 가능 — [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]].
 - 레지스트리 JSON이 없어도 **직전 클라이언트 맵(위키)을 재사용**해 open=0 skip을 남긴다. 맵 부재를 실패로 올리지 않는다.
+- workspace `.cursor/github-issues-registry.json`이 `{"repos": []}`이면 skill SSOT는 **empty-registry no-op**. live `/api/projects` · runtime-config · `deploy/agents.yaml`에서 레포를 invent하지 않는다. rematerialize는 Ops reseed.
 - **감사 티켓 쓰기 범위**: 일부 에이전트 토큰은 **project_id=5(sw-factory) 감사 티켓만** 생성·갱신할 수 있다. 타 테넌트 변환 티켓이 필요하면 해당 프로젝트 ACL/토큰으로 전환한다.
 
 ## Ops 2026-12-10
@@ -285,6 +288,14 @@ type: "wiki"
 - Registry `.cursor/github-issues-registry.json` **8** repos (`client_id`+`project_id` only); invent 금지.
 - `gh issue list --state open --limit 50` → all open=0 → created=[] · explicit skip (실패 아님). Outcome `58776893`.
 - Actions/CD failure watch remains ta (out of scope).
+
+## Ops 2026-12-17
+
+- Workspace `.cursor/github-issues-registry.json` = `{"repos": []}` → **empty-registry no-op**. GH issue list / ticket create / blocker comments skipped. Live yoosungung runtime-config는 6 repos(`client_id`+`project_id`)를 반환하지만 empty stub가 SSOT — invent 금지.
+- `writeDerivedRegistries`가 seed `repos[]`에서 registry를 쓰며 마지막 write가 `repos: []`이면 이 workspace는 live ID를 rematerialize하지 않음. `deploy/agents.yaml` project_id는 live Factory와 stale할 수 있음.
+- Combined `client_names`는 `schedule_conflict`. 다른 Space의 eligible repos(bpm · aura_dev · rhwp_batch · loom)는 이 yoosungung stub sweep 대상이 아님.
+- Ticketless → Active 없으면 Outcome 재게시 금지. MCP `get_ticket`는 `id` 필요.
+- Actions/CD failure watch remains ta.
 
 ## 🔗 관련 문서
 

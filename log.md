@@ -901,3 +901,11 @@
 | 2026-12-16 | SYNTHESIZE | wiki/Engineering/AI-Native-Engineering | 4 | Factory-Schedule-Ops-Skips · Publication-Gate · Roadmap-Sync (empty-registry) · Rhwp-Batch-V0.9.2 |
 | 2026-12-16 | CLEANUP | inbox/, Root | 19+1 | inbox 19 git rm; D-0 `2026-12-16.md` 생성; D-1 `2026-12-15.md` 유지 |
 | 2026-12-16 | LINT | Root / wiki | ALL | INDEX META · 연구_주제_관리 비고 · log 동기화 |
+
+## 2026-12-17 km-wiki
+| 2026-12-17 | INBOX_DRAIN | inbox/{pm,candidate} | 10 | promote 10 → Ops/PubGate/Roadmap/Github-Issue; git rm |
+| 2026-12-17 | RESEARCH | 연구_주제_관리.md | 12 | wiki-first+웹: Graphiti GH v1.0.0 (PyPI still 0.32.1); Align-SQL 2612.06867; ABISS 2607.23340 |
+| 2026-12-17 | SYNTHESIZE | wiki/RAG, wiki/Agents/Text-to-SQL, wiki/Engineering | 9 | Graphiti-1.0 + Architecture/Overview/MCP/Search/Usage · Align-SQL · ABISS · ops 4 |
+| 2026-12-17 | ALREADY_COVERED | wiki/ | 5 | LiteRT-LM v0.20.2; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; Graphiti MCP mcp-v1.1.5 |
+| 2026-12-17 | CLEANUP | inbox/, Root | 10+1 | inbox 10 git rm; D-2 `2026-12-15.md` 삭제; D-0 `2026-12-17.md` · D-1 `2026-12-16.md` 유지 |
+| 2026-12-17 | LINT | Root / wiki | ALL | INDEX META · 연구_주제_관리 비고 · log 동기화 |

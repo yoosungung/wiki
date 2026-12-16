@@ -42,6 +42,7 @@
 - [[wiki/RAG/GraphRAG-vs-LightRAG-2026.md]]
 - [[wiki/RAG/GraphRAG.md]]
 - [[wiki/RAG/GraphReady.md]]
+- [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]]
 - [[wiki/RAG/Graphiti-Architecture.md]]
 - [[wiki/RAG/Graphiti-Class.md]]
 - [[wiki/RAG/Graphiti-Core.md]]

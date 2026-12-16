@@ -3,9 +3,9 @@ id: schedule-outcome-requires-active-ticket
 title: "스케줄 결과 기록 전 Active ticket_id 필수"
 status: canonical
 owner: km
-updated: "2026-11-15"
-last_updated: "2026-11-15"
-review_after: "2026-12-10"
+updated: "2026-12-17"
+last_updated: "2026-12-17"
+review_after: "2027-03-17"
 sources:
   - ticket:206
   - ticket:205

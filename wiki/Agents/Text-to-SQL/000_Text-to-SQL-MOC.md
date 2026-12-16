@@ -5,6 +5,8 @@
 - [[wiki/Agents/Text-to-SQL/2026-04-20-T2SQL-Trends-Update.md]]
 - [[wiki/Agents/Text-to-SQL/2026-04-22-T2SQL-Trends-Update.md]]
 - [[wiki/Agents/Text-to-SQL/2026-04-26-T2SQL-Trends-Update.md]]
+- [[wiki/Agents/Text-to-SQL/ABISS-Ambiguity-Interaction-Benchmark.md]]
+- [[wiki/Agents/Text-to-SQL/Align-SQL-Column-Atomic-Binding.md]]
 - [[wiki/Agents/Text-to-SQL/AV-SQL-Agentic-Views-Spider-2-0.md]]
 - [[wiki/Agents/Text-to-SQL/Agentic-Semantic-Layer.md]]
 - [[wiki/Agents/Text-to-SQL/AgentSM-Semantic-Memory-Text-to-SQL.md]]

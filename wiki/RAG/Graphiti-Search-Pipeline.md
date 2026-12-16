@@ -9,8 +9,8 @@ tags:
   - graphiti
 type: wiki
 status: draft
-last_updated: "2026-04-19"
-updated: "2026-04-19"
+last_updated: "2026-12-17"
+updated: "2026-12-17"
 ---
 
 ### 검색 파이프라인
@@ -58,8 +58,9 @@ graphiti_core/search/search.py(110:129)
     )
 ```
 
-- `Graphiti.search`는 간단 레시피(엣지 중심 하이브리드 + RRF 또는 Node Distance)로 엣지 리스트를 반환.
-- `Graphiti.search_`는 고급 설정(`SearchConfig`)을 받아 `SearchResults`(노드/엣지/에피소드/커뮤니티+점수)를 반환.
+- `Graphiti.search`는 간단 레시피(엣지 중심 하이브리드 + RRF 또는 Node Distance)로 엣지 리스트를 반환. **(0.x)**
+- `Graphiti.search_`는 고급 설정(`SearchConfig`)을 받아 `SearchResults`(노드/엣지/에피소드/커뮤니티+점수)를 반환. **(0.x)**
+- **1.0**: `search`/`search_`/`_search`를 단일 `search(query, group_ids=[...], scope=...)`로 통합. 반환은 항상 `SearchResults`. 사실 리스트는 `.edges`. 상세: [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]].
 
 graphiti_core/graphiti.py(910:967)
 ```python

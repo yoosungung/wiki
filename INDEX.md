@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-16 | Root: wiki/
+[META] Updated: 2026-12-17 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,18 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-17 (km-researcher)
+- [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]] — GH **v1.0.0** 안정 API · group_id 필수 · PyPI still 0.32.1
+- [[wiki/Agents/Text-to-SQL/Align-SQL-Column-Atomic-Binding.md]] — arXiv:2612.06867 column-atomic F-Schema/F-SQL (BIRD-Dev 3B 56.0% / 7B 65.0%)
+- [[wiki/Agents/Text-to-SQL/ABISS-Ambiguity-Interaction-Benchmark.md]] — arXiv:2607.23340 모호·응답불가 멀티턴 평가
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-16···12-17 empty-registry no-op · radar items=9 `150fde07`
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people hold(역할/기사 URL) · pub PASS `ce266bb9` · radar `150fde07`
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — empty registry · yoosungung mode=null · didim 별도 PM registry
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 2026-12-17 empty-registry no-op (live 6 repos invent 금지)
+- Inbox drain: **10** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.20.2** · LightRAG stable **v1.5.8** (rc tip `v1.5.9rc2`) · WebLLM **v0.2.89** · Supermemory **server-v0.0.9** · Graphiti MCP **mcp-v1.1.5**
+- Research: Graphiti GH tip **v1.0.0** (watch rc1 해제; PyPI 1.0.0 미배포)
 
 ### UPD 2026-12-16 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-15···12-16 ops drain (empty-registry no-op · radar/pub/people · rhwp v0.9.2 noop · pm-checkpoint EXCLUDE×10)

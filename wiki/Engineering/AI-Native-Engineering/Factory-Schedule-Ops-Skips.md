@@ -5,10 +5,22 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-16"
-last_updated: "2026-12-16"
+updated: "2026-12-17"
+last_updated: "2026-12-17"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-17-github-issue-check-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-0000-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-0600-empty-registry.md
+  - inbox/pm/2026-12-16-roadmap-sync-1200-empty-registry.md
+  - inbox/pm/2026-12-16-roadmap-sync-1800-empty-registry.md
+  - inbox/candidate/2026-12-17-issue-radar-today.md
+  - inbox/pm/2026-12-17-issue-radar-today-intent-pass.md
+  - inbox/candidate/2026-12-17-publication-safety.md
+  - inbox/candidate/2026-12-16-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-16-people-ssot-curation-intent-pass.md
+  - ticket:48dbfed5-73c9-492b-a09c-506671bee9d8
+  - sha:150fde07aca1a6b37027bf911b575a881acac3d4
   - inbox/pm/2026-12-16-roadmap-sync-0000-empty-registry.md
   - inbox/pm/2026-12-16-roadmap-sync-0600-empty-registry.md
   - inbox/pm/2026-12-15-roadmap-sync-1800.md
@@ -1332,4 +1344,22 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - ROADMAP: incomplete=`- [ ]` only; factory Done ≠ ROADMAP checkbox (doc lag) → escalate human; sync never rewrites ROADMAP; freeze when no next `###` M-id; **empty registry → no-op** (reseed Ops, not New fail).
 - rhwp upstream tip unchanged → noop + marker Done dedup (no second ticket).
+
+### UPD 2026-12-17 (km-wiki drain)
+
+Ops / schedule evidence folded (durable: empty-registry no-op even when live runtime-config has repos):
+
+- `inbox/pm/2026-12-17-github-issue-check-empty-registry.md` — workspace `github-issues-registry.json` = `repos:[]` → **no-op**; live yoosungung runtime-config 6 repos는 invent 금지; rematerialize는 Ops reseed. Combined `client_names` → `schedule_conflict`. MCP `get_ticket`는 `id` (`ticket_id` → 404).
+- `inbox/pm/2026-12-16-roadmap-sync-1200/1800` · `2026-12-17-0000/0600` — `roadmap-registry.json` empty → no-op. yoosungung `mode=null` → `pm.roadmaps` omitted (empty stub matches Space). `writeDerivedRegistries`는 `pm.roadmaps.length>0`일 때만 registry를 씀. didim Spaces(bpm · aura_dev · rhwp_batch · loom)는 **별도 PM instance registry** 필요. GET `/api/projects`에 `mode`/`git`가 있어도 runtime-config repo row `mode:null` drift 가능 — registry SSOT는 workspace 파일.
+- `inbox/candidate/2026-12-17-issue-radar-today.md` + PM intent-pass — items=**9** · today.yaml **`150fde07`** · empty-overwrite 미발동.
+- `inbox/candidate/2026-12-17-publication-safety.md` — PASS clean-main (`ce266bb9`) · no push/Hugo.
+- `inbox/candidate/2026-12-16-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual 39 · 역할 불일치/기사 URL은 hold · no commit.
+
+Durable rules reaffirmed:
+
+- empty workspace registry → no-op (live API에서 레포 invent 금지).
+- ticketless schedule → Active `ticket_id` 없으면 Outcome 코멘트 금지.
+- people-ssot: official/profile URL 없으면 승격 금지. wiki stance 뉴스 URL ≠ official. 역할 불일치는 hold.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- issue-radar: empty items면 non-empty `today.yaml` 덮어쓰기 금지 (`publish_today.py` exit 2).
 
