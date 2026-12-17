@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | INBOX_DRAIN | inbox/ | 11 | pm×7 · candidate×3 · rhwp_batch×1 → Factory-Ops/Publication/Roadmap/GH/Rhwp; git rm |
+| 2026-12-18 | RESEARCH | 연구_주제_관리.md | 5 | wiki-first 후 tip: LiteRT-LM **v0.21.0**; Graphiti GH/PyPI **v1.0.1**; WebLLM/LightRAG/Supermemory/rhwp ALREADY |
+| 2026-12-18 | SYNTHESIZE | wiki/ | 7 | Graphiti 1.0.1 핀 · LiteRT §3.8 · ops 5건 append + INDEX |
+| 2026-12-18 | ALREADY_COVERED | wiki/ | 4 | WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; Graphiti MCP mcp-v1.1.5 |
+| 2026-12-18 | CLEANUP | inbox/, root | 12 | inbox 11 git rm; D-2(2026-12-16) 삭제; D-0(2026-12-18)·D-1(2026-12-17) 유지 |
 | 2026-11-19 | INBOX_DRAIN | inbox/ | 109 | aura×39 · pm×58 · candidate×4 · scanbooks×4 · rhwp_batch×2 · qa×1 · sw-factory×1 → Aura-M1/M2/M3 · Scanbooks-M4 · rhwp-v0.9.1 · Overview-a11y · Factory-Ops; git rm |
 | 2026-11-19 | RESEARCH | 연구_주제_관리.md | 6 | wiki-first 후 웹: LiteRT-LM **v0.19.2** tip; WebLLM v0.2.88 · Graphiti v0.31.2 · LightRAG v1.5.7 · Supermemory server-v0.0.9 · Furiosa HiCache ALREADY |
 | 2026-11-19 | SYNTHESIZE | wiki/ | 8 | 신규 7건(Aura-M1/M2×2/M3 · Scanbooks-M4 · rhwp-v0.9.1 · Overview-a11y) + Factory-Schedule-Ops-Skips append + INDEX |

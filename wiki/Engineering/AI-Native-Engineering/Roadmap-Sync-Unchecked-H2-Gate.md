@@ -5,10 +5,14 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-17"
-last_updated: "2026-12-17"
+updated: "2026-12-18"
+last_updated: "2026-12-18"
 review_after: "2027-02-19"
 sources:
+  - inbox/pm/2026-12-17-roadmap-sync-1200-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-1800-empty-registry.md
+  - inbox/pm/2026-12-18-roadmap-sync-0000-empty-registry.md
+  - inbox/pm/2026-12-18-roadmap-sync-0600-empty-registry.md
   - inbox/pm/2026-12-16-roadmap-sync-1200-empty-registry.md
   - inbox/pm/2026-12-16-roadmap-sync-1800-empty-registry.md
   - inbox/pm/2026-12-17-roadmap-sync-0000-empty-registry.md
@@ -513,3 +517,10 @@ type: "wiki"
 - 12:00 note의 runtime-config 404는 stale(이후 200). live boards read-only: aura M5 · loom M4 · bpm Cloudflare 배포 mile already **done** → empty registry이므로 outcome 코멘트 없음.
 - Ticketless → Active 없으면 Outcome 생략.
 
+## Ops 2026-12-17···18
+
+- **2026-12-17 12:00 / 18:00 · 2026-12-18 00:00 / 06:00**: workspace `.cursor/roadmap-registry.json` = `{"repos": []}` → **empty-registry no-op** (created=0). Sync는 live projects · agents.yaml · runtime-config에서 레포를 **invent하지 않음**.
+- yoosungung partition: `runtime-config?client_names=yoosungung` → 200, `pm.roadmaps` omitted (`mode=null`). Empty stub matches Space. yoosungung yaml 로드맵 복원 금지.
+- didim Spaces: `didim-com`→`bpm`; `didim-app-team`→`aura_dev`·`rhwp_batch`·`loom`. Combined didim-only OK; triple with yoosungung → 400 `schedule_conflict`.
+- **2026-12-18 06:00**: didim `client_names` probes → HTTP **403 Cloudflare error 1010** (edge block). Do **not** treat as roadmap presence; do not invent.
+- live boards read-only: aura M5/`cfc9f7d3` · M6.2/`17bcc563` · loom M4/`abd34ace` · bpm Cloudflare mile/`46c1d130` done; bpm M3/`78bca1ff` in_progress on didim-instance — yoosungung stub must not sync. Ticketless → Active 없으면 Outcome 생략.

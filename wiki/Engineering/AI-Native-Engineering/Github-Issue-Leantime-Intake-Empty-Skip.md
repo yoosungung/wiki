@@ -4,10 +4,11 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-17"
-last_updated: "2026-12-17"
+updated: "2026-12-18"
+last_updated: "2026-12-18"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2026-12-18-github-issue-check-empty-registry.md
   - inbox/pm/2026-12-17-github-issue-check-empty-registry.md
   - ticket:48dbfed5-73c9-492b-a09c-506671bee9d8
   - inbox/pm/2026-12-15-github-issue-check-empty-skip.md
@@ -296,6 +297,11 @@ type: "wiki"
 - Combined `client_names`는 `schedule_conflict`. 다른 Space의 eligible repos(bpm · aura_dev · rhwp_batch · loom)는 이 yoosungung stub sweep 대상이 아님.
 - Ticketless → Active 없으면 Outcome 재게시 금지. MCP `get_ticket`는 `id` 필요.
 - Actions/CD failure watch remains ta.
+
+## Ops 2026-12-18
+
+- Workspace `.cursor/github-issues-registry.json` = `{"repos": []}` → **empty-registry no-op**. GH issue list / ticket create / blocker comments skipped. invent 금지.
+- Ticketless → Active 없으면 Outcome skip. Actions/CD failure watch remains ta.
 
 ## 🔗 관련 문서
 

@@ -3,10 +3,12 @@ id: graphiti-1-0-stable-api-migration
 title: "Graphiti 1.0: 안정 API · group_id 필수 · 검색 단일화"
 status: canonical
 owner: km
-updated: "2026-12-17"
-last_updated: "2026-12-17"
+updated: "2026-12-18"
+last_updated: "2026-12-18"
 review_after: "2027-03-17"
 sources:
+  - https://github.com/getzep/graphiti/releases/tag/v1.0.1
+  - https://pypi.org/project/graphiti-core/1.0.1/
   - https://github.com/getzep/graphiti/releases/tag/v1.0.0
   - https://github.com/getzep/graphiti/blob/main/MIGRATION.md
   - https://help.getzep.com/graphiti/getting-started/migrating-to-1-0
@@ -17,13 +19,14 @@ type: "wiki"
 
 # Graphiti 1.0: 안정 API · group_id 필수 · 검색 단일화
 
-**Graphiti 1.0.0**(GH [v1.0.0](https://github.com/getzep/graphiti/releases/tag/v1.0.0), 2026-12-16T21:49:31Z)은 시간 지식 그래프의 **공개 API를 안정화**한다. 검색은 한 메서드, 노드/엣지 연산은 전용 네임스페이스. 1.0부터 semver — breaking은 다음 major만. **0.32.x는 CVE 보안 패치만**, 그 이전 0.x는 패치 없음. 마이그레이션을 강제하지 않으며 0.x에 머무를 수 있다.
+**Graphiti 1.0**(GH tip [v1.0.1](https://github.com/getzep/graphiti/releases/tag/v1.0.1); 최초 stable [v1.0.0](https://github.com/getzep/graphiti/releases/tag/v1.0.0))은 시간 지식 그래프의 **공개 API를 안정화**한다. 검색은 한 메서드, 노드/엣지 연산은 전용 네임스페이스. 1.0부터 semver — breaking은 다음 major만. **0.32.x는 CVE 보안 패치만**, 그 이전 0.x는 패치 없음. 마이그레이션을 강제하지 않으며 0.x에 머무를 수 있다.
 
-## 배포 핀 (2026-12-17)
+## 배포 핀 (2026-12-18)
 
-- GH tip **v1.0.0** (stable, prerelease 아님). 직전 watch는 `v1.0.0rc1`(2026-12-09).
-- PyPI `graphiti-core` latest는 여전히 **0.32.1**. PyPI에 올라간 1.x는 **1.0.0rc1**뿐 — `pip install graphiti-core==1.0.0`는 이 시점 **404**. GH 릴리스 ≠ PyPI 배포를 혼동하지 말 것.
-- 업그레이드 전 [MIGRATION.md](https://github.com/getzep/graphiti/blob/main/MIGRATION.md) · 코딩 에이전트용 [MIGRATION_PROMPT.md](https://github.com/getzep/graphiti/blob/main/MIGRATION_PROMPT.md). Python **3.11+**. 1.x 유지 핀: `graphiti-core>=1.0.0,<2`.
+- GH tip **v1.0.1** ([release](https://github.com/getzep/graphiti/releases/tag/v1.0.1), 2026-12-17T15:35:50Z). 직전 tip **v1.0.0**(2026-12-16).
+- PyPI `graphiti-core` latest 이제 **1.0.1** (`requires-python>=3.11,<4`). 2026-12-17 시점의 PyPI **0.32.1**/`1.0.0` 404 갭은 **해소**.
+- 업그레이드 전 [MIGRATION.md](https://github.com/getzep/graphiti/blob/main/MIGRATION.md) · 코딩 에이전트용 [MIGRATION_PROMPT.md](https://github.com/getzep/graphiti/blob/main/MIGRATION_PROMPT.md). Python **3.11+**. 1.x 유지 핀: `graphiti-core>=1.0.1,<2`.
+- 0.32.x는 CVE 보안 패치만 — 신규 기능은 1.x.
 
 ## Breaking — 호출 계약
 
@@ -57,8 +60,9 @@ type: "wiki"
 ## 설치
 
 ```bash
-# GH 1.0.0 확인 후. PyPI에 1.0.0이 보이기 전에는 rc/소스 핀을 명시
-pip install 'graphiti-core==1.0.0'
+pip install 'graphiti-core==1.0.1'
+# 또는 1.x 유지 핀
+pip install 'graphiti-core>=1.0.1,<2'
 ```
 
 ## 🔗 관련 문서

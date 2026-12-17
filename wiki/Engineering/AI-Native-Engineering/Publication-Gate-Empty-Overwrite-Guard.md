@@ -5,10 +5,20 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-17"
-last_updated: "2026-12-17"
+updated: "2026-12-18"
+last_updated: "2026-12-18"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-18-issue-radar-today.md
+  - inbox/candidate/2026-12-18-publication-safety.md
+  - inbox/candidate/2026-12-17-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-18-issue-radar-today-intent-pass.md
+  - inbox/pm/2026-12-17-people-ssot-curation-intent-pass.md
+  - sha:855edf439b4a37640381f718f5a4d13f08e51799
+  - sha:150fde07aca1a6b37027bf911b575a881acac3d4
+  - ticket:8b8eed0e-37bb-4f9c-b278-bd2526b5a15c
+  - ticket:8ad6c1f5-d2a2-445f-bcc1-3c0449de9250
+  - ticket:fc3de529-c264-4e27-8d46-f06dbd7a8c5b
   - inbox/candidate/2026-12-17-issue-radar-today.md
   - inbox/candidate/2026-12-17-publication-safety.md
   - inbox/candidate/2026-12-16-people-ssot-curation-18h.md
@@ -642,3 +652,8 @@ python agent/publication_gate.py --base origin/main
 - issue-radar 2026-12-17: items=**9** · today.yaml **`150fde07`** · `generated_at` 2026-12-16T23:01:36Z · empty-overwrite 미발동; PM intent-pass.
 - publication-safety 2026-12-17: exit 0 PASS; clean-main HEAD=`ce266bb9`==origin/main → Done without push/Hugo. empty-overwrite 해당 없음.
 
+## Ops 2026-12-17···18
+
+- people-ssot 2026-12-17 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`150fde07`). yaml `official_urls`/`profile_urls` 없으면 승격 금지. wiki stance **뉴스 URL은 official/profile이 아님**. 역할 불일치(`jeong-yong-chae`)·기사 URL(`song-yong-seok`) hold. 부족≠실패. PM intent-pass.
+- issue-radar 2026-12-18: items=**10** · today.yaml **`855edf43`** · `generated_at` 2026-12-17T23:01:31Z · empty-overwrite 미발동; PM intent-pass.
+- publication-safety 2026-12-18: exit 0 PASS; clean-main HEAD=`150fde07`==origin/main → Done without push/Hugo. empty-overwrite 해당 없음.

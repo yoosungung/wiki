@@ -5,10 +5,26 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-17"
-last_updated: "2026-12-17"
+updated: "2026-12-18"
+last_updated: "2026-12-18"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-18-github-issue-check-empty-registry.md
+  - inbox/pm/2026-12-18-roadmap-sync-0000-empty-registry.md
+  - inbox/pm/2026-12-18-roadmap-sync-0600-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-1200-empty-registry.md
+  - inbox/pm/2026-12-17-roadmap-sync-1800-empty-registry.md
+  - inbox/candidate/2026-12-18-issue-radar-today.md
+  - inbox/pm/2026-12-18-issue-radar-today-intent-pass.md
+  - inbox/candidate/2026-12-18-publication-safety.md
+  - inbox/candidate/2026-12-17-people-ssot-curation-18h.md
+  - inbox/pm/2026-12-17-people-ssot-curation-intent-pass.md
+  - inbox/rhwp_batch/2026-12-18-rhwp-upstream-check-noop.md
+  - sha:855edf439b4a37640381f718f5a4d13f08e51799
+  - ticket:8b8eed0e-37bb-4f9c-b278-bd2526b5a15c
+  - ticket:8ad6c1f5-d2a2-445f-bcc1-3c0449de9250
+  - ticket:fc3de529-c264-4e27-8d46-f06dbd7a8c5b
+  - ticket:5e750550-4c00-47f3-9ef0-74ff1ab2ac50
   - inbox/pm/2026-12-17-github-issue-check-empty-registry.md
   - inbox/pm/2026-12-17-roadmap-sync-0000-empty-registry.md
   - inbox/pm/2026-12-17-roadmap-sync-0600-empty-registry.md
@@ -1363,3 +1379,21 @@ Durable rules reaffirmed:
 - publication-safety PASS on clean main may Done without push/Hugo.
 - issue-radar: empty items면 non-empty `today.yaml` 덮어쓰기 금지 (`publish_today.py` exit 2).
 
+### UPD 2026-12-18 (km-wiki drain)
+
+Ops / schedule evidence folded (durable: empty-registry no-op · CF edge 1010 ≠ invent · rhwp tip still v0.9.2):
+
+- `inbox/pm/2026-12-18-github-issue-check-empty-registry.md` — `github-issues-registry.json` = `repos:[]` → **no-op**; invent 금지; Actions/CD = ta.
+- `inbox/pm/2026-12-17-roadmap-sync-1200/1800` · `2026-12-18-0000/0600` — `roadmap-registry.json` empty → no-op. yoosungung `mode=null` → `pm.roadmaps` omitted. didim Spaces(bpm · aura_dev · rhwp_batch · loom)는 **별도 PM instance registry**. 06:00 didim `client_names` → HTTP **403 Cloudflare 1010** (edge block) — roadmap 존재로 해석·invent 금지. Combined triple → `schedule_conflict`.
+- `inbox/candidate/2026-12-18-issue-radar-today.md` + PM intent-pass — items=**10** · today.yaml **`855edf43`** · empty-overwrite 미발동.
+- `inbox/candidate/2026-12-18-publication-safety.md` — PASS clean-main (`150fde07`) · no push/Hugo.
+- `inbox/candidate/2026-12-17-people-ssot-curation-18h.md` + PM intent-pass — stub→curated 0 · residual 39 · 역할/기사 URL hold · no commit (`150fde07`).
+- `inbox/rhwp_batch/2026-12-18-rhwp-upstream-check-noop.md` — upstream still **v0.9.2**; marker `5e750550` Done → dedup; yoosungung drift (0.9.1 + PR #10).
+
+Durable rules reaffirmed:
+
+- empty workspace registry → no-op (live API / CF 403에서 레포 invent 금지).
+- ticketless schedule → Active `ticket_id` 없으면 Outcome 코멘트 금지.
+- people-ssot: official/profile URL 없으면 승격 금지. 뉴스 URL ≠ official. 역할 불일치 hold.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- rhwp tip unchanged → noop + marker Done dedup.

@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-17 | Root: wiki/
+[META] Updated: 2026-12-18 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,18 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-18 (km-researcher)
+- [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]] — GH tip **v1.0.1** · PyPI **graphiti-core 1.0.1** (was 0.32.1 gap)
+- [[wiki/Models/Optimization-and-Serving/스마트폰-환경의-LLM-서빙-기술-2026.md]] — LiteRT-LM tip **v0.21.0** (EmbeddingGemma biomed · Qwen4 · Py≥3.11 · LLGuidance)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-17···12-18 empty-registry · CF 1010 · radar items=10 `855edf43` · rhwp v0.9.2 noop
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people hold · pub PASS `150fde07` · radar `855edf43`
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — empty registry · CF 1010 invent 금지 · didim 별도 PM registry
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — 2026-12-18 empty-registry no-op
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.2-Upstream-Vendor.md]] — tip still v0.9.2 (noop)
+- Inbox drain: **11** (`status:inbox`) → git rm
+- ALREADY_COVERED: WebLLM **v0.2.89** · LightRAG stable **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · Graphiti MCP **mcp-v1.1.5**
+- Research: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** tip bump
 
 ### UPD 2026-12-17 (km-researcher)
 - [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]] — GH **v1.0.0** 안정 API · group_id 필수 · PyPI still 0.32.1
