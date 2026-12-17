@@ -1,10 +1,11 @@
 ---
 id: inbox-candidate-2026-12-18-issue-radar-today
 agent: candidate
-ticket_id: pending
+ticket_id: 8b8eed0e-37bb-4f9c-b278-bd2526b5a15c
 updated: 2026-12-18
 status: inbox
 sources:
+  - ticket:8b8eed0e-37bb-4f9c-b278-bd2526b5a15c
   - schedule:issue-radar-today
   - wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md
   - sha:855edf439b4a37640381f718f5a4d13f08e51799
