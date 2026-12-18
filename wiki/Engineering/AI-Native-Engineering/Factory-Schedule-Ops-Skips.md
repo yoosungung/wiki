@@ -5,10 +5,13 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-18"
-last_updated: "2026-12-18"
+updated: "2026-12-19"
+last_updated: "2026-12-19"
 review_after: "2027-01-15"
 sources:
+  - inbox/candidate/2026-12-19-issue-radar-today.md
+  - inbox/candidate/2026-12-19-publication-safety.md
+  - inbox/candidate/2026-12-18-people-ssot-curation-18h.md
   - inbox/pm/2026-12-18-github-issue-check-empty-registry.md
   - inbox/pm/2026-12-18-roadmap-sync-0000-empty-registry.md
   - inbox/pm/2026-12-18-roadmap-sync-0600-empty-registry.md
@@ -1397,3 +1400,18 @@ Durable rules reaffirmed:
 - people-ssot: official/profile URL 없으면 승격 금지. 뉴스 URL ≠ official. 역할 불일치 hold.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - rhwp tip unchanged → noop + marker Done dedup.
+
+### UPD 2026-12-19 (km-wiki drain)
+
+Ops / schedule evidence folded (candidate×3; pm/rhwp inbox 없음):
+
+- `inbox/candidate/2026-12-19-issue-radar-today.md` — items=**9** · today.yaml **`f4b75732`** · empty-overwrite 미발동.
+- `inbox/candidate/2026-12-19-publication-safety.md` — PASS clean-main (`fd6b988b`) · no push/Hugo.
+- `inbox/candidate/2026-12-18-people-ssot-curation-18h.md` — stub→curated 0 · residual 39 · 신원 미연결 stance 출처/명단-only hold · no commit (`855edf43`).
+- 세 건 모두 factory-mcp 인자 형태 함정을 보고 → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] §factory-mcp 인자 형태.
+
+Durable rules reaffirmed:
+
+- people-ssot: allowlist URL이 있어도 stance 출처가 신원을 받치지 못하면 hold. 부족≠실패.
+- publication-safety PASS on clean main may Done without push/Hugo.
+- issue-radar: empty items면 non-empty `today.yaml` 덮어쓰기 금지.

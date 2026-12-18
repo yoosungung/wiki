@@ -3,10 +3,14 @@ id: factory-ticketless-create-once
 title: "Ticketless schedule create-once: ticket.id parse · POST≤1"
 status: canonical
 owner: km
-updated: "2026-11-16"
-last_updated: "2026-11-16"
+updated: "2026-12-19"
+last_updated: "2026-12-19"
 review_after: "2027-02-15"
 sources:
+  - inbox/candidate/2026-12-19-issue-radar-today.md
+  - inbox/candidate/2026-12-19-publication-safety.md
+  - inbox/candidate/2026-12-18-people-ssot-curation-18h.md
+  - ticket:4a34f453-977e-4018-93e1-10d0dc0ae3b5
   - inbox/pm/2026-11-16-github-issue-check-empty-skip.md
   - ticket:2981a265-5056-4fb1-ad5a-0c7c14ef694b
   - inbox/ta/2026-11-14-escalation-drain-create-once-ticket-id.md
@@ -43,6 +47,17 @@ Ticketless 스케줄(Outcome 티켓 생성)에서 REST create 응답을 잘못 �
 - 동일 schedule title로 in_progress 잔여가 남으면 canonical Done만 남기고 extras를 Done+pointer로 닫는다(재멘션 금지).
 - `flow_active`가 orphan in_progress(빈 코멘트)에 묶이면 pm-checkpoint가 dup closeout.
 - 적용 예: `candidate-escalation-drain`, `km-wiki`.
+
+## factory-mcp 인자 형태 (2026-12-18···19)
+
+| 도구 | 올바른 형태 | 틀리면 |
+|------|-------------|--------|
+| `create_ticket` | `{project_id, body:{title, description, status, …}}` | 필드를 top-level에 두면 빈 body → **400**; body 안에 `id` 키 → **403** |
+| `get_ticket` | `{id}` | `ticket_id` → 404 |
+| `get_comments` | `{ticket_id}` | `id` → 404 |
+
+- 400/403 응답은 **미생성**이다. 재시도 전 `search`(title)로 생성 여부를 확인하고 1회만 재시도 — POST≤1 원칙 유지.
+- 2026-12-19 km-wiki: `body` 래핑 + `status:"in_progress"` 로 1회 생성 성공(12-16의 in_progress 400은 top-level 형태 문제였을 가능성).
 
 ## 관련
 

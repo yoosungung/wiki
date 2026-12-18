@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-18 | Root: wiki/
+[META] Updated: 2026-12-19 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,14 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-19 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] — factory-mcp 인자 형태: `create_ticket` `{project_id, body:{…}}` (top-level 400 · `id` 403) · `get_ticket` `id` · `get_comments` `ticket_id`
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people 신원 미연결 stance 출처/명단-only hold · radar `f4b75732` · pub PASS `fd6b988b`
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-19 candidate×3 drain
+- Inbox drain: **3** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.2**
+- Research: tip bump 없음
 
 ### UPD 2026-12-18 (km-researcher)
 - [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]] — GH tip **v1.0.1** · PyPI **graphiti-core 1.0.1** (was 0.32.1 gap)

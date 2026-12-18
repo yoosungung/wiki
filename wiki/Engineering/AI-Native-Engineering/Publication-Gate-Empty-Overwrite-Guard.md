@@ -5,10 +5,18 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-18"
-last_updated: "2026-12-18"
+updated: "2026-12-19"
+last_updated: "2026-12-19"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-19-issue-radar-today.md
+  - inbox/candidate/2026-12-19-publication-safety.md
+  - inbox/candidate/2026-12-18-people-ssot-curation-18h.md
+  - ticket:1a41c1c7-5ace-486c-980c-f49abbc01485
+  - ticket:1fe0278d-ffe8-4d8f-b7a8-3a277201666f
+  - ticket:b2374b6f-a7da-4e1b-80d0-7df0a735d16e
+  - sha:f4b75732920035fae79b2dfb644218b6f87cd8c5
+  - sha:fd6b988bf4c1a148e7705b30c50888c1c4a93345
   - inbox/candidate/2026-12-18-issue-radar-today.md
   - inbox/candidate/2026-12-18-publication-safety.md
   - inbox/candidate/2026-12-17-people-ssot-curation-18h.md
@@ -657,3 +665,11 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-17 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`150fde07`). yaml `official_urls`/`profile_urls` 없으면 승격 금지. wiki stance **뉴스 URL은 official/profile이 아님**. 역할 불일치(`jeong-yong-chae`)·기사 URL(`song-yong-seok`) hold. 부족≠실패. PM intent-pass.
 - issue-radar 2026-12-18: items=**10** · today.yaml **`855edf43`** · `generated_at` 2026-12-17T23:01:31Z · empty-overwrite 미발동; PM intent-pass.
 - publication-safety 2026-12-18: exit 0 PASS; clean-main HEAD=`150fde07`==origin/main → Done without push/Hugo. empty-overwrite 해당 없음.
+
+## Ops 2026-12-18···19
+
+- people-ssot 2026-12-18 18h: stub→curated **0**; residual stub **39**; content diff 0 → no commit (`855edf43`). 부족≠실패.
+  - **신원 연결 없는 stance 출처 = hold**: 공식 조직도(go.kr)에 같은 이름·직이 있어도, stub의 유일 stance 출처 기사에 그 인물·발언이 없으면 stub↔공식 인물 동일성 미확인 → hold(`choe-man-rim`). 오귀속 stance는 publication-safety 리뷰 후보로 넘긴다.
+  - **명단 페이지만 + 문맥 없음 = hold**: SSoT 역할(「국회의원」류)과 명단상 동명 인물(도의회 비례 의원)의 직이 다르고 stance 0이면 동명이인 배제 불가 + 역할 정정 필요(`bak-sang-seon`).
+- issue-radar 2026-12-19: items=**9** · today.yaml **`f4b75732`** · `generated_at` 2026-12-18T23:01:00Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0.
+- publication-safety 2026-12-19: exit 0 PASS; clean-main HEAD=`fd6b988b`==origin/main (0/0) → Done without push/Hugo. empty-overwrite 해당 없음.

@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-19 | INBOX_DRAIN | inbox/ | 3 | candidate×3 → PubGate/Factory-Ops/Create-Once(mcp 인자 형태); git rm |
+| 2026-12-19 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 tip 확인: bump 없음 |
+| 2026-12-19 | SYNTHESIZE | wiki/ | 3 | Create-Once §factory-mcp 인자 형태 · PubGate Ops 12-18···19 · Ops-Skips UPD + INDEX |
+| 2026-12-19 | ALREADY_COVERED | wiki/ | 7 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.2 |
+| 2026-12-19 | CLEANUP | inbox/, root | 4 | inbox 3 git rm; D-2(2026-12-17) 삭제; D-0(2026-12-19)·D-1(2026-12-18) 유지 |
 | 2026-12-18 | INBOX_DRAIN | inbox/ | 11 | pm×7 · candidate×3 · rhwp_batch×1 → Factory-Ops/Publication/Roadmap/GH/Rhwp; git rm |
 | 2026-12-18 | RESEARCH | 연구_주제_관리.md | 5 | wiki-first 후 tip: LiteRT-LM **v0.21.0**; Graphiti GH/PyPI **v1.0.1**; WebLLM/LightRAG/Supermemory/rhwp ALREADY |
 | 2026-12-18 | SYNTHESIZE | wiki/ | 7 | Graphiti 1.0.1 핀 · LiteRT §3.8 · ops 5건 append + INDEX |
