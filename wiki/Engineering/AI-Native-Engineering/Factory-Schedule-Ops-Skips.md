@@ -5,10 +5,13 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-19"
-last_updated: "2026-12-19"
+updated: "2026-12-20"
+last_updated: "2026-12-20"
 review_after: "2027-01-15"
 sources:
+  - inbox/candidate/2026-12-20-issue-radar-today.md
+  - inbox/candidate/2026-12-20-publication-safety.md
+  - inbox/candidate/2026-12-19-people-ssot-curation-18h.md
   - inbox/candidate/2026-12-19-issue-radar-today.md
   - inbox/candidate/2026-12-19-publication-safety.md
   - inbox/candidate/2026-12-18-people-ssot-curation-18h.md
@@ -1415,3 +1418,16 @@ Durable rules reaffirmed:
 - people-ssot: allowlist URL이 있어도 stance 출처가 신원을 받치지 못하면 hold. 부족≠실패.
 - publication-safety PASS on clean main may Done without push/Hugo.
 - issue-radar: empty items면 non-empty `today.yaml` 덮어쓰기 금지.
+
+### UPD 2026-12-20 (km-wiki drain)
+
+Ops / schedule evidence folded (candidate×3; pm/rhwp inbox 없음):
+
+- `inbox/candidate/2026-12-20-issue-radar-today.md` — items=**7** · today.yaml **`0f453317`** · empty-overwrite 미발동 · 티켓리스 → Done create-once.
+- `inbox/candidate/2026-12-20-publication-safety.md` — PASS clean-main (`d63c142b`) · no push/Hugo. factory-mcp 인자 함정은 ALREADY_COVERED → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
+- `inbox/candidate/2026-12-19-people-ssot-curation-18h.md` — stub→curated **2** (push `d63c142b`) · residual 36→34 → 승격/hold 축은 [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §적용 체크.
+
+Durable rules reaffirmed:
+
+- people-ssot: 명단 only는 hold, 명단·프로필 + 회의록 발언/고유 문맥 일치는 승격 가능. stance 오귀속은 출처만 교체.
+- publication-safety PASS on clean main may Done without push/Hugo.

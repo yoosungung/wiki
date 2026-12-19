@@ -5,10 +5,15 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-19"
-last_updated: "2026-12-19"
+updated: "2026-12-20"
+last_updated: "2026-12-20"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-20-issue-radar-today.md
+  - inbox/candidate/2026-12-20-publication-safety.md
+  - inbox/candidate/2026-12-19-people-ssot-curation-18h.md
+  - sha:d63c142b2470ad2d7d9a8be34208d5f5760172d1
+  - sha:0f4533172f76e247de6c9ebfb6b2d98a5c027839
   - inbox/candidate/2026-12-19-issue-radar-today.md
   - inbox/candidate/2026-12-19-publication-safety.md
   - inbox/candidate/2026-12-18-people-ssot-curation-18h.md
@@ -425,7 +430,10 @@ python agent/publication_gate.py --base origin/main
 - **Hugo 없음 + 입장 한 줄**: 사이트 빌드 바이너리가 없으면 빌드를 건너뛴다(실패 아님). 마감 기준은 게이트 exit 0 **그리고** 링크·SSoT orphan 0이다.
 - **야간 fixup 패턴**: 해석 불가 actor 링크는 drop; 알려진 slug 오타는 기존 `data/people`로 remap; stub는 **이미 출처가 있는 실명 인물**에만 추가. 지자체·기관·기사 제목을 `/people/*`로 발행하지 않는다(실인물 SSoT 필수).
 - **stub→curated 승격 축**: allowlist URL이 **같은 사람·같은 직**을 가리킬 때만. 역할 라벨이 틀린 stub(예: 「위원장」인데 실제는 연구위원)는 역할을 정정한 뒤 승격하거나 hold.
-- **동명이인 함정**: allowlist 호스트 URL이 **다른 사람**(같은 이름, 다른 직/기관)이면 콘텐츠 안전 실패 — 그 URL을 promote에 붙이지 않는다. 기초의원·명단 URL만으로 승격하지 않는다.
+- **동명이인 함정**: allowlist 호스트 URL이 **다른 사람**(같은 이름, 다른 직/기관)이면 콘텐츠 안전 실패 — 그 URL을 promote에 붙이지 않는다. 기초의원·명단 URL **만으로** 승격하지 않는다.
+- **명단 + 고유 문맥 = 승격 가능**: 의회 개별 의원 프로필(또는 명단상 같은 이름·직위)에 더해 **본회의 회의록의 동일 발언** 또는 stance 문맥(해당 기관 행사 등)이 일치하면 동명이인을 배제하고 승격할 수 있다. SSoT 역할 라벨이 「○○당 의원」뿐이면 「<의회> 의원」으로 **정정 후** 승격. 문맥 없는 명단 매칭은 계속 hold.
+- **stance 출처 오귀속 수리**: 유일 stance 출처 기사에 인물이 없고 공식 회의록에 같은 발언이 있으면, **입장 문장은 유지하고 출처 URL만 회의록으로 교체**한다(새 입장 작성 금지). issue 페이지와 person 페이지의 stance 블록을 함께 고친다.
+- **공식 역대 명단으로 역할 반증**: 기관장 역할(예: 지방경찰청장)은 기관 공식 **역대 기관장 명단**에 이름이 없으면 역할 오추출로 보고 hold. 정당 의원 라벨도 국회·지방의회 어디서도 동명 인물이 확인되지 않으면 hold.
 - **직원명단 미기재**: 성명이 직원명단/조직도에 없으면 `go.kr` 등 허용 호스트여도 승격 근거로 쓰지 않는다. 직위만 있고 이름이 없는 페이지도 동일.
 - **목표 미달 ≠ 강제 승격**: 잔여 stub가 목표 구간(예: 20–30, 백로그가 허용하면 ~30 승격) 아래여도 안전 출처가 없으면 **부족 건수와 함께 Done**으로 끝낸다(강제 승격 금지). 동명이인·역할 불일치(예: 서울청장 vs 가스공사 사장)는 allowlist URL이 있어도 reject. 정치 인물 본문은 org-wiki에 합성하지 않는다(후보 제품 vault 정본).
 - **people slug remap**: collapse/접두 규칙(`lee→i`, `park→bak`, `kim→gim`, `jung→jeong`) + `name_ko` 매칭으로 정규화한 뒤 stance·링크를 고친다(예: unknown 김기재 → `gimgijae`). **로마자 비정규 slug**도 같은 축 — 로마자만 보고 유지하지 말고 `name_ko`로 remap(예: `yuhyoshang`→`yu-hyo-sang`, `lee-man-hee`→`i-man-hui`, Pass 스택 잔여 `lee-jaemyung`·`yonghyein`·`oh-geoho`, `/people/unknown`). `pending` 같은 placeholder slug는 실명 slug로 remap하거나 drop.
@@ -673,3 +681,9 @@ python agent/publication_gate.py --base origin/main
   - **명단 페이지만 + 문맥 없음 = hold**: SSoT 역할(「국회의원」류)과 명단상 동명 인물(도의회 비례 의원)의 직이 다르고 stance 0이면 동명이인 배제 불가 + 역할 정정 필요(`bak-sang-seon`).
 - issue-radar 2026-12-19: items=**9** · today.yaml **`f4b75732`** · `generated_at` 2026-12-18T23:01:00Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0.
 - publication-safety 2026-12-19: exit 0 PASS; clean-main HEAD=`fd6b988b`==origin/main (0/0) → Done without push/Hugo. empty-overwrite 해당 없음.
+
+## Ops 2026-12-19···20
+
+- people-ssot 2026-12-19 18h: stub→curated **2** → push main `d63c142b`; residual stub **36→34**; gate exit 0, pytest 12 passed. 승격 근거 = 개별 의원 프로필 + 회의록 발언 일치(`song-yong-seok`, 역할 정정 포함), 명단 + 고유 행사 문맥(`o-cheon-su`). stance 출처 오귀속은 회의록 URL로 교체. 역대 청장 명단 미기재 역할·동명 미확인 정당 의원은 hold.
+- publication-safety 2026-12-20: exit 0 PASS; clean-main HEAD=`d63c142b`==origin/main (0/0) → Done without push/Hugo. empty-overwrite 해당 없음.
+- issue-radar 2026-12-20: items=**7** · today.yaml **`0f453317`** · `generated_at` 2026-12-19T23:01:00Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0.

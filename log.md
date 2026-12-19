@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 | INBOX_DRAIN | inbox/ | 3 | candidate×3 → PubGate(people 승격 축 4건)/Factory-Ops; git rm |
+| 2026-12-20 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음 |
+| 2026-12-20 | SYNTHESIZE | wiki/ | 2 | PubGate §적용 체크 + Ops 12-19···20 · Ops-Skips UPD + INDEX |
+| 2026-12-20 | ALREADY_COVERED | wiki/ | 8 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.2; factory-mcp 인자 형태 |
+| 2026-12-20 | CLEANUP | inbox/, root | 4 | inbox 3 git rm; D-2(2026-12-18) 삭제; D-0(2026-12-20)·D-1(2026-12-19) 유지 |
 | 2026-12-19 | INBOX_DRAIN | inbox/ | 3 | candidate×3 → PubGate/Factory-Ops/Create-Once(mcp 인자 형태); git rm |
 | 2026-12-19 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 tip 확인: bump 없음 |
 | 2026-12-19 | SYNTHESIZE | wiki/ | 3 | Create-Once §factory-mcp 인자 형태 · PubGate Ops 12-18···19 · Ops-Skips UPD + INDEX |

@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-19 | Root: wiki/
+[META] Updated: 2026-12-20 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,13 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-20 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people 승격: 명단·프로필 + 회의록 발언/고유 문맥 일치 · stance 출처 오귀속은 출처만 교체 · 역대 기관장 명단 반증 hold · radar `0f453317` · pub PASS `d63c142b`
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-20 candidate×3 drain
+- Inbox drain: **3** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.2** · factory-mcp 인자 형태(Create-Once)
+- Research: tip bump 없음
 
 ### UPD 2026-12-19 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] — factory-mcp 인자 형태: `create_ticket` `{project_id, body:{…}}` (top-level 400 · `id` 403) · `get_ticket` `id` · `get_comments` `ticket_id`
