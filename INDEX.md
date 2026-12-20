@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-20 | Root: wiki/
+[META] Updated: 2026-12-21 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,15 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-21 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]] — **NEW** upstream v0.9.3 · skip-version sync(중간 PR supersede) · sparse clone 명령 · `diff -rq` 어댑터 범위 검증 · Rust 1.93.1+ · `native-webfont-download` · `EquationNode` Arc 변경
+- [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor-Pattern.md]] — §5 반복 동기화 절차(sparse clone · diff 검증 · skip-version)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: hold 재평가→공식 출처 동일 발언으로 해소 후 승격 · 「성+전(前)」 이름 조각 slug hold · radar `5a93dc03` · pub PASS `9ed7bcd8`
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-21 candidate×3 · rhwp_batch×1 drain
+- Inbox drain: **4** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · factory-mcp 인자 형태 · radar ≠ auto-close
+- Research: tip bump = rhwp **v0.9.3** only
 
 ### UPD 2026-12-20 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people 승격: 명단·프로필 + 회의록 발언/고유 문맥 일치 · stance 출처 오귀속은 출처만 교체 · 역대 기관장 명단 반증 hold · radar `0f453317` · pub PASS `d63c142b`

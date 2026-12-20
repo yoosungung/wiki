@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | INBOX_DRAIN | inbox/ | 4 | candidate×3 · rhwp_batch×1 → PubGate(hold 재평가·성+전 오추출)/Rhwp v0.9.3/Factory-Ops; git rm |
+| 2026-12-21 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: rhwp v0.9.3만 bump(inbox와 일치) |
+| 2026-12-21 | SYNTHESIZE | wiki/ | 5 | Rhwp-V0.9.3 NEW · Cargo-Nested §5 · Rhwp-V0.9.2 superseded 링크 · PubGate §적용 체크+Ops 12-20···21 · Ops-Skips UPD + INDEX |
+| 2026-12-21 | ALREADY_COVERED | wiki/ | 8 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; factory-mcp 인자 형태; radar ≠ auto-close |
+| 2026-12-21 | CLEANUP | inbox/, root | 5 | inbox 4 git rm; D-2(2026-12-19) 삭제; D-0(2026-12-21)·D-1(2026-12-20) 유지 |
 | 2026-12-20 | INBOX_DRAIN | inbox/ | 3 | candidate×3 → PubGate(people 승격 축 4건)/Factory-Ops; git rm |
 | 2026-12-20 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음 |
 | 2026-12-20 | SYNTHESIZE | wiki/ | 2 | PubGate §적용 체크 + Ops 12-19···20 · Ops-Skips UPD + INDEX |

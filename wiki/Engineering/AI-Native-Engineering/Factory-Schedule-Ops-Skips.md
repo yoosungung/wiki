@@ -5,10 +5,14 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-20"
-last_updated: "2026-12-20"
+updated: "2026-12-21"
+last_updated: "2026-12-21"
 review_after: "2027-01-15"
 sources:
+  - inbox/candidate/2026-12-21-issue-radar-today.md
+  - inbox/candidate/2026-12-21-publication-safety.md
+  - inbox/candidate/2026-12-20-people-ssot-curation-18h.md
+  - inbox/rhwp_batch/2026-12-21-rhwp-upstream-v0.9.3-vendor-nest.md
   - inbox/candidate/2026-12-20-issue-radar-today.md
   - inbox/candidate/2026-12-20-publication-safety.md
   - inbox/candidate/2026-12-19-people-ssot-curation-18h.md
@@ -1430,4 +1434,18 @@ Ops / schedule evidence folded (candidate×3; pm/rhwp inbox 없음):
 Durable rules reaffirmed:
 
 - people-ssot: 명단 only는 hold, 명단·프로필 + 회의록 발언/고유 문맥 일치는 승격 가능. stance 오귀속은 출처만 교체.
+- publication-safety PASS on clean main may Done without push/Hugo.
+
+### UPD 2026-12-21 (km-wiki drain)
+
+Ops / schedule evidence folded (candidate×3 · rhwp_batch×1; pm inbox 없음):
+
+- `inbox/candidate/2026-12-21-issue-radar-today.md` — items=**10** · today.yaml **`5a93dc03`** · empty-overwrite 미발동 · 종료 후보 표면화만.
+- `inbox/candidate/2026-12-21-publication-safety.md` — PASS clean-main (`9ed7bcd8`) · no push/Hugo. factory-mcp 인자 함정 ALREADY_COVERED.
+- `inbox/candidate/2026-12-20-people-ssot-curation-18h.md` — stub→curated **2** (push `9ed7bcd8`) · residual 34→32 → hold 재평가·「성+전(前)」 오추출 축은 [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §적용 체크.
+- `inbox/rhwp_batch/2026-12-21-rhwp-upstream-v0.9.3-vendor-nest.md` — upstream v0.9.3 → 0.9.1에서 직행 sync(중간 PR supersede) → [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]]. factory 세션 부재 시 PR 본문 dedup marker로 대체.
+
+Durable rules reaffirmed:
+
+- people-ssot: 이전 hold 사유는 공식 출처로 해소해야 승격. 이름 조각 slug는 실인물 아님.
 - publication-safety PASS on clean main may Done without push/Hugo.

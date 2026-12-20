@@ -3,9 +3,12 @@ id: cargo-nested-workspace-vendor-pattern
 title: "Rust Cargo 중첩 워크스페이스(Nested Workspace) 벤더링 및 어댑터 패턴"
 status: canonical
 owner: km
-updated: "2026-11-09"
-last_updated: "2026-11-09"
+updated: "2026-12-21"
+last_updated: "2026-12-21"
+review_after: "2027-03-21"
 sources:
+  - inbox/rhwp_batch/2026-12-21-rhwp-upstream-v0.9.3-vendor-nest.md
+  - https://github.com/edwardkim/rhwp/releases/tag/v0.9.3
   - inbox/rhwp_batch/2026-11-09-rhwp-upstream-v0.9.0-vendor-nest.md
   - inbox/rhwp_batch/2026-11-09-rhwp-upstream-v0.9.0-vendor-fonts.md
   - inbox/rhwp_batch/2026-11-09-rhwp-upstream-v0.9.0-tag-release.md
@@ -94,6 +97,13 @@ edwardkim/rhwp **v0.9.0**부터 default feature가 path vendor(`vendor/rhwp-pdf-
 
 - Intent: lean nest PR(fonts/font-rules only, 예: #6)을 fat vendor(#5 chrome/edge)보다 우선. Repo CI는 tag-only `release.yml` — PR checks 부재; 게이트는 `cargo test -p rhwp-batch`.
 - Merge 후 annotated tag `v0.9.0`(force/retag 금지) → Release. macOS runner 라벨은 [[wiki/Engineering/AI-Native-Engineering/GHA-macOS-14-Runner-Retirement-Hotfix.md]].
+
+## 5. 반복 동기화 절차 (v0.9.1~v0.9.3에서 확정)
+
+- **Sparse clone 명령**: `git clone --depth 1 --filter=blob:none --sparse -b <tag> <upstream>` → `git sparse-checkout set src crates saved vendor assets/fonts assets/font-rules packaging/crates-io`. 전체 clone(multi-GB)은 정체되기 쉽다.
+- **어댑터 범위 검증**: `diff -rq <upstream-tag> <vendored>`의 차이가 nest adapter가 만진 `Cargo.toml`들뿐이어야 한다. `.rs` 차이가 보이면 복사 세트 누락 또는 의도치 않은 패치다.
+- **Skip-version sync**: 중간 버전 동기화 PR이 미머지인 채 새 tag가 나오면, 중간 PR을 갱신하지 말고 main에서 최신 tag로 직행하는 PR을 열어 supersede한다(어댑터 세트가 같으면 diff가 더 작다).
+- 버전별 기록: [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]].
 
 
 ## 🔗 관련 문서

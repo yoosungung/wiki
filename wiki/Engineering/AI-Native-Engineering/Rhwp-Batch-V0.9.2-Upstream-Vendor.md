@@ -44,3 +44,7 @@ Extends [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor
 - edwardkim/rhwp latest still **v0.9.2** (published 2026-12-06) — no newer release; schedule noop.
 - Shipping SoR: `didim-app-team/rhwp-batch` vendored `rhwp/`=0.9.2 + annotated tag/Release green; marker ticket `5e750550` Done (`<!-- rhwp-upstream:v0.9.2 -->`) → dedup, no second ticket.
 - Drift: persona/`yoosungung/rhwp_batch` main tip still **0.9.1** + open PR #10 — treat didim Release as tip until catch-up.
+
+## Superseded
+
+- upstream **v0.9.3** (2026-12-20) → 0.9.1에서 직행 동기화로 이 버전 PR을 supersede: [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]].
