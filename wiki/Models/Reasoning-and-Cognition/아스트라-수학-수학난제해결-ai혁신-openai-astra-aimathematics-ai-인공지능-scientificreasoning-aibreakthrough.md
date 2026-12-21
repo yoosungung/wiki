@@ -16,3 +16,4 @@ OpenAI Astra - 2,000달러짜리 AI가 세계 수학계를 정복한 날! 수학
 
 ---
 - **Source:** Unknown
+- **후속 맥락 (2026-12)**: [[wiki/Models/Reasoning-and-Cognition/Anthropic-Algorithmic-Progress-and-AECI-2026.md]] (`GPT-6.2 Astra`, `Claude Fable 5.2`, 이국적 4차원 구면 및 호바노프 호몰로지)

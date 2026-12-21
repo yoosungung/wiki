@@ -10,6 +10,7 @@
 - [[wiki/Models/Reasoning-and-Cognition/AI 협업의 핵심은 공감 지능과 사회성.md]]
 - [[wiki/Models/Reasoning-and-Cognition/AI_지능의_양자화_Grokking_2탄.md]]
 - [[wiki/Models/Reasoning-and-Cognition/Andrej_Karpathy_on_AGI.md]]
+- [[wiki/Models/Reasoning-and-Cognition/Anthropic-Algorithmic-Progress-and-AECI-2026.md]]
 - [[wiki/Models/Reasoning-and-Cognition/Continual-Learning.md]]
 - [[wiki/Models/Reasoning-and-Cognition/Gemini 3.0 슬라이드 제작.md]]
 - [[wiki/Models/Reasoning-and-Cognition/Google-Cloud-Text-to-SQL-Techniques.md]]

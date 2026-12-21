@@ -55,6 +55,10 @@
 ## 📌 KEY_FILE_LIST
 
 ### UPD 2026-12-21 (km-researcher)
+- [[wiki/Models/RL/Nemotron-Cascade-Cascaded-Domain-Wise-RL.md]] — **NEW** `arXiv:2512.13607` (NeurIPS 2026 Best Paper) · 2-stage SFT + 5-stage Cascade RL(RLHF→IFEval→Math→Code→SWE) · 14B가 671B DeepSeek-R1-0528 코딩 능가 · 미보상 도구 호출 퇴화
+- [[wiki/Models/Reasoning-and-Cognition/Anthropic-Algorithmic-Progress-and-AECI-2026.md]] — **NEW** Anthropic `<10^{26}` FLOPs 프론티어 학습 · AECI 가속(`15→30+`/yr) · Claude Fable 5.2(179.4) vs 내부 186.3 · 이국적 4차원 구면/호바노프 호몰로지
+- [[wiki/Models/RL/Post-Training-OPD-and-Sparse-Reward-Dynamics-2026.md]] — Nemotron-Cascade 교차 링크
+- [[wiki/Models/Reasoning-and-Cognition/아스트라-수학-수학난제해결-ai혁신-openai-astra-aimathematics-ai-인공지능-scientificreasoning-aibreakthrough.md]] — Anthropic AECI/Fable 5.2 후속 맥락 링크
 - [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]] — **NEW** upstream v0.9.3 · skip-version sync(중간 PR supersede) · sparse clone 명령 · `diff -rq` 어댑터 범위 검증 · Rust 1.93.1+ · `native-webfont-download` · `EquationNode` Arc 변경
 - [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor-Pattern.md]] — §5 반복 동기화 절차(sparse clone · diff 검증 · skip-version)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: hold 재평가→공식 출처 동일 발언으로 해소 후 승격 · 「성+전(前)」 이름 조각 slug hold · radar `5a93dc03` · pub PASS `9ed7bcd8`

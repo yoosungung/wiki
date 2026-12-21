@@ -1,6 +1,9 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | INGEST | raw/ | 2 | 비표준 `raw/*.md` 2건 원천 추적 (`arXiv:2512.13607` Nemotron-Cascade, Anthropic AECI/Algorithmic Progress) |
+| 2026-12-21 | SYNTHESIZE | wiki/Models | 4 | Nemotron-Cascade-Cascaded-Domain-Wise-RL NEW · Anthropic-Algorithmic-Progress-and-AECI-2026 NEW · Post-Training-OPD · Astra-Math 상호 링크 + MOC/INDEX |
+| 2026-12-21 | CLEANUP | raw/ | 2 | 합성 완료 `raw/*.md` 2건 삭제 |
 | 2026-12-21 | INBOX_DRAIN | inbox/ | 4 | candidate×3 · rhwp_batch×1 → PubGate(hold 재평가·성+전 오추출)/Rhwp v0.9.3/Factory-Ops; git rm |
 | 2026-12-21 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: rhwp v0.9.3만 bump(inbox와 일치) |
 | 2026-12-21 | SYNTHESIZE | wiki/ | 5 | Rhwp-V0.9.3 NEW · Cargo-Nested §5 · Rhwp-V0.9.2 superseded 링크 · PubGate §적용 체크+Ops 12-20···21 · Ops-Skips UPD + INDEX |
