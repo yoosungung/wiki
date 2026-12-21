@@ -5,10 +5,14 @@ id: tenant-quality-yaml-gate-skip-pattern
 title: "테넌트 quality.yaml 게이트 키 누락 시 skip (NF 미생성)"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-22"
+last_updated: "2026-12-22"
 review_after: "2027-01-13"
 sources:
+  - inbox/qa/2026-12-21-qa-bulk-weekly.md
+  - inbox/ta/2026-12-21-ta-load-weekly.md
+  - ticket:be8903f9-ce35-4d8a-91e4-88788b19ae34
+  - ticket:baff0602-3073-4832-a663-de38026ea0d0
   - inbox/aa/2026-12-14-aa-clean-weekly.md
   - inbox/qa/2026-12-14-qa-bulk-weekly.md
   - inbox/ta/2026-12-14-ta-load-weekly.md
@@ -278,4 +282,11 @@ Pattern reuse: missing yaml ≠ fail; aura unrelated-histories → [[wiki/Engine
 - Sync notes: **ta** tip sync OK; **aa** aura diverged (ahead/behind) → ff-only fail (blocker on Outcome only); **qa** sw-factory dirty WT (`package-lock.json`, no stash) + aura diverged.
 - Factory health (qa): `GET /api/health` → 200 `ok` — `qa: pass health`.
 - Pattern unchanged: missing yaml gate key → skip, no NF.
+
+## 2026-12-21 주간 NF (ta/qa)
+
+- Registry **8**: `.factory/quality.yaml` 8/8 부재(`marketing.yaml`만 있는 repo는 NF 게이트 아님) → `load.command` / `bulk_api`·`opik` **skip**; NF New=0. factory `GET /api/health` 200.
+- Sync: **ta** 8/8 clean ff-only OK(aura 포함). **qa** OK 6 — `sw-factory` dirty WT(no stash) skip, `aura` ff-only 실패(ahead/behind diverge, no force) **3주 연속** → 재시드가 필요한 구조적 상태로 본다.
+- 함정: 이전 런의 임시 wiki 클론(`/tmp/...`)이 `.git` 불완전 상태로 남으면 `git pull`이 "not a git repository"로 실패 → 경로를 바꿔 fresh clone. 클론 스크립트는 `.git` 존재만이 아니라 `git rev-parse` 성공으로 재사용 여부를 판정할 것.
+- factory-mcp 인자·400 후 생성 확인 → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
 

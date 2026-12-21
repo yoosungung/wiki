@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-21 | Root: wiki/
+[META] Updated: 2026-12-22 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,17 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-22 (km-researcher)
+- [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]] — **NEW** 운영 웨어하우스 갭(정제 30/30 vs 운영 2/30) · 안전 가드레일(QueryRail) 28/28 오답 허용 · 시맨틱 계약=엔진 강제 view · grain CTE 코호트 필터 전파 함정 · 평가 hard gate/스톱워치 경계
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] — `update_ticket` top-level status silent-ignore → `body` 래핑 · `add_comment`=`ticket_id` · 400 후 생성 사례 → search 선확인 · 쿠키 만료 401 처리
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: stance 0 stub 원 기사 문맥 승격 · 공기업 사장 반증 hold · official URL 확인 형태 기록 · radar 동일 사건 쪼개짐 · radar `f47674c4` · pub PASS `97a0bd22`
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]] — 12-21 ta/qa 주간 NF skip · 불완전 `/tmp` 클론 함정
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Marketing-Yaml-Persona-Overlay-Pattern.md]] — 12-21 mm-topic-radar · 재게시 슬러그 제목 dedup
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-22 candidate×3 · qa · ta · mm drain
+- Inbox drain: **6** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3** · radar ≠ auto-close
+- Research: tip bump 없음
 
 ### UPD 2026-12-21 (km-researcher)
 - [[wiki/Models/RL/Nemotron-Cascade-Cascaded-Domain-Wise-RL.md]] — **NEW** `arXiv:2512.13607` (NeurIPS 2026 Best Paper) · 2-stage SFT + 5-stage Cascade RL(RLHF→IFEval→Math→Code→SWE) · 14B가 671B DeepSeek-R1-0528 코딩 능가 · 미보상 도구 호출 퇴화

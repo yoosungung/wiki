@@ -5,10 +5,13 @@ id: tenant-marketing-yaml-persona-overlay-pattern
 title: "테넌트 marketing.yaml How/What 분리 및 마케팅 멘션 페르소나 오버레이 패턴"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-22"
+last_updated: "2026-12-22"
 review_after: "2027-02-17"
 sources:
+  - inbox/mm/2026-12-21-mm-topic-radar.md
+  - ticket:22d05c59-6b07-408b-935d-ed7a9f0682b6
+  - ticket:aa7eeb67-3ed5-4334-98ea-a240f4dbbd13
   - inbox/mm/2026-12-14-mm-topic-radar.md
   - ticket:b76b425a-09b4-431b-871c-20b19ba49682
   - ticket:1984df3c-dc78-4266-b1aa-9a6ca2f46752
@@ -134,4 +137,10 @@ macmini seed: [[wiki/Engineering/AI-Native-Engineering/Mm-Macmini-Server-Deploy.
 - Fresh public hits (≤30d): MCP NL2SQL tool-contract compare · local Auto Ontology vs full-schema dump · enterprise benchmark gap · safe local Text-to-SQL · NVIDIA Auto Ontology semantic layer.
 - HITL drafts only on factory candidate; **external posts: 0**. Outcome `1984df3c` Done (create-once).
 - Research promote: [[wiki/Agents/Text-to-SQL/NVIDIA-Auto-Ontology-MCP-NL2SQL-Contract.md]].
+
+## Ops 2026-12-21 (mm-topic-radar)
+
+- Registry 6 synced; **sql-mcp**만 `.factory/marketing.yaml` → 실행(신규 후보 6 + HITL 초안); **5** missing-yaml skip (≠ fail). **external posts: 0**.
+- **재게시 슬러그 dedup**: 같은 글이 플랫폼에서 슬러그만 바뀌어 재게시될 수 있다(예: dev.to `-8b7` → `-je8`). URL 일치만으로 dedup하지 말고 **정규화 제목**으로 대조해 중복 후보를 제외한다.
+- Research promote: [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]] (운영 웨어하우스 갭 · 안전 가드레일 vs 시맨틱 계약 · 평가 hard gate/스톱워치 경계 · grain CTE 필터 전파 함정).
 

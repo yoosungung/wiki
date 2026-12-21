@@ -5,10 +5,17 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-21"
-last_updated: "2026-12-21"
+updated: "2026-12-22"
+last_updated: "2026-12-22"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-22-issue-radar-today.md
+  - inbox/candidate/2026-12-22-publication-safety.md
+  - inbox/candidate/2026-12-21-people-ssot-curation-18h.md
+  - ticket:83da5ba6-1020-4e6d-ab56-0384dccde08d
+  - ticket:c983b698-90d0-4db1-9469-248745cceccd
+  - sha:97a0bd228b704c4cef6cff3f99c6dc7a45ffa36c
+  - sha:f47674c42b9c2caac959d357bc3ce294d63b9ac1
   - inbox/candidate/2026-12-21-issue-radar-today.md
   - inbox/candidate/2026-12-21-publication-safety.md
   - inbox/candidate/2026-12-20-people-ssot-curation-18h.md
@@ -437,6 +444,9 @@ python agent/publication_gate.py --base origin/main
 - **stub→curated 승격 축**: allowlist URL이 **같은 사람·같은 직**을 가리킬 때만. 역할 라벨이 틀린 stub(예: 「위원장」인데 실제는 연구위원)는 역할을 정정한 뒤 승격하거나 hold.
 - **동명이인 함정**: allowlist 호스트 URL이 **다른 사람**(같은 이름, 다른 직/기관)이면 콘텐츠 안전 실패 — 그 URL을 promote에 붙이지 않는다. 기초의원·명단 URL **만으로** 승격하지 않는다.
 - **명단 + 고유 문맥 = 승격 가능**: 의회 개별 의원 프로필(또는 명단상 같은 이름·직위)에 더해 **본회의 회의록의 동일 발언** 또는 stance 문맥(해당 기관 행사 등)이 일치하면 동명이인을 배제하고 승격할 수 있다. SSoT 역할 라벨이 「○○당 의원」뿐이면 「<의회> 의원」으로 **정정 후** 승격. 문맥 없는 명단 매칭은 계속 hold.
+- **stance 0 stub도 원 기사 문맥으로 해소 가능**: stance가 없고 명단만 있던 hold stub도, stub을 만든 **원 기사 문맥**(참가자 추출 LLM 캐시의 `sample_quote` + 뉴스 dedup 캐시의 기사 제목·본문 발췌)이 공식 명단의 **기관·위원회·선거구·정당**과 일치하면 동명이인을 배제하고 역할 정정 후 승격할 수 있다. 원 기사 문맥은 SSoT 역할 라벨·LLM `role_hint`보다 우선한다(`role_hint`는 「○○당 의원」처럼 직급을 뭉개기 쉽다).
+- **공기업 기관장 역할 반증**: 공기업 공식 이사회/임원 페이지에 다른 이름이 사장으로 있으면 역할 오추출 → hold.
+- **official URL은 실제 확인된 형태로 기록**: 지방의회 등 기관 사이트가 로컬 curl에서 타임아웃·https 404여도 외부 fetch로 http 페이지가 열릴 수 있다. 내용이 실제로 확인된 scheme/URL을 기록한다.
 - **stance 출처 오귀속 수리**: 유일 stance 출처 기사에 인물이 없고 공식 회의록에 같은 발언이 있으면, **입장 문장은 유지하고 출처 URL만 회의록으로 교체**한다(새 입장 작성 금지). issue 페이지와 person 페이지의 stance 블록을 함께 고친다.
 - **공식 역대 명단으로 역할 반증**: 기관장 역할(예: 지방경찰청장)은 기관 공식 **역대 기관장 명단**에 이름이 없으면 역할 오추출로 보고 hold. 정당 의원 라벨도 국회·지방의회 어디서도 동명 인물이 확인되지 않으면 hold.
 - **hold 재평가 → 승격**: 이전 hold 사유(역할 불일치·출처≠신원)는 **무시하지 않고 해소**해야 승격할 수 있다. 같은 발언이 공식 출처(광역의회 개별 의원 프로필 + 의회 보도자료, 또는 지자체 공식 조직도 + 통신사 동일 인용)에 있으면 역할을 정정하고 stance 출처를 교체한 뒤 승격한다. 여러 stub가 같은 오귀속 기사를 공유하면 stub마다 따로 해소한다.
@@ -451,6 +461,7 @@ python agent/publication_gate.py --base origin/main
 - meta/stub+stance만 갱신하는 잡에서 사이트 빌드 바이너리(예: Hugo)가 없으면 **빌드를 스킵**해도 된다 — 게이트·pytest가 정본이다.
 - issue-radar → today 발행: empty-overwrite guard 통과 후에만 공개 큐(`today.yaml` 등)를 커밋·push하고, **승인 티켓은 만들지 않는다**. 커밋 범위는 공개 큐 파일만(캐시/리포트 MD 제외). 스케줄 보고는 제품 프로젝트 Done 티켓으로만 남긴다.
 - **radar ≠ auto-close**: closure audit가 성숙한 이벤트 이슈를 편집자 모니터링용으로 **표면화**할 수는 있으나, radar가 이슈를 자동 종료하지 않는다.
+- **동일 사건 후보 쪼개짐**: 같은 날 같은 사건이 여러 radar 후보로 분할돼 임계 미만 '보류'로 반복 등장할 수 있다. 클러스터 병합은 radar 범위 밖 — 기록만 하고, 필요하면 별도 후보 클러스터링 개선 티켓으로 분리한다.
 - **점수 게이트 ≠ 출처 게이트**: empty-overwrite는 `items=[]`만 막는다. 점수 임계(예: ≥4)를 넘은 후보는 보도 0건·출처 목록이 비어도 공개 큐에 남을 수 있다. 출처가 필수면 점수와 별도로 source-nonempty 게이트를 둔다. 이 분기는 가드 실패가 아니다.
 - **공개 today 큐는 중립만**: 내부 승인 상태·스케줄/도구명을 노출하지 않는다. 후보·이슈 큐 페이로드만 게시한다.
 - publication-safety 잡은 push 직전·직후 `publication_gate.py --base origin/main` PASS를 남기고, Pass 스택은 preserve 브랜치 또는 detach 경로로 다룬다(§분기·스택 운영). people curation은 Pass issue-stance 스택을 preserve 브랜치에 두고 **`origin/main`에 detach**해 작업·push한 뒤 로컬 스택을 rebase한다.
@@ -700,3 +711,9 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-20 18h: stub→curated **2** → push main `9ed7bcd8`; residual stub **34→32**; gate exit 0, pytest 12 passed. 이전 hold 2건(같은 오귀속 기사 공유)을 공식 출처 동일 발언으로 해소 — 광역의회 의원 프로필 + 의회 보도자료(`jeong-yong-chae`, 역할 「국회의원」→「<도>의회 의원」 정정), 지자체 공식 조직도 + 통신사 동일 인용(`choe-man-rim`, 역할 정정). 「성+전(前)」 오추출 slug(`gim-jeon`)는 hold.
 - publication-safety 2026-12-21: exit 0 PASS; clean-main HEAD=`9ed7bcd8`==origin/main (0/0) → Done without push/Hugo. factory-mcp 인자 함정은 ALREADY_COVERED → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
 - issue-radar 2026-12-21: items=**10** · today.yaml **`5a93dc03`** · `generated_at` 2026-12-20T23:01:16Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0. 종료/전환 후보 1건(최신 source 193일 전)은 표면화만(radar ≠ auto-close, ALREADY_COVERED).
+
+## Ops 2026-12-21···22
+
+- people-ssot 2026-12-21 18h: main `97a0bd22`. 명단만으로 hold였던 stance 0 stub(`bak-sang-seon`)를 **원 기사 문맥**(광역의회 상임위·비례·정당 일치)으로 동명이인 배제 → 역할 「국민의힘 의원」→「충청남도의회 의원」 정정 후 승격. 공기업 사장 역할 stub(`hong-in-pyo`)은 공식 임원 페이지의 다른 사장 이름으로 반증 → hold.
+- publication-safety 2026-12-22: exit 0 PASS; clean-main HEAD=`97a0bd22`==origin/main (0/0) → Done without push/Hugo. factory-mcp `update_ticket` top-level status silent-ignore 함정 → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
+- issue-radar 2026-12-22: items=**10** · today.yaml **`f47674c4`** · `generated_at` 2026-12-21T23:01:13Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0. 종료/전환 후보 1건(최신 source 194일 전)은 표면화만(ALREADY_COVERED). 동일 사건 후보 쪼개짐은 기록만.

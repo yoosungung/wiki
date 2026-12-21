@@ -39,6 +39,7 @@
 - [[wiki/Agents/Text-to-SQL/SLM-SQL-IJCNLP-2026.md]]
 - [[wiki/Agents/Text-to-SQL/SQLConsensus-Confidence-Estimation.md]]
 - [[wiki/Agents/Text-to-SQL/SRPI-Streaming-Text-to-SQL-Prompt-Induction.md]]
+- [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]]
 - [[wiki/Agents/Text-to-SQL/Schema-Disjoint-Metadata-Parallel.md]]
 - [[wiki/Agents/Text-to-SQL/Schema-Lineage-Compact-Distill.md]]
 - [[wiki/Agents/Text-to-SQL/Semantic-Layer-DeepAgent-Filesystem.md]]

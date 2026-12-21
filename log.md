@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | INBOX_DRAIN | inbox/ | 6 | candidate×3 · qa×1 · ta×1 · mm×1 → PubGate/Ticketless-Create-Once/Quality-Yaml/Marketing-Yaml/Factory-Ops + T2SQL NEW; git rm |
+| 2026-12-22 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음; mm 출처 2건(dev.to warehouse gap · scorecard) 원문 검증 |
+| 2026-12-22 | SYNTHESIZE | wiki/ | 7 | Safety-Guardrail-vs-Semantic-Contract NEW + T2SQL MOC · Agentic-Semantic-Layer 링크 · Ticketless-Create-Once(update_ticket body·400 후 생성) · PubGate §적용 체크+Ops 12-21···22 · Quality-Yaml 12-21 · Marketing-Yaml 12-21 · Ops-Skips UPD + INDEX |
+| 2026-12-22 | ALREADY_COVERED | wiki/ | 8 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; radar ≠ auto-close; quality.yaml 부재 skip |
+| 2026-12-22 | CLEANUP | inbox/, root | 7 | inbox 6 git rm; D-2(2026-12-20) 삭제; D-0(2026-12-22)·D-1(2026-12-21) 유지 |
 | 2026-12-21 | INGEST | raw/ | 2 | 비표준 `raw/*.md` 2건 원천 추적 (`arXiv:2512.13607` Nemotron-Cascade, Anthropic AECI/Algorithmic Progress) |
 | 2026-12-21 | SYNTHESIZE | wiki/Models | 4 | Nemotron-Cascade-Cascaded-Domain-Wise-RL NEW · Anthropic-Algorithmic-Progress-and-AECI-2026 NEW · Post-Training-OPD · Astra-Math 상호 링크 + MOC/INDEX |
 | 2026-12-21 | CLEANUP | raw/ | 2 | 합성 완료 `raw/*.md` 2건 삭제 |

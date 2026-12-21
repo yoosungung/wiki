@@ -10,6 +10,8 @@ related_raw: ["[[raw/2026-07-24-apache-ossie-schema-ontology-flatten.md]]", "[[r
 
 # 에이전틱 시맨틱 레이어 (Agentic Semantic Layer)
 
+> 운영 웨어하우스에서 안전 가드레일만으로는 틀린 숫자를 막지 못한다(30 질의 중 2/30 일치) — [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]].
+
 **에이전틱 시맨틱 레이어**는 AI 에이전트가 기업 데이터의 복잡한 구조와 비즈니스 맥락을 자율적으로 이해하고 안전하게 접근할 수 있도록 돕는 지능형 거버넌스 레이어입니다. 2026년 현재, 이는 단순한 데이터 인터페이스를 넘어 AI 에이전트의 **'기초 지식(Ground Truth) 백본'**으로 진화했습니다.
 
 ## 🌟 2026년 5대 핵심 트렌드

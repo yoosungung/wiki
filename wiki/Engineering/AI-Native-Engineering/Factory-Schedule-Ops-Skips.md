@@ -5,10 +5,16 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-21"
-last_updated: "2026-12-21"
+updated: "2026-12-22"
+last_updated: "2026-12-22"
 review_after: "2027-01-15"
 sources:
+  - inbox/candidate/2026-12-22-issue-radar-today.md
+  - inbox/candidate/2026-12-22-publication-safety.md
+  - inbox/candidate/2026-12-21-people-ssot-curation-18h.md
+  - inbox/qa/2026-12-21-qa-bulk-weekly.md
+  - inbox/ta/2026-12-21-ta-load-weekly.md
+  - inbox/mm/2026-12-21-mm-topic-radar.md
   - inbox/candidate/2026-12-21-issue-radar-today.md
   - inbox/candidate/2026-12-21-publication-safety.md
   - inbox/candidate/2026-12-20-people-ssot-curation-18h.md
@@ -1448,4 +1454,19 @@ Ops / schedule evidence folded (candidate×3 · rhwp_batch×1; pm inbox 없음):
 Durable rules reaffirmed:
 
 - people-ssot: 이전 hold 사유는 공식 출처로 해소해야 승격. 이름 조각 slug는 실인물 아님.
+- publication-safety PASS on clean main may Done without push/Hugo.
+
+### UPD 2026-12-22 (km-wiki drain)
+
+Ops / schedule evidence folded (candidate×3 · qa×1 · ta×1 · mm×1):
+
+- `inbox/candidate/2026-12-22-issue-radar-today.md` — items=**10** · today.yaml **`f47674c4`** · empty-overwrite 미발동 · 동일 사건 후보 쪼개짐 기록만.
+- `inbox/candidate/2026-12-22-publication-safety.md` — PASS clean-main (`97a0bd22`) · no push/Hugo. `update_ticket` top-level status silent-ignore → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
+- `inbox/candidate/2026-12-21-people-ssot-curation-18h.md` — stance 0 stub 원 기사 문맥 승격 · 공기업 사장 반증 hold → [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §적용 체크.
+- `inbox/qa/2026-12-21-qa-bulk-weekly.md` · `inbox/ta/2026-12-21-ta-load-weekly.md` — quality.yaml 8/8 부재 skip · NF=0 · 불완전 `/tmp` 클론 함정 → [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]].
+- `inbox/mm/2026-12-21-mm-topic-radar.md` — sql-mcp만 실행 · 재게시 슬러그 제목 dedup → [[wiki/Engineering/AI-Native-Engineering/Tenant-Marketing-Yaml-Persona-Overlay-Pattern.md]]; 리서치 → [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]] (NEW).
+
+Durable rules reaffirmed:
+
+- factory-mcp: `update_ticket`은 `body` 래핑 후 `get_ticket`으로 반영 확인. 400이어도 `search`로 생성 여부 확인 후에만 1회 재시도.
 - publication-safety PASS on clean main may Done without push/Hugo.
