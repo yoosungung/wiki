@@ -5,10 +5,12 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-22"
-last_updated: "2026-12-22"
+updated: "2026-12-23"
+last_updated: "2026-12-23"
 review_after: "2027-01-15"
 sources:
+  - inbox/candidate/2026-12-23-issue-radar-today.md
+  - inbox/candidate/2026-12-22-people-ssot-curation-18h.md
   - inbox/candidate/2026-12-22-issue-radar-today.md
   - inbox/candidate/2026-12-22-publication-safety.md
   - inbox/candidate/2026-12-21-people-ssot-curation-18h.md
@@ -1470,3 +1472,15 @@ Durable rules reaffirmed:
 
 - factory-mcp: `update_ticket`은 `body` 래핑 후 `get_ticket`으로 반영 확인. 400이어도 `search`로 생성 여부 확인 후에만 1회 재시도.
 - publication-safety PASS on clean main may Done without push/Hugo.
+
+### UPD 2026-12-23 (km-wiki drain)
+
+Ops / schedule evidence folded (candidate×2):
+
+- `inbox/candidate/2026-12-22-people-ssot-curation-18h.md` — stub→curated **0** · residual **31** · no commit → 이름 열 없는 직원안내 hold 축은 [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §적용 체크. `create_ticket` body 래핑은 ALREADY_COVERED → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
+- `inbox/candidate/2026-12-23-issue-radar-today.md` — items=**10** · today.yaml **`23bd68df`** · empty-overwrite 미발동 → dirty feature 브랜치 위 단일 파일 ship 패턴은 PubGate §분기·스택 운영 + [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]].
+- km-wiki 2026-12-23 자체: factory-mcp 전 도구 **401**(세션 쿠키 만료) · local SDK에서 `mcp_auth` 미지원 → 쿠키 재시드는 시크릿 변경이라 하지 않고 wiki 작업만 수행, 티켓 IO는 보류 후 보고(ALREADY_COVERED 401 규칙).
+
+Durable rules reaffirmed:
+
+- 부족≠실패 · radar ≠ auto-close · 공개 큐 단일 파일만 stage.

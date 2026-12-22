@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-22 | Root: wiki/
+[META] Updated: 2026-12-23 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,14 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-23 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: 이름 열 없는 직원안내 + 업무 일치 = hold · 검색엔진 요약 이름 미근거 · dirty feature 브랜치 위 단일 파일 ship · radar `23bd68df`
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] — §규칙 5 dirty tree에서도 단일 파일 ship 조건
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-23 candidate×2 drain · km-wiki MCP 401 티켓 IO 보류
+- Inbox drain: **2** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3** · `create_ticket` body 래핑 · MCP 401 재로그인 규칙 · radar ≠ auto-close
+- Research: tip bump 없음
 
 ### UPD 2026-12-22 (km-researcher)
 - [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]] — **NEW** 운영 웨어하우스 갭(정제 30/30 vs 운영 2/30) · 안전 가드레일(QueryRail) 28/28 오답 허용 · 시맨틱 계약=엔진 강제 view · grain CTE 코호트 필터 전파 함정 · 평가 hard gate/스톱워치 경계

@@ -5,10 +5,15 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-22"
-last_updated: "2026-12-22"
+updated: "2026-12-23"
+last_updated: "2026-12-23"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-23-issue-radar-today.md
+  - inbox/candidate/2026-12-22-people-ssot-curation-18h.md
+  - sha:23bd68dfccb56e28540dd1cf6f41964c74709f94
+  - https://www.hongseong.go.kr/prog/deptPerson/kor/sub04_041203/4600210/list.do
+  - https://view.asiae.co.kr/article/2026082610493452554
   - inbox/candidate/2026-12-22-issue-radar-today.md
   - inbox/candidate/2026-12-22-publication-safety.md
   - inbox/candidate/2026-12-21-people-ssot-curation-18h.md
@@ -428,6 +433,7 @@ python agent/publication_gate.py --base origin/main
 ## 분기·스택 운영
 
 - 로컬 `main`이 미공개 Pass 스택으로 `origin/main`과 diverge면, curation/radar 잡은 **`origin/main`에 detach → 작업 → `push HEAD:main` → 로컬 스택 checkout**으로 보존한다. Pass 스택을 curation에 ff-only merge하지 않는다. dirty leftover `agent/cron/` WIP가 이미 PR로 들어갔으면 ff-only pull 전에 정리. preserve branch는 백업일 뿐 ship 경로가 아니다.
+- **dirty feature 브랜치 위 단일 파일 ship**: repo가 다른 작업의 feature 브랜치(미커밋 변경)에 있어도 로컬 `main`==`origin/main`이면 `checkout main`으로 dirty tree를 그대로 가져가 공개 큐 파일 하나만 `git add <file>` → commit/push → 원래 브랜치로 복귀한다. 타 작업 변경을 건드리지 않으며 `git add -A`·stash는 금지(같은 파일이 dirty면 이 경로 불가 — detach 경로 사용).
 - **대안 (스택을 살린 채 ship)**: `git branch agent/pass-stack-preserve-YYYYMMDD`로 백업한 뒤 `origin/main`에 rebase(충돌 0이면 콘텐츠 게이트 → ship). rebase 충돌이 있으면 detach 경로로 되돌린다.
 - Pass 스택 rebase/fixup 후 people slug가 바뀌면 **stance·링크를 remap**하고 깨진/org/unknown stance 라인은 drop한 뒤 게이트를 다시 돌린다.
 - **검색엔진 결과 URL은 allowlist 출처가 아니다** — 게이트 PASS 이후에도 검색 URL 출처는 공개 본문에서 제거한다.
@@ -452,6 +458,7 @@ python agent/publication_gate.py --base origin/main
 - **hold 재평가 → 승격**: 이전 hold 사유(역할 불일치·출처≠신원)는 **무시하지 않고 해소**해야 승격할 수 있다. 같은 발언이 공식 출처(광역의회 개별 의원 프로필 + 의회 보도자료, 또는 지자체 공식 조직도 + 통신사 동일 인용)에 있으면 역할을 정정하고 stance 출처를 교체한 뒤 승격한다. 여러 stub가 같은 오귀속 기사를 공유하면 stub마다 따로 해소한다.
 - **「성+전(前)」 이름 조각 오추출**: 「김오진 전 차관」→ `gim-jeon`(김전)처럼 성과 「전(前)」을 이어 만든 slug는 실인물이 아니다 → hold(승격·stub 신설 금지). 원 인물은 전체 이름으로 별도 확인한다.
 - **직원명단 미기재**: 성명이 직원명단/조직도에 없으면 `go.kr` 등 허용 호스트여도 승격 근거로 쓰지 않는다. 직위만 있고 이름이 없는 페이지도 동일.
+- **이름 열 없는 직원안내 + 업무 일치 = hold**: 지자체 직원안내가 「직책·전화·주요업무」만 노출하면, 기사 속 「○○○ 주무관」의 담당업무가 표의 업무와 일치해도 동일인 확인이 안 된다. 검색엔진 요약이 이름을 붙여 보여줘도 **원문 HTML에 이름이 없으면** 근거로 쓰지 않는다.
 - **목표 미달 ≠ 강제 승격**: 잔여 stub가 목표 구간(예: 20–30, 백로그가 허용하면 ~30 승격) 아래여도 안전 출처가 없으면 **부족 건수와 함께 Done**으로 끝낸다(강제 승격 금지). 동명이인·역할 불일치(예: 서울청장 vs 가스공사 사장)는 allowlist URL이 있어도 reject. 정치 인물 본문은 org-wiki에 합성하지 않는다(후보 제품 vault 정본).
 - **people slug remap**: collapse/접두 규칙(`lee→i`, `park→bak`, `kim→gim`, `jung→jeong`) + `name_ko` 매칭으로 정규화한 뒤 stance·링크를 고친다(예: unknown 김기재 → `gimgijae`). **로마자 비정규 slug**도 같은 축 — 로마자만 보고 유지하지 말고 `name_ko`로 remap(예: `yuhyoshang`→`yu-hyo-sang`, `lee-man-hee`→`i-man-hui`, Pass 스택 잔여 `lee-jaemyung`·`yonghyein`·`oh-geoho`, `/people/unknown`). `pending` 같은 placeholder slug는 실명 slug로 remap하거나 drop.
 - **stance 링크는 yaml+wiki 동시 존재 필수**: 한쪽에만 있으면 orphan/깨진 링크. remap·drop 후 yaml↔wiki orphan 0을 재확인한다.
@@ -717,3 +724,8 @@ python agent/publication_gate.py --base origin/main
 - people-ssot 2026-12-21 18h: main `97a0bd22`. 명단만으로 hold였던 stance 0 stub(`bak-sang-seon`)를 **원 기사 문맥**(광역의회 상임위·비례·정당 일치)으로 동명이인 배제 → 역할 「국민의힘 의원」→「충청남도의회 의원」 정정 후 승격. 공기업 사장 역할 stub(`hong-in-pyo`)은 공식 임원 페이지의 다른 사장 이름으로 반증 → hold.
 - publication-safety 2026-12-22: exit 0 PASS; clean-main HEAD=`97a0bd22`==origin/main (0/0) → Done without push/Hugo. factory-mcp `update_ticket` top-level status silent-ignore 함정 → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
 - issue-radar 2026-12-22: items=**10** · today.yaml **`f47674c4`** · `generated_at` 2026-12-21T23:01:13Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0. 종료/전환 후보 1건(최신 source 194일 전)은 표면화만(ALREADY_COVERED). 동일 사건 후보 쪼개짐은 기록만.
+
+## Ops 2026-12-22···23
+
+- people-ssot 2026-12-22 18h: main==origin/main `f47674c4`; stub→curated **0**; residual stub **31**; content diff 0 → no commit. gate exit 0, pytest 12 passed. 이름 열 없는 지자체 직원안내 + 업무 일치만으로는 동일인 미확인 → hold(`i-sang-hun`). 부족≠실패.
+- issue-radar 2026-12-23: 후보 12 → items=**10** · today.yaml **`23bd68df`** · `generated_at` 2026-12-22T23:01:13Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0. dirty feature 브랜치 위 단일 파일 ship(§분기·스택 운영). 종료/전환 후보 1건(최신 source 195일 전) 표면화만(ALREADY_COVERED).

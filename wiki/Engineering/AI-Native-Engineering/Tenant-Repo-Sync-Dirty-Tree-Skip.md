@@ -4,10 +4,11 @@ id: tenant-repo-sync-dirty-tree-skip
 title: "tenant-repo-sync: dirty working tree → skip sync (no stash)"
 status: canonical
 owner: km
-updated: "2026-12-15"
-last_updated: "2026-12-15"
+updated: "2026-12-23"
+last_updated: "2026-12-23"
 review_after: "2027-01-05"
 sources:
+  - inbox/candidate/2026-12-23-issue-radar-today.md
   - inbox/qa/2026-12-14-qa-bulk-weekly.md
   - inbox/aa/2026-12-14-aa-clean-weekly.md
   - ticket:b76b425a-09b4-431b-871c-20b19ba49682
@@ -33,6 +34,7 @@ type: "wiki"
 2. dirty를 지우려고 stash/hard-reset하지 않는다 — persona workspace leftover는 운영자가 정리.
 3. skip sync ≠ 게이트 실패. `.factory/quality.yaml` 부재로 게이트도 skip이면 **NF=0**이 정상([[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]]).
 4. behind `origin/main`만으로 sync를 강제하지 않는다 — dirty가 해소된 다음 런에서 ff/reset 한다.
+5. **dirty tree에서도 단일 파일 ship은 가능**: 로컬 `main`==`origin/main`이고 ship 대상 파일이 dirty 목록에 없으면 `checkout main` → 대상 파일만 `git add <file>` → commit/push → 원래 브랜치 복귀. `git add -A`·stash 금지. 사례·조건: [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §분기·스택 운영.
 
 ## 2026-10-05 사례 (qa)
 

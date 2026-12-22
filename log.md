@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | INBOX_DRAIN | inbox/candidate | 2 | people-ssot 18h · issue-radar → PubGate/Repo-Sync-Dirty/Factory-Ops; git rm |
+| 2026-12-23 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음 |
+| 2026-12-23 | SYNTHESIZE | wiki/ | 3 | PubGate(이름 없는 직원안내 hold · dirty 브랜치 단일 파일 ship · Ops 12-22···23) · Tenant-Repo-Sync-Dirty-Tree-Skip §5 · Ops-Skips UPD + INDEX |
+| 2026-12-23 | ALREADY_COVERED | wiki/ | 10 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; create_ticket body 래핑; MCP 401 재로그인; radar ≠ auto-close |
+| 2026-12-23 | CLEANUP | inbox/, root | 3 | inbox 2 git rm; D-2(2026-12-21) 삭제; D-0(2026-12-23)·D-1(2026-12-22) 유지 |
 | 2026-12-22 | INBOX_DRAIN | inbox/ | 6 | candidate×3 · qa×1 · ta×1 · mm×1 → PubGate/Ticketless-Create-Once/Quality-Yaml/Marketing-Yaml/Factory-Ops + T2SQL NEW; git rm |
 | 2026-12-22 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음; mm 출처 2건(dev.to warehouse gap · scorecard) 원문 검증 |
 | 2026-12-22 | SYNTHESIZE | wiki/ | 7 | Safety-Guardrail-vs-Semantic-Contract NEW + T2SQL MOC · Agentic-Semantic-Layer 링크 · Ticketless-Create-Once(update_ticket body·400 후 생성) · PubGate §적용 체크+Ops 12-21···22 · Quality-Yaml 12-21 · Marketing-Yaml 12-21 · Ops-Skips UPD + INDEX |
