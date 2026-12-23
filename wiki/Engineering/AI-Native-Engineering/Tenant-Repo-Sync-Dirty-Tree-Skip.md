@@ -4,10 +4,11 @@ id: tenant-repo-sync-dirty-tree-skip
 title: "tenant-repo-sync: dirty working tree → skip sync (no stash)"
 status: canonical
 owner: km
-updated: "2026-12-23"
-last_updated: "2026-12-23"
+updated: "2026-12-24"
+last_updated: "2026-12-24"
 review_after: "2027-01-05"
 sources:
+  - inbox/candidate/2026-12-23-people-ssot-curation-18h.md
   - inbox/candidate/2026-12-23-issue-radar-today.md
   - inbox/qa/2026-12-14-qa-bulk-weekly.md
   - inbox/aa/2026-12-14-aa-clean-weekly.md
@@ -35,6 +36,7 @@ type: "wiki"
 3. skip sync ≠ 게이트 실패. `.factory/quality.yaml` 부재로 게이트도 skip이면 **NF=0**이 정상([[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]]).
 4. behind `origin/main`만으로 sync를 강제하지 않는다 — dirty가 해소된 다음 런에서 ff/reset 한다.
 5. **dirty tree에서도 단일 파일 ship은 가능**: 로컬 `main`==`origin/main`이고 ship 대상 파일이 dirty 목록에 없으면 `checkout main` → 대상 파일만 `git add <file>` → commit/push → 원래 브랜치 복귀. `git add -A`·stash 금지. 사례·조건: [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §분기·스택 운영.
+6. **읽기·평가만 필요하면 임시 worktree**: 원 체크아웃이 다른 작업의 dirty feature 브랜치면 `git worktree add --detach <tmp> origin/main`에서 평가·(필요 시) commit/push 후 `git worktree remove <tmp>`. 원 체크아웃·브랜치를 전혀 건드리지 않아 checkout 충돌 조건(규칙 5)을 따질 필요가 없다.
 
 ## 2026-10-05 사례 (qa)
 

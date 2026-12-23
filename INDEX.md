@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-23 | Root: wiki/
+[META] Updated: 2026-12-24 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,15 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-24 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — §함정: registry `project_id` 403(stale seed) → ad hoc live id 치환 금지, seed 수정 · Ops 12-23···24
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: person stance 0 ≠ issue 페이지 stance(오귀속) · 정당 의원 라벨 국회 명단 빠른 반증 · 뉴스만 실존 확인 hold · detach 임시 worktree 평가
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] — §규칙 6 읽기·평가는 detach 임시 worktree
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-24 pm×1·candidate×2 drain · km-wiki MCP 401 해소
+- Inbox drain: **3** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3** · MCP 401 대리 로그인 금지 · clean main Done without push
+- Research: tip bump 없음
 
 ### UPD 2026-12-23 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: 이름 열 없는 직원안내 + 업무 일치 = hold · 검색엔진 요약 이름 미근거 · dirty feature 브랜치 위 단일 파일 ship · radar `23bd68df`

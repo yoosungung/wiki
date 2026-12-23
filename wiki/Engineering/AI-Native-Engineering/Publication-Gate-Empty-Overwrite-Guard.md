@@ -5,10 +5,13 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-23"
-last_updated: "2026-12-23"
+updated: "2026-12-24"
+last_updated: "2026-12-24"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-24-publication-safety.md
+  - inbox/candidate/2026-12-23-people-ssot-curation-18h.md
+  - ticket:ea214cbc-bfe3-46e4-a95d-4745bc4e365b
   - inbox/candidate/2026-12-23-issue-radar-today.md
   - inbox/candidate/2026-12-22-people-ssot-curation-18h.md
   - sha:23bd68dfccb56e28540dd1cf6f41964c74709f94
@@ -434,6 +437,7 @@ python agent/publication_gate.py --base origin/main
 
 - 로컬 `main`이 미공개 Pass 스택으로 `origin/main`과 diverge면, curation/radar 잡은 **`origin/main`에 detach → 작업 → `push HEAD:main` → 로컬 스택 checkout**으로 보존한다. Pass 스택을 curation에 ff-only merge하지 않는다. dirty leftover `agent/cron/` WIP가 이미 PR로 들어갔으면 ff-only pull 전에 정리. preserve branch는 백업일 뿐 ship 경로가 아니다.
 - **dirty feature 브랜치 위 단일 파일 ship**: repo가 다른 작업의 feature 브랜치(미커밋 변경)에 있어도 로컬 `main`==`origin/main`이면 `checkout main`으로 dirty tree를 그대로 가져가 공개 큐 파일 하나만 `git add <file>` → commit/push → 원래 브랜치로 복귀한다. 타 작업 변경을 건드리지 않으며 `git add -A`·stash는 금지(같은 파일이 dirty면 이 경로 불가 — detach 경로 사용).
+- **임시 detach worktree 평가**: 원 체크아웃이 타 티켓 dirty feature 브랜치면 `origin/main` detach **임시 worktree**에서 curation을 평가하고 작업 후 worktree를 제거한다 — 타 작업 무접촉([[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] 규칙 6).
 - **대안 (스택을 살린 채 ship)**: `git branch agent/pass-stack-preserve-YYYYMMDD`로 백업한 뒤 `origin/main`에 rebase(충돌 0이면 콘텐츠 게이트 → ship). rebase 충돌이 있으면 detach 경로로 되돌린다.
 - Pass 스택 rebase/fixup 후 people slug가 바뀌면 **stance·링크를 remap**하고 깨진/org/unknown stance 라인은 drop한 뒤 게이트를 다시 돌린다.
 - **검색엔진 결과 URL은 allowlist 출처가 아니다** — 게이트 PASS 이후에도 검색 URL 출처는 공개 본문에서 제거한다.
@@ -457,6 +461,9 @@ python agent/publication_gate.py --base origin/main
 - **공식 역대 명단으로 역할 반증**: 기관장 역할(예: 지방경찰청장)은 기관 공식 **역대 기관장 명단**에 이름이 없으면 역할 오추출로 보고 hold. 정당 의원 라벨도 국회·지방의회 어디서도 동명 인물이 확인되지 않으면 hold.
 - **hold 재평가 → 승격**: 이전 hold 사유(역할 불일치·출처≠신원)는 **무시하지 않고 해소**해야 승격할 수 있다. 같은 발언이 공식 출처(광역의회 개별 의원 프로필 + 의회 보도자료, 또는 지자체 공식 조직도 + 통신사 동일 인용)에 있으면 역할을 정정하고 stance 출처를 교체한 뒤 승격한다. 여러 stub가 같은 오귀속 기사를 공유하면 stub마다 따로 해소한다.
 - **「성+전(前)」 이름 조각 오추출**: 「김오진 전 차관」→ `gim-jeon`(김전)처럼 성과 「전(前)」을 이어 만든 slug는 실인물이 아니다 → hold(승격·stub 신설 금지). 원 인물은 전체 이름으로 별도 확인한다.
+- **person stance 0 ≠ 전역 stance 0**: person 페이지에 stance가 없어도 **issue 페이지**에 그 slug의 stance 줄이 있을 수 있다. stub 평가 시 issue 페이지를 slug로 역검색하고, 그 유일 출처 기사에 인물이 없으면 오귀속 → hold + publication-safety 리뷰 후보.
+- **정당 의원 라벨 빠른 반증**: 「○○당 의원」 stub은 현직 국회의원 명단과 먼저 대조한다. 미등재면 지방의회 확인 전까지 hold.
+- **실존 확인 ≠ 승격**: 신원·보직이 기사로 확인돼도 근거가 **뉴스 기사뿐**이면 official/profile URL 요건 미충족 → hold.
 - **직원명단 미기재**: 성명이 직원명단/조직도에 없으면 `go.kr` 등 허용 호스트여도 승격 근거로 쓰지 않는다. 직위만 있고 이름이 없는 페이지도 동일.
 - **이름 열 없는 직원안내 + 업무 일치 = hold**: 지자체 직원안내가 「직책·전화·주요업무」만 노출하면, 기사 속 「○○○ 주무관」의 담당업무가 표의 업무와 일치해도 동일인 확인이 안 된다. 검색엔진 요약이 이름을 붙여 보여줘도 **원문 HTML에 이름이 없으면** 근거로 쓰지 않는다.
 - **목표 미달 ≠ 강제 승격**: 잔여 stub가 목표 구간(예: 20–30, 백로그가 허용하면 ~30 승격) 아래여도 안전 출처가 없으면 **부족 건수와 함께 Done**으로 끝낸다(강제 승격 금지). 동명이인·역할 불일치(예: 서울청장 vs 가스공사 사장)는 allowlist URL이 있어도 reject. 정치 인물 본문은 org-wiki에 합성하지 않는다(후보 제품 vault 정본).
@@ -729,3 +736,8 @@ python agent/publication_gate.py --base origin/main
 
 - people-ssot 2026-12-22 18h: main==origin/main `f47674c4`; stub→curated **0**; residual stub **31**; content diff 0 → no commit. gate exit 0, pytest 12 passed. 이름 열 없는 지자체 직원안내 + 업무 일치만으로는 동일인 미확인 → hold(`i-sang-hun`). 부족≠실패.
 - issue-radar 2026-12-23: 후보 12 → items=**10** · today.yaml **`23bd68df`** · `generated_at` 2026-12-22T23:01:13Z · empty-overwrite 미발동; push 범위 today.yaml only; gate exit 0. dirty feature 브랜치 위 단일 파일 ship(§분기·스택 운영). 종료/전환 후보 1건(최신 source 195일 전) 표면화만(ALREADY_COVERED).
+
+## Ops 2026-12-23···24
+
+- people-ssot 2026-12-23 18h: main==origin/main `23bd68df`; dirty feature 브랜치 회피 위해 detach 임시 worktree 평가. stub→curated **0** · residual **31** · content diff 0 → no commit; gate exit 0, pytest 3 passed, yaml↔wiki 1108=1108. 새 hold 축: issue 페이지 stance 오귀속 · 국회 명단 미등재 정당 의원 · 뉴스만 실존 확인(§적용 체크). 부족≠실패.
+- publication-safety 2026-12-24: clean feature 브랜치 → `checkout main` + ff-only(up to date); exit 0 PASS; unpublished diff empty → Done without push/Hugo (ALREADY_COVERED).

@@ -5,10 +5,13 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-23"
-last_updated: "2026-12-23"
+updated: "2026-12-24"
+last_updated: "2026-12-24"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-24-roadmap-sync-0600-stale-registry-project-ids.md
+  - inbox/candidate/2026-12-23-people-ssot-curation-18h.md
+  - inbox/candidate/2026-12-24-publication-safety.md
   - inbox/candidate/2026-12-23-issue-radar-today.md
   - inbox/candidate/2026-12-22-people-ssot-curation-18h.md
   - inbox/candidate/2026-12-22-issue-radar-today.md
@@ -1484,3 +1487,16 @@ Ops / schedule evidence folded (candidate×2):
 Durable rules reaffirmed:
 
 - 부족≠실패 · radar ≠ auto-close · 공개 큐 단일 파일만 stage.
+
+### UPD 2026-12-24 (km-wiki drain)
+
+Ops / schedule evidence folded (pm×1 · candidate×2):
+
+- `inbox/pm/2026-12-24-roadmap-sync-0600-stale-registry-project-ids.md` — registry re-seed됐으나 4개 `project_id` 전부 403 → created=0; ad hoc id 치환 금지 규칙은 [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] §함정 · §Ops 2026-12-23···24.
+- `inbox/candidate/2026-12-23-people-ssot-curation-18h.md` — stub→curated **0** · residual **31** · no commit; detach 임시 worktree 평가는 [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] 규칙 6, hold 축 3종은 PubGate §적용 체크. persona 쿠키 만료 401 + 사람 계정 대리 로그인 금지는 ALREADY_COVERED → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
+- `inbox/candidate/2026-12-24-publication-safety.md` — exit 0 PASS · clean main → Done without push (ALREADY_COVERED).
+- km-wiki 2026-12-24 자체: factory-mcp 정상(401 해소) → create-once 티켓 IO 재개.
+
+Durable rules reaffirmed:
+
+- 부족≠실패 · stale seed는 seed에서 고친다(sync가 invent/치환하지 않음).

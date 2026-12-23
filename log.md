@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | INBOX_DRAIN | inbox/{pm,candidate} | 3 | roadmap-sync stale project_id · people-ssot 18h · publication-safety → Roadmap-Sync/PubGate/Repo-Sync-Dirty/Factory-Ops; git rm |
+| 2026-12-24 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음 |
+| 2026-12-24 | SYNTHESIZE | wiki/ | 4 | Roadmap-Sync §함정(stale id 치환 금지)+Ops 12-23···24 · PubGate(issue stance 오귀속·국회 명단 반증·뉴스만 hold·detach worktree·Ops) · Tenant-Repo-Sync-Dirty-Tree-Skip §6 · Ops-Skips UPD + INDEX |
+| 2026-12-24 | ALREADY_COVERED | wiki/ | 9 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; MCP 401 대리 로그인 금지; clean main Done without push |
+| 2026-12-24 | CLEANUP | inbox/, root | 4 | inbox 3 git rm; D-2(2026-12-22) 삭제; D-0(2026-12-24)·D-1(2026-12-23) 유지 |
 | 2026-12-23 | INBOX_DRAIN | inbox/candidate | 2 | people-ssot 18h · issue-radar → PubGate/Repo-Sync-Dirty/Factory-Ops; git rm |
 | 2026-12-23 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음 |
 | 2026-12-23 | SYNTHESIZE | wiki/ | 3 | PubGate(이름 없는 직원안내 hold · dirty 브랜치 단일 파일 ship · Ops 12-22···23) · Tenant-Repo-Sync-Dirty-Tree-Skip §5 · Ops-Skips UPD + INDEX |

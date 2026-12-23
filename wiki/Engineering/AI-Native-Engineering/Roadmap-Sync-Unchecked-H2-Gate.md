@@ -5,10 +5,11 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-18"
-last_updated: "2026-12-18"
-review_after: "2027-02-19"
+updated: "2026-12-24"
+last_updated: "2026-12-24"
+review_after: "2027-02-24"
 sources:
+  - inbox/pm/2026-12-24-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/pm/2026-12-17-roadmap-sync-1200-empty-registry.md
   - inbox/pm/2026-12-17-roadmap-sync-1800-empty-registry.md
   - inbox/pm/2026-12-18-roadmap-sync-0000-empty-registry.md
@@ -280,6 +281,7 @@ type: "wiki"
 - leftover `type=milestone` New는 자식·pass-gate Done 후 위생 closeout — [[wiki/Engineering/AI-Native-Engineering/Orphan-Milestone-Close-After-Children-Done.md]].
 - `### 나중` (plain H3 catalog) alone is **not** H2-checklist enqueue. After human asks to ticketize later-scope, create milestone+children with dedup markers; skip already-done markers even if ROADMAP checkbox still open (doc lag).
 - 선택/조건부 항목을 `[ ]`로 열어 두면 보드 Done이어도 다음 `##` enqueue가 **영원히 막힘**(doc lag). 미실시면 `- [-]`로 닫는다.
+- registry `project_id`가 403/404(stale seed)이면 sync는 parse-only로 멈춘다. 같은 repo의 live 프로젝트·다른 Space 프로젝트로 **id를 즉석 치환하지 않는다** — seed(`pm.roadmaps[].project_id` / writeDerivedRegistries)를 고친다.
 
 ## Leantime Done ≠ ROADMAP 체크 완료 (idempotent)
 
@@ -524,3 +526,10 @@ type: "wiki"
 - didim Spaces: `didim-com`→`bpm`; `didim-app-team`→`aura_dev`·`rhwp_batch`·`loom`. Combined didim-only OK; triple with yoosungung → 400 `schedule_conflict`.
 - **2026-12-18 06:00**: didim `client_names` probes → HTTP **403 Cloudflare error 1010** (edge block). Do **not** treat as roadmap presence; do not invent.
 - live boards read-only: aura M5/`cfc9f7d3` · M6.2/`17bcc563` · loom M4/`abd34ace` · bpm Cloudflare mile/`46c1d130` done; bpm M3/`78bca1ff` in_progress on didim-instance — yoosungung stub must not sync. Ticketless → Active 없으면 Outcome 생략.
+
+## Ops 2026-12-23···24 (re-seed, stale project_id)
+
+- **2026-12-24 06:00**: registry는 더 이상 empty stub 아님 — 4 repos(crewrp · aura · uni-semantic · scanbooks) re-seed. 그러나 4개 `project_id` 전부 `get_project`/`list_tickets` **403**.
+- 같은 `repo_id`+`git_repo_url`+`client_id`인 live 프로젝트는 존재(crewrp · uni-semantic · scanbooks, 각 0 tickets). `yoosungung/aura`는 live 프로젝트 없음 — 다른 Space의 `aura_dev`(didim fork)로 **대체 sync 금지**.
+- aura `## M5` open `- [ ]`×2는 이전 인스턴스에서 이미 완료(doc lag) → writable project 없음 → skip, created=0. 나머지 3개는 pass-gate 후 **no next ###** freeze.
+- **규칙**: registry `project_id` 403이면 sync가 live id로 **ad hoc 치환하지 않는다**. 운영 수정은 seed 쪽(writeDerivedRegistries / agents.yaml `pm.roadmaps[].project_id`) → 다음 sync부터 enqueue. (12-11 00:00 live id 치환 사례는 이 규칙으로 대체)
