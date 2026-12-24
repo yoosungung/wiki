@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | INBOX_DRAIN | inbox/{pm,candidate} | 2 | roadmap-sync 18:00 · people-ssot 18h → Roadmap-Sync/PubGate/Create-Once/Factory-Ops; git rm |
+| 2026-12-25 | RESEARCH | 연구_주제_관리.md | 6 | wiki-first 후 GH release tip 확인: bump 없음; raw/ 비어 있음 |
+| 2026-12-25 | SYNTHESIZE | wiki/ | 4 | PubGate §적용 체크(stub 집합 불변=판단 재사용)+Ops · Create-Once 표(list_tickets id→403)+search-before-create · Roadmap-Sync Ops 12-24···25 · Ops-Skips UPD + INDEX |
+| 2026-12-25 | ALREADY_COVERED | wiki/ | 7 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; roadmap no next ### invent 금지 |
+| 2026-12-25 | CLEANUP | inbox/, root | 3 | inbox 2 git rm; D-2(2026-12-23) 삭제; D-0(2026-12-25)·D-1(2026-12-24) 유지 |
 | 2026-12-24 | INGEST | raw/ | 2 | arXiv:2610.00722 (JEPA-TTT v2, 2026-12-15), arXiv:2612.28376 (ERP Text-to-SQL RRF/RLVR, 2026-12-17) |
 | 2026-12-24 | SYNTHESIZE | wiki/Models, wiki/Agents | 6 | JEPA-TTT-Persistent-Test-Time-Training NEW · ERP-Text-to-SQL-RRF-Deterministic-RLVR NEW · LeWorldModel-JEPA-2026 · Safety-Guardrail-vs-Semantic-Contract · 000_RL-MOC · 000_Text-to-SQL-MOC |
 | 2026-12-24 | CLEANUP | raw/ | 2 | 합성 완료 raw 2건 삭제 (`2026-12-24-jepa-ttt-persistent-test-time-training.md`, `2026-12-24-erp-text-to-sql-rrf-rlvr.md`) |

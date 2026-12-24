@@ -5,10 +5,11 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-24"
-last_updated: "2026-12-24"
+updated: "2026-12-25"
+last_updated: "2026-12-25"
 review_after: "2027-02-24"
 sources:
+  - inbox/pm/2026-12-24-roadmap-sync-1800.md
   - inbox/pm/2026-12-24-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/pm/2026-12-17-roadmap-sync-1200-empty-registry.md
   - inbox/pm/2026-12-17-roadmap-sync-1800-empty-registry.md
@@ -533,3 +534,9 @@ type: "wiki"
 - 같은 `repo_id`+`git_repo_url`+`client_id`인 live 프로젝트는 존재(crewrp · uni-semantic · scanbooks, 각 0 tickets). `yoosungung/aura`는 live 프로젝트 없음 — 다른 Space의 `aura_dev`(didim fork)로 **대체 sync 금지**.
 - aura `## M5` open `- [ ]`×2는 이전 인스턴스에서 이미 완료(doc lag) → writable project 없음 → skip, created=0. 나머지 3개는 pass-gate 후 **no next ###** freeze.
 - **규칙**: registry `project_id` 403이면 sync가 live id로 **ad hoc 치환하지 않는다**. 운영 수정은 seed 쪽(writeDerivedRegistries / agents.yaml `pm.roadmaps[].project_id`) → 다음 sync부터 enqueue. (12-11 00:00 live id 치환 사례는 이 규칙으로 대체)
+
+## Ops 2026-12-24···25 (re-seed 3 repos)
+
+- **2026-12-24 18:00**: registry 재시드 — crewrp · uni-semantic · scanbooks 3개(aura 제외). 세 ROADMAP 모두 `##` 아래 `- [ ]` 0 → pass-gate 경로; `M{n}` id가 있는 `###` 없음(crewrp `S7-xx`, uni-semantic/scanbooks `###` 없음) → **no next ###** freeze, gate/milestone 티켓 created=0.
+- 새 작업을 열려면 tenant writer가 `##` 아래 `- [ ]` 또는 `### M{n}` 다음 마일스톤을 추가해야 한다 — sync는 범위를 invent하지 않는다(ALREADY_COVERED 재확인).
+- `list_tickets`에 `id`를 넘기면 403(권한 오류처럼 보이나 인자 오류) → `project_id` 사용. 정본: [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] §factory-mcp 인자 형태.

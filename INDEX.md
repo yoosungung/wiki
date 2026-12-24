@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-24 | Root: wiki/
+[META] Updated: 2026-12-25 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,15 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-25 (km-researcher)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — §적용 체크: stub 집합 불변 + URL 신규 없음 → 기존 hold 재사용, 게이트+pytest만으로 no-op Done · Ops 12-24···25
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] — 인자 표: `list_tickets` `id`→403(인자 오류) · create 전 `search`(title) 선확인, dup은 이른 쪽 canonical
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — Ops 12-24···25: registry 3 repos 재시드 · 전부 pass-gate → no next ###
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-25 pm×1·candidate×1 drain
+- Inbox drain: **2** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3**
+- Research: tip bump 없음
 
 ### UPD 2026-12-24 (km-researcher)
 - [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]] — **NEW** `arXiv:2610.00722` (v2 2026-12-15): 시각 인코더·보상 헤드 동결 + predictor-only 지속 TTT · Dense Replay Buffer · 4환경×8변화 전부 개선(계획 점수 +153%, 자기회귀 잠재 예측 오차 -83%)
