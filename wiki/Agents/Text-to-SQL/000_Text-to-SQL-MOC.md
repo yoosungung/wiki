@@ -18,6 +18,7 @@
 - [[wiki/Agents/Text-to-SQL/DeepAgent-T2SQL.md]]
 - [[wiki/Agents/Text-to-SQL/DecoSearch-Complexity-Aware-Routing.md]]
 - [[wiki/Agents/Text-to-SQL/EnterpriseMem-Bench-Multi-Turn-Memory.md]]
+- [[wiki/Agents/Text-to-SQL/ERP-Text-to-SQL-RRF-Deterministic-RLVR.md]]
 - [[wiki/Agents/Text-to-SQL/DisGuAD-Disagreement-Guided-Ambiguity.md]]
 - [[wiki/Agents/Text-to-SQL/FlexSQL-Flexible-Exploration-Execution.md]]
 - [[wiki/Agents/Text-to-SQL/GRPO-for-T2SQL.md]]

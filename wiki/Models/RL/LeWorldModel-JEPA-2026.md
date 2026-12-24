@@ -4,8 +4,8 @@ related_raw: ["[[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]"]
 tags: ['wiki', 'agents_and_systems', 'world_models_&_generative_simulation']
 type: "wiki"
 status: "published"
-last_updated: "2026-04-19"
-updated: "2026-04-19"
+last_updated: "2026-12-24"
+updated: "2026-12-24"
 ---
 
 # LeWorldModel (LeWM): JEPA 기반의 차세대 세계 모델 (2026)
@@ -36,4 +36,4 @@ updated: "2026-04-19"
 
 ---
 **출처**: [AMI Labs Research](https://ami-labs.ai/research)
-**관련 노트:** `[[wiki/Models/RL/OpenAI-Sora-Shutdown-Robot-Pivot]]`, `[[wiki/Agents/Frameworks/구글의-Embodied-Agent-SIMA]]`, `[[wiki/Business/2026년-로봇-공학-예측]]`
+**관련 노트:** [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]], [[wiki/Models/RL/OpenAI-Sora-Shutdown-Robot-Pivot.md]], [[wiki/Agents/Frameworks/구글의-Embodied-Agent-SIMA.md]], [[wiki/Business/2026년-로봇-공학-예측.md]]

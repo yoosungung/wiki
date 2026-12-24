@@ -3,8 +3,8 @@ id: t2sql-safety-guardrail-vs-semantic-contract
 title: "Text-to-SQL: 안전 가드레일 ≠ 시맨틱 계약 (운영 웨어하우스 갭·평가 경계)"
 status: canonical
 owner: km
-updated: "2026-12-22"
-last_updated: "2026-12-22"
+updated: "2026-12-24"
+last_updated: "2026-12-24"
 review_after: "2027-03-22"
 sources:
   - inbox/mm/2026-12-21-mm-topic-radar.md
@@ -82,6 +82,7 @@ type: "wiki"
 
 ## 🔗 관련 문서
 
+- [[wiki/Agents/Text-to-SQL/ERP-Text-to-SQL-RRF-Deterministic-RLVR.md]]
 - [[wiki/Agents/Text-to-SQL/Agentic-Semantic-Layer.md]]
 - [[wiki/Agents/Text-to-SQL/Composite-Grain-Join-Keys.md]]
 - [[wiki/Agents/Text-to-SQL/Semantic-View-Single-Master.md]]

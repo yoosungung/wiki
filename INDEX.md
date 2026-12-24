@@ -55,13 +55,16 @@
 ## 📌 KEY_FILE_LIST
 
 ### UPD 2026-12-24 (km-researcher)
+- [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]] — **NEW** `arXiv:2610.00722` (v2 2026-12-15): 시각 인코더·보상 헤드 동결 + predictor-only 지속 TTT · Dense Replay Buffer · 4환경×8변화 전부 개선(계획 점수 +153%, 자기회귀 잠재 예측 오차 -83%)
+- [[wiki/Agents/Text-to-SQL/ERP-Text-to-SQL-RRF-Deterministic-RLVR.md]] — **NEW** `arXiv:2612.28376` (2026-12-17): ERP 68테이블/1,078컬럼 · BM25+bge-m3 RRF · 구조화 의도+결정론적 SQL 컴파일 · Qwen2.5-3B LoRA/GRPO RLVR(테이블 92%, 규칙 준수 98%, ~USD 1–2)
+- [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]], [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]], [[wiki/Models/RL/000_RL-MOC.md]], [[wiki/Agents/Text-to-SQL/000_Text-to-SQL-MOC.md]] — 상호 링크 및 MOC 갱신
 - [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — §함정: registry `project_id` 403(stale seed) → ad hoc live id 치환 금지, seed 수정 · Ops 12-23···24
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: person stance 0 ≠ issue 페이지 stance(오귀속) · 정당 의원 라벨 국회 명단 빠른 반증 · 뉴스만 실존 확인 hold · detach 임시 worktree 평가
 - [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] — §규칙 6 읽기·평가는 detach 임시 worktree
 - [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-24 pm×1·candidate×2 drain · km-wiki MCP 401 해소
-- Inbox drain: **3** (`status:inbox`) → git rm
+- Inbox drain: **3** (`status:inbox`, 08:32 run) → git rm
 - ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti GH/PyPI **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3** · MCP 401 대리 로그인 금지 · clean main Done without push
-- Research: tip bump 없음
+- Research: arXiv 2건 신규 합성 (`2610.00722`, `2612.28376`); tip bump 없음
 
 ### UPD 2026-12-23 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people: 이름 열 없는 직원안내 + 업무 일치 = hold · 검색엔진 요약 이름 미근거 · dirty feature 브랜치 위 단일 파일 ship · radar `23bd68df`

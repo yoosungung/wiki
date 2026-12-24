@@ -14,6 +14,7 @@
 - [[wiki/Models/RL/GRPO-Spurious-Advantage-SignBalance.md]]
 - [[wiki/Models/RL/Graph-PRefLexOR-Graph-Native-RL.md]]
 - [[wiki/Models/RL/JEPA-LeWorldModel-Next-Gen-World-Model.md]]
+- [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]]
 - [[wiki/Models/RL/LLM-Reinforcement-Learning-Post-Training-Guide.md]]
 - [[wiki/Models/RL/LMSYS-Miles-On-Policy-Distillation.md]]
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]

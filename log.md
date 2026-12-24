@@ -1,6 +1,10 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | INGEST | raw/ | 2 | arXiv:2610.00722 (JEPA-TTT v2, 2026-12-15), arXiv:2612.28376 (ERP Text-to-SQL RRF/RLVR, 2026-12-17) |
+| 2026-12-24 | SYNTHESIZE | wiki/Models, wiki/Agents | 6 | JEPA-TTT-Persistent-Test-Time-Training NEW · ERP-Text-to-SQL-RRF-Deterministic-RLVR NEW · LeWorldModel-JEPA-2026 · Safety-Guardrail-vs-Semantic-Contract · 000_RL-MOC · 000_Text-to-SQL-MOC |
+| 2026-12-24 | CLEANUP | raw/ | 2 | 합성 완료 raw 2건 삭제 (`2026-12-24-jepa-ttt-persistent-test-time-training.md`, `2026-12-24-erp-text-to-sql-rrf-rlvr.md`) |
+| 2026-12-24 | LINT | Root / wiki | 6 | INDEX.md · log.md · 연구_주제_관리.md · 2026-12-24.md 동기화; YAML 유일 키·날짜·KaTeX·링크 검증 |
 | 2026-12-24 | INBOX_DRAIN | inbox/{pm,candidate} | 3 | roadmap-sync stale project_id · people-ssot 18h · publication-safety → Roadmap-Sync/PubGate/Repo-Sync-Dirty/Factory-Ops; git rm |
 | 2026-12-24 | RESEARCH | 연구_주제_관리.md | 7 | wiki-first 후 GH/PyPI tip 확인: bump 없음 |
 | 2026-12-24 | SYNTHESIZE | wiki/ | 4 | Roadmap-Sync §함정(stale id 치환 금지)+Ops 12-23···24 · PubGate(issue stance 오귀속·국회 명단 반증·뉴스만 hold·detach worktree·Ops) · Tenant-Repo-Sync-Dirty-Tree-Skip §6 · Ops-Skips UPD + INDEX |
