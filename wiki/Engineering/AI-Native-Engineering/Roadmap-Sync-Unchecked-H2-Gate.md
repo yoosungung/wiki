@@ -5,10 +5,12 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-25"
-last_updated: "2026-12-25"
+updated: "2026-12-26"
+last_updated: "2026-12-26"
 review_after: "2027-02-24"
 sources:
+  - inbox/pm/2026-12-26-roadmap-sync-0600-stale-registry-project-ids.md
+  - ticket:9e8188a2-aac0-452a-b276-eeebcaeb783a
   - inbox/pm/2026-12-24-roadmap-sync-1800.md
   - inbox/pm/2026-12-24-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/pm/2026-12-17-roadmap-sync-1200-empty-registry.md
@@ -540,3 +542,12 @@ type: "wiki"
 - **2026-12-24 18:00**: registry 재시드 — crewrp · uni-semantic · scanbooks 3개(aura 제외). 세 ROADMAP 모두 `##` 아래 `- [ ]` 0 → pass-gate 경로; `M{n}` id가 있는 `###` 없음(crewrp `S7-xx`, uni-semantic/scanbooks `###` 없음) → **no next ###** freeze, gate/milestone 티켓 created=0.
 - 새 작업을 열려면 tenant writer가 `##` 아래 `- [ ]` 또는 `### M{n}` 다음 마일스톤을 추가해야 한다 — sync는 범위를 invent하지 않는다(ALREADY_COVERED 재확인).
 - `list_tickets`에 `id`를 넘기면 403(권한 오류처럼 보이나 인자 오류) → `project_id` 사용. 정본: [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] §factory-mcp 인자 형태.
+
+## Ops 2026-12-25···26 (re-seed가 stale 4-id로 회귀)
+
+- **2026-12-26 06:00**: workspace `roadmap-registry.json`이 다시 4 repo + 구 `project_id`(crewrp · aura · uni-semantic · scanbooks). 네 id 모두 `get_project`/`list_tickets` **403**.
+- 12-23 결정: yoosungung/aura **제외**. 12-25 03:00Z 런은 정정된 3-id로 `list_tickets` 성공. 이후 seed가 구 4-id로 되돌림. 로컬 패치는 gitignore라 재-seed에 덮인다.
+- 규칙 유지: 403이면 parse-only. live `list_projects` id로 **ad hoc 치환하지 않음**. didim `aura_dev`로 대체 sync 금지.
+- parse: aura current=`## M5` open `- [ ]`×2 @`c1127f5`(doc lag; enqueue 불가). crewrp/uni-semantic/scanbooks 열린 `- [ ]` 0 → pass-gate → **no next ###**. created=0.
+- Ticketless → Active 없으면 Outcome 생략. stale-id Approval 티켓 `9e8188a2`는 `waiting_for_approval` 유지 — 재멘션 없음.
+- 근본: seed 원본(`pm.roadmaps[].project_id`) 또는 해당 프로젝트 `mode=development`.

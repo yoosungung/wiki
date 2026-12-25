@@ -66,6 +66,8 @@ flowchart LR
 ## 🔗 관련 문서
 
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]
+- [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]]
+- [[wiki/Models/RL/ReWorldModel-Bidirectional-Latent-Planning.md]]
 - [[wiki/Models/RL/World-Models-JEPA-LeWorldModel-Generative-Simulation.md]]
 - [[wiki/Models/RL/JEPA-LeWorldModel-Next-Gen-World-Model.md]]
 - [[wiki/Agents/Robotics-and-VLA/Physical-Intelligence-pi0-Foundation-Model.md]]

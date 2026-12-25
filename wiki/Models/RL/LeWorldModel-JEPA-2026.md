@@ -36,4 +36,4 @@ updated: "2026-12-24"
 
 ---
 **출처**: [AMI Labs Research](https://ami-labs.ai/research)
-**관련 노트:** [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]], [[wiki/Models/RL/OpenAI-Sora-Shutdown-Robot-Pivot.md]], [[wiki/Agents/Frameworks/구글의-Embodied-Agent-SIMA.md]], [[wiki/Business/2026년-로봇-공학-예측.md]]
+**관련 노트:** [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]], [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]], [[wiki/Models/RL/ReWorldModel-Bidirectional-Latent-Planning.md]], [[wiki/Models/RL/OpenAI-Sora-Shutdown-Robot-Pivot.md]], [[wiki/Agents/Frameworks/구글의-Embodied-Agent-SIMA.md]], [[wiki/Business/2026년-로봇-공학-예측.md]]

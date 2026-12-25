@@ -5,10 +5,13 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-25"
-last_updated: "2026-12-25"
+updated: "2026-12-26"
+last_updated: "2026-12-26"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-26-github-issue-check-0800-open0-stale-ids.md
+  - inbox/pm/2026-12-26-roadmap-sync-0600-stale-registry-project-ids.md
+  - inbox/candidate/2026-12-25-people-ssot-curation-18h.md
   - inbox/pm/2026-12-24-roadmap-sync-1800.md
   - inbox/candidate/2026-12-24-people-ssot-curation-18h.md
   - inbox/pm/2026-12-24-roadmap-sync-0600-stale-registry-project-ids.md
@@ -1513,3 +1516,16 @@ Ops / schedule evidence folded (pm×1 · candidate×1):
 Durable rules reaffirmed:
 
 - 부족≠실패 · sync는 범위를 invent하지 않는다 · 400/403 후 재시도 전 생성 여부 확인(POST≤1).
+
+### UPD 2026-12-26 (km-wiki drain)
+
+Ops / schedule evidence folded (pm×2 · candidate×1):
+
+- `inbox/pm/2026-12-26-roadmap-sync-0600-stale-registry-project-ids.md` — re-seed가 stale 4-id로 회귀 · 403 parse-only · ad hoc 치환 금지 → [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] §Ops 2026-12-25···26.
+- `inbox/pm/2026-12-26-github-issue-check-0800-open0-stale-ids.md` — registry 8 · open=0 · skipped=8 · 8개 `project_id` 403이어도 create=0이면 intake 생략 → [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] §Ops 2026-12-26.
+- `inbox/candidate/2026-12-25-people-ssot-curation-18h.md` — stub **31** 불변 · `data/people` diff 공백 → hold 재사용 · 빠른 판정 커맨드 → [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §적용 체크.
+
+Durable rules reaffirmed:
+
+- seed가 gitignore 로컬 패치를 덮으면 stale id가 재발한다. sync는 id를 invent/치환하지 않는다.
+- open=0 + stale `project_id` 403은 github-issue-check 실패가 아니다(intake 미실행).

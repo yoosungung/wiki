@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-25 | Root: wiki/
+[META] Updated: 2026-12-26 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,19 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-26 (km-researcher)
+- [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]] — **NEW** `arXiv:2612.40732` (2026-12-24): 장·단기 전·역동역학 · TTR · 매크로 성공 98.92% · 결정당 11ms
+- [[wiki/Models/RL/ReWorldModel-Bidirectional-Latent-Planning.md]] — **NEW** `arXiv:2612.34388` (2026-12-21): 양방향 예측 · 역방향 서브골 · 먼 목표 PushT 68.0% / Two-Room 82.7%
+- [[wiki/Agents/Text-to-SQL/Subtext-Progressive-Knowledge-Data-Agents.md]] — **NEW** `arXiv:2612.21432` (2026-12-14): 4층 지식 · 점진 공개 · WeSQL EX +60.58% / Spider 2.0 Lite +52.08%
+- [[wiki/Agents/Implementation/Supermemory-Architecture-and-MCP.md]] — MCP `search_memory` v5 `searchMode`/`limit`/`cursor`/`filter` (서버 tip은 여전히 server-v0.0.9)
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people `data/people` diff 공백이면 stub 재평가 생략 · Ops 12-25···26
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — Ops 12-25···26: re-seed가 stale 4-id로 회귀 · ad hoc 치환 금지
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — Ops 12-26: registry 8 open=0 · stale project_id 403이어도 create=0이면 intake 생략
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-26 pm×2·candidate×1 drain
+- Inbox drain: **3** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3**
+- Research: tip bump 없음 · arXiv 3건 신규 합성
 
 ### UPD 2026-12-25 (km-researcher)
 - [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — §적용 체크: stub 집합 불변 + URL 신규 없음 → 기존 hold 재사용, 게이트+pytest만으로 no-op Done · Ops 12-24···25

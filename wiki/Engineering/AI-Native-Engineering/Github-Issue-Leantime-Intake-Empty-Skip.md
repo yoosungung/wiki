@@ -4,10 +4,11 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-18"
-last_updated: "2026-12-18"
+updated: "2026-12-26"
+last_updated: "2026-12-26"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2026-12-26-github-issue-check-0800-open0-stale-ids.md
   - inbox/pm/2026-12-18-github-issue-check-empty-registry.md
   - inbox/pm/2026-12-17-github-issue-check-empty-registry.md
   - ticket:48dbfed5-73c9-492b-a09c-506671bee9d8
@@ -247,6 +248,7 @@ type: "wiki"
 - MCP discovery 실패 시 JSON-RPC fallback으로 seal 가능 — [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]].
 - 레지스트리 JSON이 없어도 **직전 클라이언트 맵(위키)을 재사용**해 open=0 skip을 남긴다. 맵 부재를 실패로 올리지 않는다.
 - workspace `.cursor/github-issues-registry.json`이 `{"repos": []}`이면 skill SSOT는 **empty-registry no-op**. live `/api/projects` · runtime-config · `deploy/agents.yaml`에서 레포를 invent하지 않는다. rematerialize는 Ops reseed.
+- registry `project_id`가 `get_project` **403**이어도, GH open=0이면 intake/dedup을 실행하지 않는다. live `list_projects` id로 **ad hoc 치환하지 않는다**. 근본은 seed `repos[].project_id` — roadmap-registry와 동일 계열.
 - **감사 티켓 쓰기 범위**: 일부 에이전트 토큰은 **project_id=5(sw-factory) 감사 티켓만** 생성·갱신할 수 있다. 타 테넌트 변환 티켓이 필요하면 해당 프로젝트 ACL/토큰으로 전환한다.
 
 ## Ops 2026-12-10
@@ -302,6 +304,14 @@ type: "wiki"
 
 - Workspace `.cursor/github-issues-registry.json` = `{"repos": []}` → **empty-registry no-op**. GH issue list / ticket create / blocker comments skipped. invent 금지.
 - Ticketless → Active 없으면 Outcome skip. Actions/CD failure watch remains ta.
+
+## Ops 2026-12-26
+
+- workspace `.cursor/github-issues-registry.json` **8** repos (sw-factory · crewrp · sql-mcp · rhwp_batch · aura · candidate.win · uni-semantic · scanbooks). invent 금지.
+- `gh issue list --state open --limit 50` 전부 `[]` → created=[] · commented=[] · skipped=8 (**실패 아님**).
+- 8개 registry `project_id` 모두 `get_project` **403**. create=0이라 intake/dedup 미실행. live id로 ad hoc 치환하지 않음.
+- Ticketless → Active 없으면 Outcome 생략. stale-id Approval `9e8188a2` 재멘션 없음.
+- Actions/CD는 ta 소관.
 
 ## 🔗 관련 문서
 

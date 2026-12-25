@@ -5,10 +5,13 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-25"
-last_updated: "2026-12-25"
+updated: "2026-12-26"
+last_updated: "2026-12-26"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-25-people-ssot-curation-18h.md
+  - ticket:9f3e5073-7b11-4dc7-b915-442b7f0b18bf
+  - sha:9e529455
   - inbox/candidate/2026-12-24-people-ssot-curation-18h.md
   - inbox/candidate/2026-12-24-publication-safety.md
   - inbox/candidate/2026-12-23-people-ssot-curation-18h.md
@@ -468,6 +471,7 @@ python agent/publication_gate.py --base origin/main
 - **직원명단 미기재**: 성명이 직원명단/조직도에 없으면 `go.kr` 등 허용 호스트여도 승격 근거로 쓰지 않는다. 직위만 있고 이름이 없는 페이지도 동일.
 - **이름 열 없는 직원안내 + 업무 일치 = hold**: 지자체 직원안내가 「직책·전화·주요업무」만 노출하면, 기사 속 「○○○ 주무관」의 담당업무가 표의 업무와 일치해도 동일인 확인이 안 된다. 검색엔진 요약이 이름을 붙여 보여줘도 **원문 HTML에 이름이 없으면** 근거로 쓰지 않는다.
 - **stub 집합 불변 = 판단 재사용**: 잔여 stub 집합(slug 목록)이 직전 실행과 동일하고 신규 stub 0, 어느 stub에도 `official_urls`/`profile_urls`가 새로 생기지 않았으면 기존 hold 사유를 그대로 재사용하고 **게이트 + pytest만** 돌려 no-op Done으로 끝낸다(stub별 재조사 생략). 집합이 바뀌거나 URL이 생긴 stub만 재평가한다.
+- **people 경로 빠른 판정**: `git diff --stat <prev-sha> origin/main -- data/people` 가 비면 stub 재평가를 생략할 수 있다. origin 변경이 `wiki/data/today.yaml`뿐이면 `data/people` 무변경과 같다.
 - **목표 미달 ≠ 강제 승격**: 잔여 stub가 목표 구간(예: 20–30, 백로그가 허용하면 ~30 승격) 아래여도 안전 출처가 없으면 **부족 건수와 함께 Done**으로 끝낸다(강제 승격 금지). 동명이인·역할 불일치(예: 서울청장 vs 가스공사 사장)는 allowlist URL이 있어도 reject. 정치 인물 본문은 org-wiki에 합성하지 않는다(후보 제품 vault 정본).
 - **people slug remap**: collapse/접두 규칙(`lee→i`, `park→bak`, `kim→gim`, `jung→jeong`) + `name_ko` 매칭으로 정규화한 뒤 stance·링크를 고친다(예: unknown 김기재 → `gimgijae`). **로마자 비정규 slug**도 같은 축 — 로마자만 보고 유지하지 말고 `name_ko`로 remap(예: `yuhyoshang`→`yu-hyo-sang`, `lee-man-hee`→`i-man-hui`, Pass 스택 잔여 `lee-jaemyung`·`yonghyein`·`oh-geoho`, `/people/unknown`). `pending` 같은 placeholder slug는 실명 slug로 remap하거나 drop.
 - **stance 링크는 yaml+wiki 동시 존재 필수**: 한쪽에만 있으면 orphan/깨진 링크. remap·drop 후 yaml↔wiki orphan 0을 재확인한다.
@@ -747,3 +751,7 @@ python agent/publication_gate.py --base origin/main
 ## Ops 2026-12-24···25
 
 - people-ssot 2026-12-24 18h: main==origin/main `f53052fa` (0/0) → ff-only up to date. stub→curated **0** · residual **31**(12-22와 동일 집합, 신규 0, 모든 stub official/profile URL 없음) → 기존 hold 재사용(§적용 체크 「stub 집합 불변」). yaml↔wiki 1108=1108, orphan 0; gate exit 0, pytest 12 passed. 부족≠실패.
+
+## Ops 2026-12-25···26
+
+- people-ssot 2026-12-25 18h: main==origin/main `9e529455` (0/0). Pass diverge 없음. 12-24 이후 origin 변경은 `wiki/data/today.yaml`뿐 → `data/people` 무변경. stub 집합 **31** 12-22와 동일, 신규 0, 모든 stub official/profile URL 0 → 기존 hold 재사용. stub→curated **0** · content diff 0 → no commit. yaml↔wiki 1108=1108 orphan 0; gate exit 0; pytest 12 passed. 빠른 판정: `git diff --stat <prev-sha> origin/main -- data/people`. 부족≠실패.

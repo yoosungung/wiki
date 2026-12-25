@@ -537,6 +537,8 @@ from supermemory_openai.middleware import SupermemoryMiddleware  # 예시 경로
 
 레거시 클라이언트가 `memory`/`recall` 이름을 쓰면 최신 MCP 4.0 도구명으로 매핑해 호출한다.
 
+**MCP `search_memory` v5 표면 (2026-12-17, 서버 릴리스 tip은 여전히 `server-v0.0.9`)**: `searchMode`(`hybrid` 기본 / `memories` / `chunks`), `limit`(기본 10, 최대 50), `cursor`/`nextCursor`, 문서 메타 `filter`. `query`+`namespace`만 넘기면 기존 출력( `chunks` 없음)을 유지한다. continuation은 재검색이라 순위가 바뀔 수 있고 스냅샷이 아니다. 출처: [commit d5815c9](https://github.com/supermemoryai/supermemory/commit/d5815c90f0044c569ec878969ea25202501ba0b8).
+
 ### 3.3 Supermemory Learner-1 지속 학습 엔진 및 tools v2.0.0 (2026-09-11 업데이트)
 
 2026년 9월, Supermemory는 단순 사실 추출/검색을 넘어 에이전트의 자기 진화를 위한 **"Learner-1"**과 멀티 프레임워크 호환 도구 규격인 **`supermemory/tools` v2.0.0**을 발표했습니다.
