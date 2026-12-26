@@ -32,4 +32,6 @@ type: wiki
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]
 - [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]]
 - [[wiki/Models/RL/JEPA-TTT-Persistent-Test-Time-Training.md]]
+- [[wiki/Models/RL/ChangeJEPA-Geometric-Change-Space-Planning.md]]
+- [[wiki/Models/RL/Res-JEPA-Residual-Latent-World-Modeling.md]]
 - [[wiki/Models/RL/000_RL-MOC.md]]

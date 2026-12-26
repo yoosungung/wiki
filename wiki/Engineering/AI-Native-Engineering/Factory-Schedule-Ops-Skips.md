@@ -5,10 +5,16 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-26"
-last_updated: "2026-12-26"
+updated: "2026-12-27"
+last_updated: "2026-12-27"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-27-github-issue-check-0800-open0-stale-ids.md
+  - inbox/pm/2026-12-27-roadmap-sync-0600-stale-registry-project-ids.md
+  - inbox/pm/2026-12-27-roadmap-sync-0000-stale-registry-project-ids.md
+  - inbox/pm/2026-12-26-roadmap-sync-1800-stale-registry-project-ids.md
+  - inbox/pm/2026-12-26-roadmap-sync-1200-stale-registry-project-ids.md
+  - inbox/candidate/2026-12-26-people-ssot-curation-18h.md
   - inbox/pm/2026-12-26-github-issue-check-0800-open0-stale-ids.md
   - inbox/pm/2026-12-26-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/candidate/2026-12-25-people-ssot-curation-18h.md
@@ -1528,4 +1534,17 @@ Ops / schedule evidence folded (pm×2 · candidate×1):
 Durable rules reaffirmed:
 
 - seed가 gitignore 로컬 패치를 덮으면 stale id가 재발한다. sync는 id를 invent/치환하지 않는다.
+- open=0 + stale `project_id` 403은 github-issue-check 실패가 아니다(intake 미실행).
+
+### UPD 2026-12-27 (km-wiki drain)
+
+Ops / schedule evidence folded (pm×5 · candidate×1):
+
+- `inbox/pm/2026-12-26-roadmap-sync-1200-stale-registry-project-ids.md` · `…-1800-…` · `inbox/pm/2026-12-27-roadmap-sync-0000-…` · `…-0600-…` — stale 4-id persist · 403 parse-only · ad hoc 치환 금지 → [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] §Ops 2026-12-26···27.
+- `inbox/pm/2026-12-27-github-issue-check-0800-open0-stale-ids.md` — registry 8 · open=0 · skipped=8 · 8개 `project_id` 403이어도 create=0이면 intake 생략 → [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] §Ops 2026-12-27.
+- `inbox/candidate/2026-12-26-people-ssot-curation-18h.md` — stub **31** 불변 · `data/people` diff 공백 → hold 재사용 · SHA `2e5a0991` → [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §Ops 2026-12-26···27.
+
+Durable rules reaffirmed:
+
+- stale 4-id는 12-26 12:00부터 12-27 06:00까지 유지. sync는 id를 invent/치환하지 않는다.
 - open=0 + stale `project_id` 403은 github-issue-check 실패가 아니다(intake 미실행).

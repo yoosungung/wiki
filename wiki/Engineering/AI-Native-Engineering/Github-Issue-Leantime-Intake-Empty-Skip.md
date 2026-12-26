@@ -4,10 +4,11 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-26"
-last_updated: "2026-12-26"
+updated: "2026-12-27"
+last_updated: "2026-12-27"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2026-12-27-github-issue-check-0800-open0-stale-ids.md
   - inbox/pm/2026-12-26-github-issue-check-0800-open0-stale-ids.md
   - inbox/pm/2026-12-18-github-issue-check-empty-registry.md
   - inbox/pm/2026-12-17-github-issue-check-empty-registry.md
@@ -311,6 +312,14 @@ type: "wiki"
 - `gh issue list --state open --limit 50` 전부 `[]` → created=[] · commented=[] · skipped=8 (**실패 아님**).
 - 8개 registry `project_id` 모두 `get_project` **403**. create=0이라 intake/dedup 미실행. live id로 ad hoc 치환하지 않음.
 - Ticketless → Active 없으면 Outcome 생략. stale-id Approval `9e8188a2` 재멘션 없음.
+- Actions/CD는 ta 소관.
+
+## Ops 2026-12-27
+
+- workspace `.cursor/github-issues-registry.json` **8** repos (sw-factory · crewrp · sql-mcp · rhwp_batch · aura · candidate.win · uni-semantic · scanbooks). invent 금지. persona seed 사본 `deploy/personas/pm/.cursor/github-issues-registry.json`은 `repos: []` — workspace 파일이 이 런 SSOT.
+- `gh issue list --state open --limit 50` 전부 `[]` → created=[] · commented=[] · skipped=8 (**실패 아님**).
+- 8개 registry `project_id` 모두 `get_project` **403**(12-26과 동일 id). create=0이라 intake/dedup 미실행. live id로 ad hoc 치환하지 않음.
+- Ticketless → Active 없으면 Outcome 생략. Outcome/audit 티켓을 만들지 않음. sibling didim 4-repo Outcome은 다른 registry. stale-id Approval `9e8188a2` 재멘션 없음.
 - Actions/CD는 ta 소관.
 
 ## 🔗 관련 문서

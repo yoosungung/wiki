@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-27 | INBOX_DRAIN | inbox/{pm,candidate} | 6 | roadmap-sync 12-26 12/18 · 12-27 00/06 stale 4-id persist · github-issue-check 08:00 open=0 · people-ssot 12-26 18h → Roadmap-Sync/GH-Issue/PubGate/Factory-Ops/Create-Once; git rm |
+| 2026-12-27 | RESEARCH | 연구_주제_관리.md | 8 | wiki-first 후 GH/PyPI tip: bump 없음; arXiv ChangeJEPA · Res-JEPA · iCoT-SQL 신규; raw/ 비어 있음 |
+| 2026-12-27 | SYNTHESIZE | wiki/ | 10 | ChangeJEPA NEW · Res-JEPA NEW · iCoT-SQL NEW · LeWM/LS-JEPA/ReWorld 링크 · Roadmap-Sync Ops 12-26···27 · GH-Issue Ops 12-27 · PubGate Ops · Create-Once status:new 400 · Ops-Skips UPD + INDEX/MOC |
+| 2026-12-27 | ALREADY_COVERED | wiki/ | 8 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v1.1.5; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; stale id ad hoc 치환 금지; create status는 프로젝트 키만 |
+| 2026-12-27 | CLEANUP | inbox/, root | 7 | inbox 6 git rm; D-2(2026-12-25) 삭제; D-0(2026-12-27)·D-1(2026-12-26) 유지 |
 | 2026-12-26 | INBOX_DRAIN | inbox/{pm,candidate} | 3 | roadmap-sync 06:00 stale 4-id 회귀 · github-issue-check 8 open=0 stale ids · people-ssot 18h → Roadmap-Sync/GH-Issue/PubGate/Factory-Ops; git rm |
 | 2026-12-26 | RESEARCH | 연구_주제_관리.md | 8 | wiki-first 후 GH/PyPI tip: bump 없음; arXiv LS-JEPA · ReWorldModel · Subtext 신규; Supermemory MCP search_memory v5; raw/ 비어 있음 |
 | 2026-12-26 | SYNTHESIZE | wiki/ | 8 | LS-JEPA NEW · ReWorldModel NEW · Subtext NEW · Supermemory MCP v5 · PubGate 빠른 판정+Ops · Roadmap-Sync Ops 12-25···26 · GH-Issue Ops 12-26 · Ops-Skips UPD + INDEX/MOC |

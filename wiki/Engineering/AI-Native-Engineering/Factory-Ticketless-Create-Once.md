@@ -3,10 +3,11 @@ id: factory-ticketless-create-once
 title: "Ticketless schedule create-once: ticket.id parse · POST≤1"
 status: canonical
 owner: km
-updated: "2026-12-25"
-last_updated: "2026-12-25"
+updated: "2026-12-27"
+last_updated: "2026-12-27"
 review_after: "2027-02-15"
 sources:
+  - ticket:250ebe1a-f42a-4ec3-a76d-03feee08ccaf
   - inbox/pm/2026-12-24-roadmap-sync-1800.md
   - ticket:c016100f-128e-45e7-a685-2ac54181fca7
   - inbox/candidate/2026-12-22-publication-safety.md
@@ -68,6 +69,7 @@ Ticketless 스케줄(Outcome 티켓 생성)에서 REST create 응답을 잘못 �
 - 세션 쿠키 만료로 MCP가 401이면 persona 재로그인(`seed-cookies-cli`)이 정답이다. 재로그인까지 401이면 자격 문제 → 티켓 IO를 보류하고 blocker 보고(다른 persona 쿠키로 대리 쓰기 금지).
 - 2026-12-25 km-wiki: `create_ticket` top-level 필드 → 400, top-level `id` 포함 → 403, `body` 래핑 → 성공. 그런데 `search`(title)에 **동일 title 티켓이 1건 더**(첫 400 호출 시각과 같은 시각에 생성, 같은 필드) 보였다 — 스케줄러 선생성인지 400 부수효과인지 구분 불가(qa 12-21과 같은 패턴, 12-24 km-wiki도 2건). 규칙: **create 전에 `search`(title)로 기존 티켓을 먼저 찾고, 있으면 그것을 Active로 쓴다.** 400/403 뒤에도 재시도 전 search. 생긴 dup은 이른 쪽을 canonical로, 나머지는 Done+pointer. `get_comments`에 `id` → 404(표와 일치).
 - 2026-12-19 km-wiki: `body` 래핑 + `status:"in_progress"` 로 1회 생성 성공(12-16의 in_progress 400은 top-level 형태 문제였을 가능성).
+- 2026-12-27 km-wiki: `body.status:"new"` → **400** (`projectHasStatus` 실패 — 프로젝트 키는 `backlog`, UI 라벨만 New). `search`(title) 공백 확인 후 status를 생략하면 기본 backlog로 생성 성공. 규칙: create 시 `status`는 프로젝트 키(`backlog`/`in_progress`/`done` 등)만 쓰고, UI 라벨 `new`/`New`를 넣지 않는다. 실패 시 Outcome은 New=`backlog`로 남긴다.
 
 ## 관련
 

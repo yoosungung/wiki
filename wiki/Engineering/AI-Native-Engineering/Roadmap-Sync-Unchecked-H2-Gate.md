@@ -5,10 +5,14 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-26"
-last_updated: "2026-12-26"
+updated: "2026-12-27"
+last_updated: "2026-12-27"
 review_after: "2027-02-24"
 sources:
+  - inbox/pm/2026-12-27-roadmap-sync-0600-stale-registry-project-ids.md
+  - inbox/pm/2026-12-27-roadmap-sync-0000-stale-registry-project-ids.md
+  - inbox/pm/2026-12-26-roadmap-sync-1800-stale-registry-project-ids.md
+  - inbox/pm/2026-12-26-roadmap-sync-1200-stale-registry-project-ids.md
   - inbox/pm/2026-12-26-roadmap-sync-0600-stale-registry-project-ids.md
   - ticket:9e8188a2-aac0-452a-b276-eeebcaeb783a
   - inbox/pm/2026-12-24-roadmap-sync-1800.md
@@ -551,3 +555,10 @@ type: "wiki"
 - parse: aura current=`## M5` open `- [ ]`×2 @`c1127f5`(doc lag; enqueue 불가). crewrp/uni-semantic/scanbooks 열린 `- [ ]` 0 → pass-gate → **no next ###**. created=0.
 - Ticketless → Active 없으면 Outcome 생략. stale-id Approval 티켓 `9e8188a2`는 `waiting_for_approval` 유지 — 재멘션 없음.
 - 근본: seed 원본(`pm.roadmaps[].project_id`) 또는 해당 프로젝트 `mode=development`.
+
+## Ops 2026-12-26···27 (stale 4-id persist)
+
+- **2026-12-26 12:00 / 18:00**, **2026-12-27 00:00 / 06:00**: workspace `roadmap-registry.json`이 계속 4 repo + 구 `project_id`(crewrp `525d05c5` · aura `4d6e26f6` · uni-semantic `120b0eb1` · scanbooks `4ad723c6`). 네 id 모두 `get_project`/`list_tickets` **403**.
+- 규칙 유지: 403이면 parse-only. live `list_projects` id(crewrp `7c838ec8` · uni-semantic `a20cf078` · scanbooks `16739202`)로 **ad hoc 치환하지 않음**. didim `aura_dev`로 대체 sync 금지. gitignore 로컬 registry를 패치하지 않음(seed SoR).
+- parse (clone tip 12-27 06:00까지 불변): aura current=`## M5` open `- [ ]`×2 @`c1127f5`(exact-match cache · hard $ budget; doc lag; enqueue 불가). crewrp `@7a8ffbb` / uni-semantic `@3bc69b2` / scanbooks `@1738508` 열린 `- [ ]` 0 → pass-gate → **no next ###**. created=0.
+- Ticketless → Active 없으면 Outcome 생략. stale-id Approval 티켓 `9e8188a2`는 `waiting_for_approval` 유지 — 재멘션 없음.

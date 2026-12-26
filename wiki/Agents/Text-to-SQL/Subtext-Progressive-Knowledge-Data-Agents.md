@@ -34,4 +34,5 @@ AV-SQL의 에이전틱 뷰와 달리 Subtext는 **에이전트 워크플로 단�
 - [[wiki/Agents/Text-to-SQL/AV-SQL-Agentic-Views-Spider-2-0.md]]
 - [[wiki/Agents/Text-to-SQL/Agentic-Semantic-Layer.md]]
 - [[wiki/Agents/Text-to-SQL/ERP-Text-to-SQL-RRF-Deterministic-RLVR.md]]
+- [[wiki/Agents/Text-to-SQL/iCoT-SQL-Internalized-Chain-of-Thought.md]]
 - [[wiki/Agents/Text-to-SQL/000_Text-to-SQL-MOC.md]]

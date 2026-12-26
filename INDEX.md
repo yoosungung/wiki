@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-26 | Root: wiki/
+[META] Updated: 2026-12-27 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,19 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-27 (km-researcher)
+- [[wiki/Models/RL/ChangeJEPA-Geometric-Change-Space-Planning.md]] — **NEW** `arXiv:2612.32781` (2026-12-20): 기하 변화만 예측 · 지평당 스칼라 2–6 · 4환경 평균 90.61%
+- [[wiki/Models/RL/Res-JEPA-Residual-Latent-World-Modeling.md]] — **NEW** `arXiv:2612.30832` (2026-12-18): 잠재 잔차 예측 · Cube 95.40% · 4벤치 평균 92.20%
+- [[wiki/Agents/Text-to-SQL/iCoT-SQL-Internalized-Chain-of-Thought.md]] — **NEW** `arXiv:2612.40646` (2026-12-24): CoT를 이종 그래프로 내재화 · T5-11B+OmniSQL 근거 BIRD EX 58.4%
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — Ops 12-26···27: stale 4-id persist · 403 parse-only · ad hoc 치환 금지
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — Ops 12-27: registry 8 open=0 · stale project_id 403이어도 create=0이면 intake 생략
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people 12-26 18h: stub 31 불변 · `data/people` diff 공백 · hold 재사용 · SHA `2e5a0991`
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]] — `create_ticket` `status:"new"` → 400; 키는 `backlog`(UI New)
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-26···27 pm×5·candidate×1 drain
+- Inbox drain: **6** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti **v1.0.1** · Graphiti MCP **mcp-v1.1.5** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3**
+- Research: tip bump 없음 · arXiv 3건 신규 합성
 
 ### UPD 2026-12-26 (km-researcher)
 - [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]] — **NEW** `arXiv:2612.40732` (2026-12-24): 장·단기 전·역동역학 · TTR · 매크로 성공 98.92% · 결정당 11ms
