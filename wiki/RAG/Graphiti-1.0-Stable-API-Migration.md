@@ -3,10 +3,11 @@ id: graphiti-1-0-stable-api-migration
 title: "Graphiti 1.0: 안정 API · group_id 필수 · 검색 단일화"
 status: canonical
 owner: km
-updated: "2026-12-18"
-last_updated: "2026-12-18"
+updated: "2026-12-28"
+last_updated: "2026-12-28"
 review_after: "2027-03-17"
 sources:
+  - https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0
   - https://github.com/getzep/graphiti/releases/tag/v1.0.1
   - https://pypi.org/project/graphiti-core/1.0.1/
   - https://github.com/getzep/graphiti/releases/tag/v1.0.0
@@ -56,6 +57,7 @@ type: "wiki"
 - 참조 MCP/REST가 1.0 API. 읽기·변경 도구마다 group 명시.
 - **`sse` transport 제거** — `http` 또는 `stdio`. YAML/env가 `sse`면 `--transport`를 줘도 기동 중단.
 - MCP 큐는 rate limit · 5xx · connection error를 backoff 재시도.
+- **MCP 서버 핀 (2026-12-27)**: [mcp-v2.0.0](https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0). Core **1.0.1**. 서버 기본 그룹 제거 — 호출마다 `group_id`/`group_ids`. 상세: [[wiki/RAG/Graphiti-MCP.md]].
 
 ## 설치
 

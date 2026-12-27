@@ -5,10 +5,13 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-27"
-last_updated: "2026-12-27"
+updated: "2026-12-28"
+last_updated: "2026-12-28"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-27-people-ssot-curation-18h.md
+  - ticket:19003c8b-f03b-4f65-bdb1-b752f725707c
+  - sha:2dfb147b08bcc3e40acff081ea7f1ff9e648214e
   - inbox/candidate/2026-12-26-people-ssot-curation-18h.md
   - ticket:2b48cf8d-a1a9-4cae-b768-3e20d7e07675
   - sha:2e5a0991448297c8e7542ea14eafeae1547b2ca2
@@ -762,3 +765,7 @@ python agent/publication_gate.py --base origin/main
 ## Ops 2026-12-26···27
 
 - people-ssot 2026-12-26 18h: main==origin/main `2e5a0991` (0/0). Pass diverge 없음. 12-25 curation SHA `9e529455` 이후 origin 변경은 `wiki/data/today.yaml`뿐 → `data/people` 무변경. stub 집합 **31** 12-22와 동일, 신규 0, 모든 stub official/profile URL 0 → 기존 hold 재사용. stub→curated **0** · content diff 0 → no commit. yaml↔wiki 1108=1108 orphan 0; gate exit 0; pytest 12 passed. Hold 재사용 내역: journalist/media 10 · 이름조각/비인물 7 · empty/vague role 6 · role mismatch/반증 4 · 동명이인 위험 4. 부족≠실패.
+
+## Ops 2026-12-27···28
+
+- people-ssot 2026-12-27 18h: main==origin/main `2dfb147b`. Pass diverge 없음. 12-26 curation SHA `2e5a0991` 이후 origin 변경은 `wiki/data/today.yaml`뿐 → `data/people` 무변경. stub 집합 **31** 12-22·12-26과 동일, 신규 0, 모든 stub official/profile URL 0 → 기존 hold 재사용. stub→curated **0** · content diff 0 → no commit. yaml↔wiki 1108=1108 orphan 0; gate exit 0; pytest 12 passed. Hold 재사용: journalist/media 10 · 이름조각/비인물 7 · empty/vague role 6 · role mismatch/반증 4 · 동명이인 위험 4. 부족≠실패.

@@ -18,6 +18,7 @@
 - [[wiki/Models/RL/ChangeJEPA-Geometric-Change-Space-Planning.md]]
 - [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]]
 - [[wiki/Models/RL/Res-JEPA-Residual-Latent-World-Modeling.md]]
+- [[wiki/Models/RL/ECP-JEPA-Execution-Conditioned-Planning.md]]
 - [[wiki/Models/RL/ReWorldModel-Bidirectional-Latent-Planning.md]]
 - [[wiki/Models/RL/LLM-Reinforcement-Learning-Post-Training-Guide.md]]
 - [[wiki/Models/RL/LMSYS-Miles-On-Policy-Distillation.md]]

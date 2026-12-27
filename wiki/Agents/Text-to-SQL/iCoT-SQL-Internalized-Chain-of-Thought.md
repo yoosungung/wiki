@@ -37,4 +37,5 @@ type: wiki
 
 - [[wiki/Agents/Text-to-SQL/VCoT-SQL-Dual-CoT-Validation.md]]
 - [[wiki/Agents/Text-to-SQL/Subtext-Progressive-Knowledge-Data-Agents.md]]
+- [[wiki/Agents/Text-to-SQL/RM-DPO-Structural-Risk-Preference.md]]
 - [[wiki/Agents/Text-to-SQL/000_Text-to-SQL-MOC.md]]

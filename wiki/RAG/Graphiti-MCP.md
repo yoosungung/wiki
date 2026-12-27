@@ -73,3 +73,14 @@ kg-ingest INPUT --review-output review.jsonl
 - MCP 큐: rate limit · 5xx · connection error backoff 재시도.
 - 상세: [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]].
 
+### MCP 2.0.0 (mcp-v2.0.0, 2026-12-27)
+
+출처: [mcp-v2.0.0](https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0), [mcp_server README @ mcp-v2.0.0](https://github.com/getzep/graphiti/blob/mcp-v2.0.0/mcp_server/README.md).
+
+- 핀: Graphiti Core **1.0.1**. 라이브러리 GH tip은 그대로 **v1.0.1**. Docker: `zepai/knowledge-graph-mcp:2.0.0`(FalkorDB 동봉) · `…:2.0.0-standalone`.
+- **기본 그룹 없음.** 그래프를 읽거나 바꾸는 모든 도구에 `group_id` 또는 `group_ids`가 필수. 1.x의 `--group-id` · `GRAPHITI_GROUP_ID` · `graphiti.group_id`는 설정에서 제거. 예: `add_memory`에 `group_id="main"`, `search_nodes`/`search_memory_facts`에 `group_ids=["main"]`.
+- 도구 이름: 검색은 `search_nodes` / `search_memory_facts` (`search_memory_nodes` 기본값 계약은 2.0에서 유지되지 않음). `add_memory`의 `update_communities` 제거 → 커뮤니티는 `build_communities(group_ids=…)`로 따로.
+- transport는 **`http` 또는 `stdio`**. HTTP 엔드포인트 `/mcp/`. 소스 실행은 Python **3.11+**.
+- 이미지에서 취약 `orjson`을 `meteorjson` 3.13.0 + orjson 호환 계층으로 교체.
+- 참조 서버는 인증·인가·프롬프트 주입 방어가 없다. 신뢰하지 않는 네트워크에 노출하지 않는다.
+

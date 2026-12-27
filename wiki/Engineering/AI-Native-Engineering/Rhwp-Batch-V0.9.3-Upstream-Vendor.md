@@ -3,10 +3,12 @@ id: rhwp-batch-v093-upstream-vendor
 title: "rhwp_batch v0.9.3: upstream tag · nested vendor · skip-version sync"
 status: canonical
 owner: km
-updated: "2026-12-21"
-last_updated: "2026-12-21"
+updated: "2026-12-28"
+last_updated: "2026-12-28"
 review_after: "2027-03-21"
 sources:
+  - inbox/rhwp_batch/2026-12-28-rhwp-upstream-check-noop.md
+  - ticket:4902c6b0-e131-4bbd-ae32-b00a6451bda5
   - inbox/rhwp_batch/2026-12-21-rhwp-upstream-v0.9.3-vendor-nest.md
   - https://github.com/edwardkim/rhwp/releases/tag/v0.9.3
   - https://github.com/yoosungung/rhwp_batch/pull/11
@@ -35,6 +37,13 @@ Extends [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor
 - 새 feature `native-webfont-download`(기본 on). 오프라인/샌드박스 배치는 `default-features = false` 후 필요한 feature만 재선택 검토.
 - 공개 API 변경: `render_tree::EquationNode`의 `svg_content` `String→Arc<str>`, `layout_box` `LayoutBox→Arc<LayoutBox>` (직렬화 형식 유지). 직접 생성 코드는 `.into()`, 수정은 `Arc::make_mut`.
 - CLI `rhwp edit replace-image` / MCP `hwp_replace_image` 추가(그림 틀 유지 비트맵 교체).
+
+## Ops 2026-12-28 tip check (noop)
+
+- edwardkim/rhwp latest still **v0.9.3** (published 2026-12-20) — no newer release; schedule noop.
+- Shipping SoR: `didim-app-team/rhwp-batch` main `rhwp/Cargo.toml`=0.9.3 + annotated tag `v0.9.3` peel `1baa94ed` · Release assets green. Marker ticket `4902c6b0` Done (`<!-- rhwp-upstream:v0.9.3 -->`) → dedup, no second ticket, no comment on Done.
+- Drift: persona checkout `yoosungung/rhwp_batch` main tip still **0.9.1**; open PR #11 (v0.9.3) supersedes #10 (v0.9.2). Treat didim Release as tip until yoosungung catch-up.
+- Registry `project_id` GET 403 (stale seed). Live project read for marker search only; tickets not created on substituted id.
 
 ## Factory Outcome 함정
 

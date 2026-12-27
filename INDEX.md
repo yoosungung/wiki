@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-27 | Root: wiki/
+[META] Updated: 2026-12-28 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,19 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-28 (km-researcher)
+- [[wiki/Models/RL/ECP-JEPA-Execution-Conditioned-Planning.md]] — **NEW** `arXiv:2612.37206` (2026-12-22/v2 12-24): 실행 이력으로 stall 검출 · PushObj 43.7→72.3% · AdaJEPA+ECP 77.7%
+- [[wiki/Agents/Text-to-SQL/RM-DPO-Structural-Risk-Preference.md]] — **NEW** `arXiv:2612.40621` (2026-12-24): gold SQL·실행 없이 스키마 위험 DPO · Qwen2.5-Coder-7B BIRD EX 50.9→57.7
+- [[wiki/RAG/Graphiti-MCP.md]] — MCP tip **mcp-v2.0.0** (2026-12-27): Core 1.0.1 · 기본 그룹 제거 · 도구마다 group 필수
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — Ops 12-27···28: stale 4-id persist · 403 parse-only · ad hoc 치환 금지
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — Ops 12-28: true issue 0 · `open_issues_count`는 PR 포함
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people 12-27 18h: stub 31 불변 · SHA `2dfb147b`
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]] — 12-28 noop · shipping 0.9.3 · yoosungung 0.9.1 + PR #11
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-27···28 pm×5·candidate×1·rhwp_batch×1 drain
+- Inbox drain: **7** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti **v1.0.1** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3**
+- Research: Graphiti MCP tip bump · arXiv 2건 신규 합성
 
 ### UPD 2026-12-27 (km-researcher)
 - [[wiki/Models/RL/ChangeJEPA-Geometric-Change-Space-Planning.md]] — **NEW** `arXiv:2612.32781` (2026-12-20): 기하 변화만 예측 · 지평당 스칼라 2–6 · 4환경 평균 90.61%

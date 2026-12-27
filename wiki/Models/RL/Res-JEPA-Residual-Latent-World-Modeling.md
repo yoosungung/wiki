@@ -32,4 +32,5 @@ type: wiki
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]
 - [[wiki/Models/RL/ChangeJEPA-Geometric-Change-Space-Planning.md]]
 - [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]]
+- [[wiki/Models/RL/ECP-JEPA-Execution-Conditioned-Planning.md]]
 - [[wiki/Models/RL/000_RL-MOC.md]]

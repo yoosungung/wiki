@@ -28,3 +28,4 @@ updated: "2026-12-17"
 - **0.32.1 tip (2026-11-24)**: GH tip **v0.32.1** replaces **v0.32.0** (no functional code changes; MCP lockfile → graphiti-core 0.32.1). PyPI `graphiti-core==0.32.1`. MCP **mcp-v1.1.5** requires `graphiti-core>=0.32.0` (group isolation for MCP tools).
 - **1.0.0 tip (2026-12-16)**: GH stable **v1.0.0**. 공개 API 안정화 — 필수 `group_id`/`group_ids`, 단일 `search(..., scope=)` → `SearchResults`, `Graphiti(graph_driver=)`, MCP `sse` 제거. 상세: [[wiki/RAG/Graphiti-1.0-Stable-API-Migration.md]].
 - **1.0.1 tip (2026-12-17)**: GH **v1.0.1** · PyPI **1.0.1** (`requires-python>=3.11`). 0.32.1 갭 해소. 핀 `graphiti-core>=1.0.1,<2`.
+- **MCP 2.0.0 (2026-12-27)**: MCP 서버 tip **mcp-v2.0.0** (라이브러리 tip은 여전히 v1.0.1). Core 1.0.1 + 호출별 필수 group. 상세: [[wiki/RAG/Graphiti-MCP.md]].

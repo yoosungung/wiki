@@ -5,10 +5,17 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-27"
-last_updated: "2026-12-27"
+updated: "2026-12-28"
+last_updated: "2026-12-28"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-28-github-issue-check-0800-open0-stale-ids.md
+  - inbox/pm/2026-12-28-roadmap-sync-0600-stale-registry-project-ids.md
+  - inbox/pm/2026-12-28-roadmap-sync-0000-stale-registry-project-ids.md
+  - inbox/pm/2026-12-27-roadmap-sync-1800-stale-registry-project-ids.md
+  - inbox/pm/2026-12-27-roadmap-sync-1200-stale-registry-project-ids.md
+  - inbox/candidate/2026-12-27-people-ssot-curation-18h.md
+  - inbox/rhwp_batch/2026-12-28-rhwp-upstream-check-noop.md
   - inbox/pm/2026-12-27-github-issue-check-0800-open0-stale-ids.md
   - inbox/pm/2026-12-27-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/pm/2026-12-27-roadmap-sync-0000-stale-registry-project-ids.md
@@ -1548,3 +1555,17 @@ Durable rules reaffirmed:
 
 - stale 4-id는 12-26 12:00부터 12-27 06:00까지 유지. sync는 id를 invent/치환하지 않는다.
 - open=0 + stale `project_id` 403은 github-issue-check 실패가 아니다(intake 미실행).
+
+### UPD 2026-12-28 (km-wiki drain)
+
+Ops / schedule evidence folded (pm×5 · candidate×1 · rhwp_batch×1):
+
+- `inbox/pm/2026-12-27-roadmap-sync-1200-stale-registry-project-ids.md` · `…-1800-…` · `inbox/pm/2026-12-28-roadmap-sync-0000-…` · `…-0600-…` — stale 4-id persist · 403 parse-only · ad hoc 치환 금지 → [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] §Ops 2026-12-27···28.
+- `inbox/pm/2026-12-28-github-issue-check-0800-open0-stale-ids.md` — registry 8 · true issue 0 · skipped=8 · `open_issues_count`는 PR 포함이라 rhwp_batch/aura에서 0이 아님 · 8개 `project_id` 403이어도 create=0이면 intake 생략 → [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] §Ops 2026-12-28.
+- `inbox/candidate/2026-12-27-people-ssot-curation-18h.md` — stub **31** 불변 · `data/people` diff 공백 → hold 재사용 · SHA `2dfb147b` → [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §Ops 2026-12-27···28.
+- `inbox/rhwp_batch/2026-12-28-rhwp-upstream-check-noop.md` — upstream still **v0.9.3**; marker `4902c6b0` Done → dedup; yoosungung drift (0.9.1 + PR #11) → [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]].
+
+Durable rules reaffirmed:
+
+- stale 4-id는 12-27 12:00부터 12-28 06:00까지 유지. sync는 id를 invent/치환하지 않는다.
+- true issue 0 + `open_issues_count`>0(PR) + stale `project_id` 403은 github-issue-check 실패가 아니다.
