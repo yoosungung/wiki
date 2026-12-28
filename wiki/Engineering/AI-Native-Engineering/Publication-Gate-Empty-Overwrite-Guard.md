@@ -5,10 +5,13 @@ id: publication-gate-empty-overwrite-guard
 title: "퍼블리시 게이트 + 빈 산출물 덮어쓰기 금지"
 status: canonical
 owner: km
-updated: "2026-12-28"
-last_updated: "2026-12-28"
+updated: "2026-12-29"
+last_updated: "2026-12-29"
 review_after: "2027-01-10"
 sources:
+  - inbox/candidate/2026-12-28-people-ssot-curation-18h.md
+  - ticket:5df1934a-4341-4f39-a75c-220e800a9e19
+  - sha:0d27c6d4a7e9c33fd4706233c34b18fc7e4f228b
   - inbox/candidate/2026-12-27-people-ssot-curation-18h.md
   - ticket:19003c8b-f03b-4f65-bdb1-b752f725707c
   - sha:2dfb147b08bcc3e40acff081ea7f1ff9e648214e
@@ -477,6 +480,7 @@ python agent/publication_gate.py --base origin/main
 - **직원명단 미기재**: 성명이 직원명단/조직도에 없으면 `go.kr` 등 허용 호스트여도 승격 근거로 쓰지 않는다. 직위만 있고 이름이 없는 페이지도 동일.
 - **이름 열 없는 직원안내 + 업무 일치 = hold**: 지자체 직원안내가 「직책·전화·주요업무」만 노출하면, 기사 속 「○○○ 주무관」의 담당업무가 표의 업무와 일치해도 동일인 확인이 안 된다. 검색엔진 요약이 이름을 붙여 보여줘도 **원문 HTML에 이름이 없으면** 근거로 쓰지 않는다.
 - **stub 집합 불변 = 판단 재사용**: 잔여 stub 집합(slug 목록)이 직전 실행과 동일하고 신규 stub 0, 어느 stub에도 `official_urls`/`profile_urls`가 새로 생기지 않았으면 기존 hold 사유를 그대로 재사용하고 **게이트 + pytest만** 돌려 no-op Done으로 끝낸다(stub별 재조사 생략). 집합이 바뀌거나 URL이 생긴 stub만 재평가한다.
+- **URL 필드는 `sources` 아래**: `data/people/*.yaml`의 허용 URL은 `sources.official_urls`·`sources.profile_urls`다(`test_people_curation_sources.py`의 `_curated_urls`와 동일). 최상위 `d.get('official_urls')`로 세면 항상 0이 나와 새 URL이 생긴 stub를 놓친다. 불변 판정은 `(d.get('sources') or {}).get('official_urls')`로 확인한다.
 - **people 경로 빠른 판정**: `git diff --stat <prev-sha> origin/main -- data/people` 가 비면 stub 재평가를 생략할 수 있다. origin 변경이 `wiki/data/today.yaml`뿐이면 `data/people` 무변경과 같다.
 - **목표 미달 ≠ 강제 승격**: 잔여 stub가 목표 구간(예: 20–30, 백로그가 허용하면 ~30 승격) 아래여도 안전 출처가 없으면 **부족 건수와 함께 Done**으로 끝낸다(강제 승격 금지). 동명이인·역할 불일치(예: 서울청장 vs 가스공사 사장)는 allowlist URL이 있어도 reject. 정치 인물 본문은 org-wiki에 합성하지 않는다(후보 제품 vault 정본).
 - **people slug remap**: collapse/접두 규칙(`lee→i`, `park→bak`, `kim→gim`, `jung→jeong`) + `name_ko` 매칭으로 정규화한 뒤 stance·링크를 고친다(예: unknown 김기재 → `gimgijae`). **로마자 비정규 slug**도 같은 축 — 로마자만 보고 유지하지 말고 `name_ko`로 remap(예: `yuhyoshang`→`yu-hyo-sang`, `lee-man-hee`→`i-man-hui`, Pass 스택 잔여 `lee-jaemyung`·`yonghyein`·`oh-geoho`, `/people/unknown`). `pending` 같은 placeholder slug는 실명 slug로 remap하거나 drop.
@@ -769,3 +773,7 @@ python agent/publication_gate.py --base origin/main
 ## Ops 2026-12-27···28
 
 - people-ssot 2026-12-27 18h: main==origin/main `2dfb147b`. Pass diverge 없음. 12-26 curation SHA `2e5a0991` 이후 origin 변경은 `wiki/data/today.yaml`뿐 → `data/people` 무변경. stub 집합 **31** 12-22·12-26과 동일, 신규 0, 모든 stub official/profile URL 0 → 기존 hold 재사용. stub→curated **0** · content diff 0 → no commit. yaml↔wiki 1108=1108 orphan 0; gate exit 0; pytest 12 passed. Hold 재사용: journalist/media 10 · 이름조각/비인물 7 · empty/vague role 6 · role mismatch/반증 4 · 동명이인 위험 4. 부족≠실패.
+
+## Ops 2026-12-28···29
+
+- people-ssot 2026-12-28 18h: main==origin/main `0d27c6d4`. Pass diverge 없음. 12-27 SHA `2dfb147b` 이후 변경은 `wiki/data/today.yaml`뿐. stub 집합 **31** 불변, 신규 0. 중첩 경로 `sources.official_urls`/`sources.profile_urls`로 재확인해도 0 → 기존 hold 재사용. stub→curated **0**. yaml↔wiki 1108=1108 orphan 0, status 불일치 0. content diff 0 → no commit. gate exit 0, pytest 12 passed. Hold: journalist/media 10 · 이름조각/비인물 7 · empty/vague role 6 · role mismatch/반증 4 · 동명이인 위험 4. 부족≠실패.

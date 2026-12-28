@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | INBOX_DRAIN | inbox/{pm,candidate,rhwp_batch,ta,qa,aa,mm} | 12 | registry seed fix · roadmap-sync 12-28 12 stale / 18·12-29 00/06 live 3-id · github-issue-check 08:00 registry 6 open=0 · people-ssot 12-28 18h · rhwp noop · weekly NF/mm → Roadmap-Sync/GH-Issue/PubGate/Rhwp/Quality/Marketing/Dirty/Factory-Ops; git rm |
+| 2026-12-29 | RESEARCH | 연구_주제_관리.md | 8 | wiki-first 후 GH/PyPI tip: bump 없음; arXiv MV-JEPA · Right-Rows-Wrong-Rule 신규; raw/ 심볼릭·내용 없음 |
+| 2026-12-29 | SYNTHESIZE | wiki/ | 14 | MV-JEPA NEW · Right-Rows NEW · Roadmap-Sync Ops 12-28···29 · GH-Issue Ops 12-29 · PubGate nested URL · Rhwp noop · Quality/Marketing/Dirty 12-28 · Ops-Skips UPD + INDEX/MOC |
+| 2026-12-29 | ALREADY_COVERED | wiki/ | 8 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v2.0.0; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; stale id ad hoc 치환 금지; CLIENT_NAMES 공백이면 repos[].project_id |
+| 2026-12-29 | CLEANUP | inbox/, root | 13 | inbox 12 git rm; D-2(2026-12-27) 삭제; D-0(2026-12-29)·D-1(2026-12-28) 유지 |
 | 2026-12-28 | INBOX_DRAIN | inbox/{pm,candidate,rhwp_batch} | 7 | roadmap-sync 12-27 12/18 · 12-28 00/06 stale 4-id persist · github-issue-check 08:00 true-issue 0 · people-ssot 12-27 18h · rhwp noop v0.9.3 → Roadmap-Sync/GH-Issue/PubGate/Rhwp-0.9.3/Factory-Ops; git rm |
 | 2026-12-28 | RESEARCH | 연구_주제_관리.md | 8 | wiki-first 후 GH/PyPI tip: Graphiti MCP **mcp-v2.0.0**; 나머지 bump 없음; arXiv ECP-JEPA · RM-DPO 신규; raw/ 비어 있음 |
 | 2026-12-28 | SYNTHESIZE | wiki/ | 12 | ECP-JEPA NEW · RM-DPO NEW · Graphiti-MCP/1.0/Overview/Architecture MCP 2.0 · Roadmap-Sync Ops 12-27···28 · GH-Issue Ops 12-28 · PubGate Ops · Rhwp 0.9.3 noop · Ops-Skips UPD + INDEX/MOC |

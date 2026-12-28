@@ -5,10 +5,16 @@ id: tenant-quality-yaml-gate-skip-pattern
 title: "테넌트 quality.yaml 게이트 키 누락 시 skip (NF 미생성)"
 status: canonical
 owner: km
-updated: "2026-12-22"
-last_updated: "2026-12-22"
+updated: "2026-12-29"
+last_updated: "2026-12-29"
 review_after: "2027-01-13"
 sources:
+  - inbox/qa/2026-12-28-qa-bulk-weekly.md
+  - inbox/ta/2026-12-28-ta-load-weekly.md
+  - inbox/aa/2026-12-28-aa-clean-weekly.md
+  - ticket:0ff38eb0-e62c-4987-b6c0-62d00be08a82
+  - ticket:1d5b7abb-3d9f-4ebc-a70c-b58a2f9ff6a3
+  - ticket:dabcdba2-1b3b-46e0-85ac-d79f71f3d2b2
   - inbox/qa/2026-12-21-qa-bulk-weekly.md
   - inbox/ta/2026-12-21-ta-load-weekly.md
   - ticket:be8903f9-ce35-4d8a-91e4-88788b19ae34
@@ -289,4 +295,14 @@ Pattern reuse: missing yaml ≠ fail; aura unrelated-histories → [[wiki/Engine
 - Sync: **ta** 8/8 clean ff-only OK(aura 포함). **qa** OK 6 — `sw-factory` dirty WT(no stash) skip, `aura` ff-only 실패(ahead/behind diverge, no force) **3주 연속** → 재시드가 필요한 구조적 상태로 본다.
 - 함정: 이전 런의 임시 wiki 클론(`/tmp/...`)이 `.git` 불완전 상태로 남으면 `git pull`이 "not a git repository"로 실패 → 경로를 바꿔 fresh clone. 클론 스크립트는 `.git` 존재만이 아니라 `git rev-parse` 성공으로 재사용 여부를 판정할 것.
 - factory-mcp 인자·400 후 생성 확인 → [[wiki/Engineering/AI-Native-Engineering/Factory-Ticketless-Create-Once.md]].
+
+## 2026-12-28 주간 NF (ta/aa/qa)
+
+- SSOT는 live `workspaces/{ta,aa,qa}/.cursor/clients-repos-registry.json`. 이번 런 엔트리 **8**, 2490 bytes: sw-factory, crewrp, sql-mcp, rhwp_batch, aura, candidate.win, uni-semantic, scanbooks. `[]` 주장은 live 파일과 불일치.
+- `.factory/quality.yaml` 8/8 부재(`marketing.yaml`만 있는 sql-mcp·rhwp_batch는 NF 게이트 아님) → `load.command` / `clean_code:` / `bulk_api`·`opik` **skip ≠ fail**. NF New=0. `nf-progress:` N/A.
+- Sync: **ta** 8/8 clean ff-only OK. **qa** 6/8 — sw-factory dirty `package-lock.json`(HEAD `9fa88b21` behind origin `e418e3ff` by 22) skip no stash; aura ahead 125 / behind 250 → ff-only 실패. **aa** 7/8 — aura 동일 diverge. leftover `repos/UniTutorAI`·loom은 registry 밖.
+- qa factory `GET https://factory.didim.app/api/health` → 200 `{"ok":true,"service":"sw-factory-workers"}`. `qa: pass health`.
+- registry `project_id`는 live factory에서 `get_project` 403. NF가 생기면 `list_projects` live id. 이번 런은 skip이라 create 없음.
+- ta 동일 title 2건: 이른 `0ff38eb0` canonical · 늦은 `33ce933e`는 registry `[]`와 존재하지 않는 wiki 경로를 인용. create-once: 이른 쪽이 canonical. aa 선행 outcome `6214a1d3`도 origin에 없는 `wiki/ops/…` 경로를 인용 — 정본은 이 페이지.
+- Pattern unchanged: missing yaml gate key → skip, no NF.
 

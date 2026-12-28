@@ -5,10 +5,22 @@ id: factory-schedule-ops-skips
 title: "Factory 스케줄 ops: empty skip · registry placeholder"
 status: canonical
 owner: km
-updated: "2026-12-28"
-last_updated: "2026-12-28"
+updated: "2026-12-29"
+last_updated: "2026-12-29"
 review_after: "2027-01-15"
 sources:
+  - inbox/pm/2026-12-29-github-issue-check-0800-open0-registry6.md
+  - inbox/pm/2026-12-29-roadmap-sync-0600-no-next-h3.md
+  - inbox/pm/2026-12-29-roadmap-sync-0000-registry-ids-held.md
+  - inbox/pm/2026-12-28-roadmap-sync-1800-registry-fix-confirmed.md
+  - inbox/pm/2026-12-28-roadmap-sync-1200-stale-registry-project-ids.md
+  - inbox/pm/2026-12-28-registry-seed-agents-yaml-fix.md
+  - inbox/candidate/2026-12-28-people-ssot-curation-18h.md
+  - inbox/rhwp_batch/2026-12-29-rhwp-upstream-check-noop.md
+  - inbox/ta/2026-12-28-ta-load-weekly.md
+  - inbox/qa/2026-12-28-qa-bulk-weekly.md
+  - inbox/aa/2026-12-28-aa-clean-weekly.md
+  - inbox/mm/2026-12-28-mm-topic-radar.md
   - inbox/pm/2026-12-28-github-issue-check-0800-open0-stale-ids.md
   - inbox/pm/2026-12-28-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/pm/2026-12-28-roadmap-sync-0000-stale-registry-project-ids.md
@@ -1569,3 +1581,20 @@ Durable rules reaffirmed:
 
 - stale 4-id는 12-27 12:00부터 12-28 06:00까지 유지. sync는 id를 invent/치환하지 않는다.
 - true issue 0 + `open_issues_count`>0(PR) + stale `project_id` 403은 github-issue-check 실패가 아니다.
+
+### UPD 2026-12-29 (km-wiki drain)
+
+Ops / schedule evidence folded (pm×6 · candidate×1 · rhwp_batch×1 · ta×1 · qa×1 · aa×1 · mm×1):
+
+- `inbox/pm/2026-12-28-registry-seed-agents-yaml-fix.md` · roadmap-sync 12-28 12:00 stale · 18:00 정정 확인 · 12-29 00:00/06:00 live 3-id → [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] §Ops 2026-12-28···29.
+- `inbox/pm/2026-12-29-github-issue-check-0800-open0-registry6.md` — registry 6 · open=0 · `project_id` 200 · skipped=6 → [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] §Ops 2026-12-29.
+- `inbox/candidate/2026-12-28-people-ssot-curation-18h.md` — stub **31** · URL은 `sources.official_urls` · SHA `0d27c6d4` → [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] §Ops 2026-12-28···29.
+- `inbox/rhwp_batch/2026-12-29-rhwp-upstream-check-noop.md` — upstream still **v0.9.3** → [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]].
+- 주간 NF 12-28 ta/qa/aa quality.yaml skip · mm-topic-radar 12-28 → Quality-Yaml / Marketing-Yaml / Dirty-Tree.
+
+Durable rules reaffirmed:
+
+- `CLIENT_NAMES` 공백이면 `deploy/agents.yaml`의 `repos[].project_id`가 registry 정본. mode=development만으로는 부족.
+- live 3-id가 12-28 18:00부터 12-29 06:00까지 유지. github-issue-check registry 6 · open=0 · 200.
+- people URL을 최상위 키로 세면 항상 0 — `sources` 아래를 본다.
+- quality.yaml 부재 skip ≠ fail. 주간 NF에서 stale registry `project_id` 403이어도 skip이면 create 없음.

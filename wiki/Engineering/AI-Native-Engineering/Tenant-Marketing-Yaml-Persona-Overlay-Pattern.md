@@ -5,10 +5,12 @@ id: tenant-marketing-yaml-persona-overlay-pattern
 title: "테넌트 marketing.yaml How/What 분리 및 마케팅 멘션 페르소나 오버레이 패턴"
 status: canonical
 owner: km
-updated: "2026-12-22"
-last_updated: "2026-12-22"
+updated: "2026-12-29"
+last_updated: "2026-12-29"
 review_after: "2027-02-17"
 sources:
+  - inbox/mm/2026-12-28-mm-topic-radar.md
+  - ticket:5a7f136a-d89c-4656-8527-9636bab5b0b3
   - inbox/mm/2026-12-21-mm-topic-radar.md
   - ticket:22d05c59-6b07-408b-935d-ed7a9f0682b6
   - ticket:aa7eeb67-3ed5-4334-98ea-a240f4dbbd13
@@ -143,4 +145,15 @@ macmini seed: [[wiki/Engineering/AI-Native-Engineering/Mm-Macmini-Server-Deploy.
 - Registry 6 synced; **sql-mcp**만 `.factory/marketing.yaml` → 실행(신규 후보 6 + HITL 초안); **5** missing-yaml skip (≠ fail). **external posts: 0**.
 - **재게시 슬러그 dedup**: 같은 글이 플랫폼에서 슬러그만 바뀌어 재게시될 수 있다(예: dev.to `-8b7` → `-je8`). URL 일치만으로 dedup하지 말고 **정규화 제목**으로 대조해 중복 후보를 제외한다.
 - Research promote: [[wiki/Agents/Text-to-SQL/Safety-Guardrail-vs-Semantic-Contract.md]] (운영 웨어하우스 갭 · 안전 가드레일 vs 시맨틱 계약 · 평가 hard gate/스톱워치 경계 · grain CTE 필터 전파 함정).
+
+## Ops 2026-12-28 (mm-topic-radar)
+
+- Outcome title `mm-topic-radar - 2026-12-28` reused (`5a7f136a`); schedule POST=0.
+- Registry **8**: marketing.yaml present only sql-mcp + rhwp_batch. Skip ≠ fail: sw-factory, crewrp, aura, candidate.win, uni-semantic, scanbooks.
+- aura `git pull --ff-only` fail (unrelated histories) → no force; yaml also missing.
+- Live factory project ids (not stale registry): sql-mcp `49486148-…`, rhwp-batch `0110e4cc-…`, outcome on NPU-deploy `8d43ba70-…`.
+- Freshness: max_age_days 30, cutoff 2026-11-28 UTC; skip undated GitHub README; dated GitHub releases OK.
+- Dedupe: `<!-- mm-radar:{site}|{url} -->` plus prior-week markers; LinkedIn public snippets only.
+- Overlapping same-minute mm runs created two rhwp candidate tickets with the same title/date (`7ca5bf9a` 14건, `5a9c39dc` 6건 부분집합). sql-mcp candidate `ea21f2cf`.
+- HITL drafts stayed on factory tickets; **external posts: 0**.
 

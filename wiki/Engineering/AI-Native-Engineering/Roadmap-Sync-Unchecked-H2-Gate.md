@@ -5,10 +5,15 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-28"
-last_updated: "2026-12-28"
+updated: "2026-12-29"
+last_updated: "2026-12-29"
 review_after: "2027-02-24"
 sources:
+  - inbox/pm/2026-12-29-roadmap-sync-0600-no-next-h3.md
+  - inbox/pm/2026-12-29-roadmap-sync-0000-registry-ids-held.md
+  - inbox/pm/2026-12-28-roadmap-sync-1800-registry-fix-confirmed.md
+  - inbox/pm/2026-12-28-roadmap-sync-1200-stale-registry-project-ids.md
+  - inbox/pm/2026-12-28-registry-seed-agents-yaml-fix.md
   - inbox/pm/2026-12-28-roadmap-sync-0600-stale-registry-project-ids.md
   - inbox/pm/2026-12-28-roadmap-sync-0000-stale-registry-project-ids.md
   - inbox/pm/2026-12-27-roadmap-sync-1800-stale-registry-project-ids.md
@@ -293,6 +298,10 @@ type: "wiki"
 - `### 나중` (plain H3 catalog) alone is **not** H2-checklist enqueue. After human asks to ticketize later-scope, create milestone+children with dedup markers; skip already-done markers even if ROADMAP checkbox still open (doc lag).
 - 선택/조건부 항목을 `[ ]`로 열어 두면 보드 Done이어도 다음 `##` enqueue가 **영원히 막힘**(doc lag). 미실시면 `- [-]`로 닫는다.
 - registry `project_id`가 403/404(stale seed)이면 sync는 parse-only로 멈춘다. 같은 repo의 live 프로젝트·다른 Space 프로젝트로 **id를 즉석 치환하지 않는다** — seed(`pm.roadmaps[].project_id` / writeDerivedRegistries)를 고친다.
+- `CLIENT_NAMES`가 비어 있으면 새벽 reconcile은 `deploy/agents.yaml`을 읽는다. 이때 프로젝트 `mode=development`만으로는 registry에 반영되지 않는다. mode는 `CLIENT_NAMES`로 runtime-config를 쓸 때만 `pm.roadmaps`를 만든다. `project_id` 정본은 `repos[].project_id`이고 `pm.roadmaps[]`에는 `repo_id`만 있다(`writeDerivedRegistries`가 catalog의 `repos[].project_id`를 registry에 복사).
+- github-issues-registry에서 repo를 빼려면 그 `repos[]` 행의 `project_id`를 지운다. 행 자체를 지우면 이를 참조하는 agent 때문에 로드가 실패한다.
+- 개발 Mac에서 `rsync deploy/agents.yaml`로 덮어쓰면 구 ID가 다시 들어올 수 있다.
+- `search "pm-roadmap-sync <date>"`는 다른 Space(didim `aura_dev`) outcome을 돌려줄 수 있다. 결과 `project_id`가 이 registry 소속인지 확인하고, 다른 Space 티켓에는 쓰지 않는다.
 
 ## Leantime Done ≠ ROADMAP 체크 완료 (idempotent)
 
@@ -573,3 +582,11 @@ type: "wiki"
 - 규칙 유지: 403이면 parse-only. live `list_projects` id(crewrp `7c838ec8` · uni-semantic `a20cf078` · scanbooks `16739202`)로 **ad hoc 치환하지 않음**. didim `aura_dev`(`dc32d059`)로 대체 sync 금지. gitignore 로컬 registry를 패치하지 않음(seed SoR). 12-23 사람 코멘트: yoosungung/aura 제외 — seed가 aura를 다시 넣음.
 - parse (clone tip 12-28 06:00까지 불변): aura current=`## M5` open `- [ ]`×2 @`c1127f5`(exact-match cache · hard $ budget; `[~]`×2는 non-open; doc lag; enqueue 불가). 이후 `## M6`는 current에 막힘. crewrp `@7a8ffbb` / uni-semantic `@3bc69b2` / scanbooks `@1738508` 열린 `- [ ]` 0 → pass-gate → **no next ###**. created=0.
 - Ticketless → Active 없으면 Outcome 생략. stale-id Approval 티켓 `9e8188a2`는 `waiting_for_approval` 유지 — 재멘션 없음.
+
+## Ops 2026-12-28···29 (registry 정정 후 live 3-id)
+
+- **2026-12-28 12:00**: 아직 stale 4-id(crewrp `525d05c5` · aura `4d6e26f6` · uni-semantic `120b0eb1` · scanbooks `4ad723c6`) · 네 id 403 · parse-only · created=0. 규칙은 이전과 같음.
+- **같은 날 macmini-server seed 정정** (`9e8188a2`): `repos[].project_id` 6건을 live id로 고치고, aura·rhwp_batch는 `project_id` 제거, `pm.roadmaps`에서 aura 제거. crewrp·uni-semantic·scanbooks `mode=development`. 이후 roadmap registry **3** · github-issues **6**. 403 해소.
+- **2026-12-28 18:00**: registry 3건(crewrp `7c838ec8` · uni-semantic `a20cf078` · scanbooks `16739202`) `get_project`/`list_tickets` 성공, 보드 티켓 0. ROADMAP tip 불변 `@7a8ffbb` / `@3bc69b2` / `@1738508`. 열린 `- [ ]` 0 → pass-gate → **no next ###**, created=0.
+- **2026-12-29 00:00 / 06:00**: 자정·새벽 reconcile 이후에도 live 3-id 유지. 세 `get_project`/`list_tickets` 성공. 06:00 passed = 마지막 닫힌 `##`(crewrp `미결정`, uni-semantic `구현 시 작업 규칙`, scanbooks `다음 액션`). Next `###`에 `\bM(\d+)\b` 없음. crewrp S7-08·S7-09·S7-16~S7-20은 GFM 체크리스트가 아니라 enqueue 대상 아님. pass-gate 티켓·마일스톤 invent 금지. created=0.
+- Ticketless → Active 없으면 Outcome 생략. orphan Outcome 티켓을 만들지 않음.

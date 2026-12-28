@@ -39,4 +39,5 @@ PushObj: 동결 ResNet 월드 모델 **43.7% → 72.3%**(+28.6pp). 같은 조건
 - [[wiki/Models/RL/Res-JEPA-Residual-Latent-World-Modeling.md]]
 - [[wiki/Models/RL/ChangeJEPA-Geometric-Change-Space-Planning.md]]
 - [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]]
+- [[wiki/Models/RL/MV-JEPA-Cross-View-Planning.md]]
 - [[wiki/Models/RL/000_RL-MOC.md]]

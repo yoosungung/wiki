@@ -4,10 +4,12 @@ id: tenant-repo-sync-dirty-tree-skip
 title: "tenant-repo-sync: dirty working tree → skip sync (no stash)"
 status: canonical
 owner: km
-updated: "2026-12-24"
-last_updated: "2026-12-24"
+updated: "2026-12-29"
+last_updated: "2026-12-29"
 review_after: "2027-01-05"
 sources:
+  - inbox/qa/2026-12-28-qa-bulk-weekly.md
+  - inbox/aa/2026-12-28-aa-clean-weekly.md
   - inbox/candidate/2026-12-23-people-ssot-curation-18h.md
   - inbox/candidate/2026-12-23-issue-radar-today.md
   - inbox/qa/2026-12-14-qa-bulk-weekly.md
@@ -65,6 +67,12 @@ type: "wiki"
 - `qa-bulk-weekly`: `sw-factory` dirty (`package-lock.json`, no stash) → skip sync; `aura` diverged (ahead 125 / behind 250) → ff-only 불가.
 - `aa-clean-weekly`: tip sync 7/8 OK; **aura** diverged → ff-only 실패 (stash/force 금지; blocker only on schedule Outcome).
 - Diverged main ≠ dirty WT — both are non-force skips; gate still skip when quality.yaml absent → NF=0.
+
+## 2026-12-28 사례 (qa / aa)
+
+- `qa-bulk-weekly`: sw-factory dirty `package-lock.json` (HEAD `9fa88b21` behind origin/main `e418e3ff` by 22) → skip sync, no stash. aura local `cc6e5bf5` vs origin/main `c1127f5a` (ahead 125 / behind 250) → ff-only 실패, force 없음.
+- `aa-clean-weekly`: 7/8 ff-only OK; **aura** 동일 diverge → skip. origin/main에도 `.factory/quality.yaml` 없음.
+- ta-load-weekly는 같은 날 8/8 clean ff-only — dirty/diverge는 persona checkout leftover이지 registry 문제가 아니다.
 
 ## 🔗 관련 문서
 

@@ -35,4 +35,5 @@ Qwen2.5-Coder-7B(SFT 없음): BIRD EX **50.9 → 57.7**, STHR **8.9%**. Arctic-T
 - [[wiki/Agents/Text-to-SQL/Align-SQL-Column-Atomic-Binding.md]]
 - [[wiki/Agents/Text-to-SQL/Snowflake-Arctic-Text2SQL-R1.md]]
 - [[wiki/Agents/Text-to-SQL/SQLConsensus-Confidence-Estimation.md]]
+- [[wiki/Agents/Text-to-SQL/Right-Rows-Wrong-Rule-Filter-Recombination.md]]
 - [[wiki/Agents/Text-to-SQL/000_Text-to-SQL-MOC.md]]

@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-28 | Root: wiki/
+[META] Updated: 2026-12-29 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,21 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-29 (km-researcher)
+- [[wiki/Models/RL/MV-JEPA-Cross-View-Planning.md]] — **NEW** `arXiv:2612.39254` (2026-12-23): 교차 뷰 예측 · 불일치 조건 성공 0.6→28.6% · 일치 27.4%
+- [[wiki/Agents/Text-to-SQL/Right-Rows-Wrong-Rule-Filter-Recombination.md]] — **NEW** `arXiv:2612.41206` (2026-12-24): 관측 값 재조합 · WikiSQL 중앙값 추가 행 2 · Transformer 불일치 348
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — Ops 12-28···29: seed 정정 후 live 3-id · 12:00 stale persist · no next ###
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — Ops 12-29: registry 6 · open=0 · project_id 200
+- [[wiki/Engineering/AI-Native-Engineering/Publication-Gate-Empty-Overwrite-Guard.md]] — people 12-28 18h: stub 31 · URL은 `sources` 아래 · SHA `0d27c6d4`
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]] — 12-29 noop · shipping 0.9.3 · yoosungung 0.9.1 + PR #11
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Quality-Yaml-Gate-Skip-Pattern.md]] — 12-28 주간 NF 8/8 quality.yaml skip
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Marketing-Yaml-Persona-Overlay-Pattern.md]] — 12-28 mm-topic-radar · yaml 2/8
+- [[wiki/Engineering/AI-Native-Engineering/Tenant-Repo-Sync-Dirty-Tree-Skip.md]] — 12-28 qa sw-factory dirty · aura diverge
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-28···29 pm×6·candidate×1·rhwp×1·ta/qa/aa/mm drain
+- Inbox drain: **12** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti **v1.0.1** · Graphiti MCP **mcp-v2.0.0** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3**
+- Research: tip bump 없음 · arXiv 2건 신규 합성
 
 ### UPD 2026-12-28 (km-researcher)
 - [[wiki/Models/RL/ECP-JEPA-Execution-Conditioned-Planning.md]] — **NEW** `arXiv:2612.37206` (2026-12-22/v2 12-24): 실행 이력으로 stall 검출 · PushObj 43.7→72.3% · AdaJEPA+ECP 77.7%
