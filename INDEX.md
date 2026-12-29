@@ -1,5 +1,5 @@
 # KM_INDEX_AGENT_v1
-[META] Updated: 2026-12-29 | Root: wiki/
+[META] Updated: 2026-12-30 | Root: wiki/
 
 
 ## 📂 CATEGORIES_MOC
@@ -53,6 +53,17 @@
     - Trends: [[wiki/Business/Trends/000_Trends-MOC.md]]
 
 ## 📌 KEY_FILE_LIST
+
+### UPD 2026-12-30 (km-researcher)
+- [[wiki/Models/RL/Tunnel-Room-JEPA-Cue-Binding-Probe.md]] — **NEW** `arXiv:2612.42557` (2026-12-26): LeWM 위치 `R²=0.934` vs 단서 `0.224` · R2 CEM 80%→16%
+- [[wiki/Agents/Text-to-SQL/AutoResearch-SQL-Agentic-Model-Improvement.md]] — **NEW** `arXiv:2612.41495` (2026-12-24): 제안 점수≠학습 이득 · 적응 계획 4/4 상승 · Opus 3반복 EX@1 65.25→69.10
+- [[wiki/Engineering/AI-Native-Engineering/Roadmap-Sync-Unchecked-H2-Gate.md]] — Ops 12-29···30: live 3-id persist · pass-gate 후 no next ###
+- [[wiki/Engineering/AI-Native-Engineering/Github-Issue-Leantime-Intake-Empty-Skip.md]] — Ops 12-30: registry 6 · open=0 · project_id 200
+- [[wiki/Engineering/AI-Native-Engineering/Rhwp-Batch-V0.9.3-Upstream-Vendor.md]] — 12-30 noop · shipping 0.9.3 · yoosungung 0.9.1 + PR #11
+- [[wiki/Engineering/AI-Native-Engineering/Factory-Schedule-Ops-Skips.md]] — 12-29···30 pm×5·rhwp×1 drain
+- Inbox drain: **6** (`status:inbox`) → git rm
+- ALREADY_COVERED: LiteRT-LM **v0.21.0** · Graphiti **v1.0.1** · Graphiti MCP **mcp-v2.0.0** · WebLLM **v0.2.89** · LightRAG **v1.5.8** (rc tip `v1.5.9rc2`) · Supermemory **server-v0.0.9** · rhwp **v0.9.3**
+- Research: tip bump 없음 · arXiv 2건 신규 합성
 
 ### UPD 2026-12-29 (km-researcher)
 - [[wiki/Models/RL/MV-JEPA-Cross-View-Planning.md]] — **NEW** `arXiv:2612.39254` (2026-12-23): 교차 뷰 예측 · 불일치 조건 성공 0.6→28.6% · 일치 27.4%

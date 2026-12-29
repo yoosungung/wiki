@@ -5,10 +5,14 @@ id: roadmap-sync-unchecked-h2-gate
 title: "ROADMAP sync: ## + 미완료 - [ ] 섹션만 enqueue"
 status: canonical
 owner: km
-updated: "2026-12-29"
-last_updated: "2026-12-29"
+updated: "2026-12-30"
+last_updated: "2026-12-30"
 review_after: "2027-02-24"
 sources:
+  - inbox/pm/2026-12-30-roadmap-sync-0600-no-next-h3.md
+  - inbox/pm/2026-12-30-roadmap-sync-0000-no-next-h3.md
+  - inbox/pm/2026-12-29-roadmap-sync-1800-no-next-h3.md
+  - inbox/pm/2026-12-29-roadmap-sync-1200-no-next-h3.md
   - inbox/pm/2026-12-29-roadmap-sync-0600-no-next-h3.md
   - inbox/pm/2026-12-29-roadmap-sync-0000-registry-ids-held.md
   - inbox/pm/2026-12-28-roadmap-sync-1800-registry-fix-confirmed.md
@@ -590,3 +594,9 @@ type: "wiki"
 - **2026-12-28 18:00**: registry 3건(crewrp `7c838ec8` · uni-semantic `a20cf078` · scanbooks `16739202`) `get_project`/`list_tickets` 성공, 보드 티켓 0. ROADMAP tip 불변 `@7a8ffbb` / `@3bc69b2` / `@1738508`. 열린 `- [ ]` 0 → pass-gate → **no next ###**, created=0.
 - **2026-12-29 00:00 / 06:00**: 자정·새벽 reconcile 이후에도 live 3-id 유지. 세 `get_project`/`list_tickets` 성공. 06:00 passed = 마지막 닫힌 `##`(crewrp `미결정`, uni-semantic `구현 시 작업 규칙`, scanbooks `다음 액션`). Next `###`에 `\bM(\d+)\b` 없음. crewrp S7-08·S7-09·S7-16~S7-20은 GFM 체크리스트가 아니라 enqueue 대상 아님. pass-gate 티켓·마일스톤 invent 금지. created=0.
 - Ticketless → Active 없으면 Outcome 생략. orphan Outcome 티켓을 만들지 않음.
+
+## Ops 2026-12-29···30 (live 3-id persist · no next ###)
+
+- **2026-12-29 12:00 / 18:00**, **2026-12-30 00:00 / 06:00**: workspace `roadmap-registry.json`은 계속 crewrp `7c838ec8` · uni-semantic `a20cf078` · scanbooks `16739202`. 세 `get_project`/`list_tickets`(task+milestone) 성공, 보드·마일스톤 티켓 0. ROADMAP tip 불변: crewrp `@7a8ffbb` · uni-semantic `@3bc69b2` · scanbooks `@1738508`.
+- 세 문서 모두 `##` 아래 `- [ ]` 0. passed = 마지막 닫힌 `##`(crewrp `미결정`, uni-semantic `구현 시 작업 규칙`, scanbooks `다음 액션`). Next `###`에 `\bM(\d+)\b` 없음(crewrp `S7-xx`/`상태: todo`, 나머지 `###` 없음) → **no next ###**. pass-gate 티켓·마일스톤 invent 금지. created=0. crewrp S7-08·S7-09·S7-16~S7-20은 GFM 체크리스트가 아니라 enqueue 대상이 아니다.
+- Ticketless → Active 없으면 Outcome 생략. 다른 Space(`aura`/`dc32d059`)의 `pm-roadmap-sync` outcome에 쓰지 않음. orphan Outcome 티켓을 만들지 않음. live 3-id가 12-28 18:00부터 12-30 06:00까지 유지.

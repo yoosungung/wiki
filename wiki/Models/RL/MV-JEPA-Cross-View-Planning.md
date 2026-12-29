@@ -40,4 +40,5 @@ LeWM 계열 후속: [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]] · [[wiki/Model
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]
 - [[wiki/Models/RL/ECP-JEPA-Execution-Conditioned-Planning.md]]
 - [[wiki/Models/RL/LS-JEPA-Long-Short-Term-Latent-Planning.md]]
+- [[wiki/Models/RL/Tunnel-Room-JEPA-Cue-Binding-Probe.md]]
 - [[wiki/Models/RL/000_RL-MOC.md]]

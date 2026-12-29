@@ -3,10 +3,11 @@ id: rhwp-batch-v093-upstream-vendor
 title: "rhwp_batch v0.9.3: upstream tag · nested vendor · skip-version sync"
 status: canonical
 owner: km
-updated: "2026-12-29"
-last_updated: "2026-12-29"
+updated: "2026-12-30"
+last_updated: "2026-12-30"
 review_after: "2027-03-21"
 sources:
+  - inbox/rhwp_batch/2026-12-30-rhwp-upstream-check-noop.md
   - inbox/rhwp_batch/2026-12-29-rhwp-upstream-check-noop.md
   - inbox/rhwp_batch/2026-12-28-rhwp-upstream-check-noop.md
   - ticket:4902c6b0-e131-4bbd-ae32-b00a6451bda5
@@ -52,6 +53,12 @@ Extends [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor
 - Shipping SoR: `didim-app-team/rhwp-batch` main `rhwp/Cargo.toml`=0.9.3 + annotated tag `v0.9.3` peel `1baa94ed` · Release published. Marker ticket `4902c6b0` Done (`<!-- rhwp-upstream:v0.9.3 -->`) → dedup, no second ticket, no comment on Done.
 - Drift unchanged: persona checkout `yoosungung/rhwp_batch` main tip still **0.9.1**; origin에 `v0.9.3` 없음; open PR #11 supersedes #10.
 - 12-28 seed 정정 후 github-issues-registry에서 rhwp_batch는 `project_id` 없음으로 빠짐. Outcome `4902c6b0`는 기존 marker.
+
+## Ops 2026-12-30 tip check (noop)
+
+- edwardkim/rhwp latest still **v0.9.3** (published 2026-12-20) — no newer release; schedule noop.
+- Shipping SoR: `didim-app-team/rhwp-batch` main `rhwp/Cargo.toml`=0.9.3 + annotated tag `v0.9.3` peel `1baa94ed` · Release published. Marker ticket `4902c6b0` Done (`<!-- rhwp-upstream:v0.9.3 -->`) → dedup, no second ticket, no comment on Done.
+- Drift unchanged from 12-28/29: persona checkout `yoosungung/rhwp_batch` main tip still **0.9.1**; origin에 `v0.9.3` 없음; open PR #11 supersedes #10.
 
 ## Factory Outcome 함정
 
