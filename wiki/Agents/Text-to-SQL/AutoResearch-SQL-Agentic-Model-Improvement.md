@@ -37,4 +37,5 @@ Text-to-SQL 모델을 고치려면 문헌을 보고, 예산 안에서 실험을 
 - [[wiki/Agents/Text-to-SQL/RM-DPO-Structural-Risk-Preference.md]]
 - [[wiki/Agents/Text-to-SQL/iCoT-SQL-Internalized-Chain-of-Thought.md]]
 - [[wiki/Agents/Text-to-SQL/Right-Rows-Wrong-Rule-Filter-Recombination.md]]
+- [[wiki/Agents/Text-to-SQL/Derivation-SQL-Graph-Example-Retrieval.md]]
 - [[wiki/Agents/Text-to-SQL/000_Text-to-SQL-MOC.md]]

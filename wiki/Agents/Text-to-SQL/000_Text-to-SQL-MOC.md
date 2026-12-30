@@ -12,6 +12,7 @@
 - [[wiki/Agents/Text-to-SQL/AgentSM-Semantic-Memory-Text-to-SQL.md]]
 - [[wiki/Agents/Text-to-SQL/Arctic-Text2SQL-R1-Reinforcement-Learning.md]]
 - [[wiki/Agents/Text-to-SQL/AutoResearch-SQL-Agentic-Model-Improvement.md]]
+- [[wiki/Agents/Text-to-SQL/Derivation-SQL-Graph-Example-Retrieval.md]]
 - [[wiki/Agents/Text-to-SQL/AskWise-Execution-Guided-Clarification.md]]
 - [[wiki/Agents/Text-to-SQL/Bridge-Database-Grounded-Disambiguation.md]]
 - [[wiki/Agents/Text-to-SQL/Composite-Grain-Join-Keys.md]]

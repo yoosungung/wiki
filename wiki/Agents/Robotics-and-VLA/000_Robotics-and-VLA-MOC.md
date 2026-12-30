@@ -14,6 +14,7 @@
 - [[wiki/Agents/Robotics-and-VLA/NVIDIA_Physical_AI.md]]
 - [[wiki/Agents/Robotics-and-VLA/Nvidia-Cosmos-VLA-2026.md]]
 - [[wiki/Agents/Robotics-and-VLA/Physical-Intelligence-pi0-Foundation-Model.md]]
+- [[wiki/Models/RL/ST-JEPA-Temporal-Scene-Trajectory-Driving.md]]
 - [[wiki/Agents/Robotics-and-VLA/ROS2.md]]
 - [[wiki/Agents/Robotics-and-VLA/RoboMonkey.md]]
 - [[wiki/Agents/Robotics-and-VLA/Robotics-NVIDIA-Physical-AI-Google-SIMA2.md]]

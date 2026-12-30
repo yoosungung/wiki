@@ -39,4 +39,5 @@ JEPA는 예측에 불필요한 시각 세부를 잠재에서 버리려 한다. �
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]
 - [[wiki/Models/RL/MV-JEPA-Cross-View-Planning.md]]
 - [[wiki/Models/RL/ECP-JEPA-Execution-Conditioned-Planning.md]]
+- [[wiki/Models/RL/ST-JEPA-Temporal-Scene-Trajectory-Driving.md]]
 - [[wiki/Models/RL/000_RL-MOC.md]]
