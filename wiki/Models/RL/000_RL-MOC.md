@@ -22,6 +22,8 @@
 - [[wiki/Models/RL/MV-JEPA-Cross-View-Planning.md]]
 - [[wiki/Models/RL/Tunnel-Room-JEPA-Cue-Binding-Probe.md]]
 - [[wiki/Models/RL/ST-JEPA-Temporal-Scene-Trajectory-Driving.md]]
+- [[wiki/Models/RL/JEPA-Last-Exam-Decision-Relevant-Distinctions.md]]
+- [[wiki/Models/RL/S2-JEPA-Self-Indexed-Slots.md]]
 - [[wiki/Models/RL/ReWorldModel-Bidirectional-Latent-Planning.md]]
 - [[wiki/Models/RL/LLM-Reinforcement-Learning-Post-Training-Guide.md]]
 - [[wiki/Models/RL/LMSYS-Miles-On-Policy-Distillation.md]]

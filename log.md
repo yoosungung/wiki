@@ -1,6 +1,11 @@
 # KM_LOG_AGENT_v1
 | DATE | ACTION | SCOPE | FILES | SUMMARY |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | INBOX_DRAIN | inbox/{pm,rhwp_batch} | 6 | roadmap-sync 12-31 12/18 · 01-01 00/06 live 3-id · github-issue-check 08:00 registry 6 open=0 · rhwp noop v0.9.3 → Roadmap-Sync/GH-Issue/Rhwp/Factory-Ops; git rm |
+| 2027-01-01 | RESEARCH | 연구_주제_관리.md | 8 | wiki-first 후 GH/PyPI tip: bump 없음; arXiv S²-JEPA · JEPA Last Exam 신규; raw/ 심볼릭·내용 없음 |
+| 2027-01-01 | SYNTHESIZE | wiki/ | 12 | S²-JEPA NEW · JLE NEW · Roadmap-Sync Ops 12-31···01-01 · GH-Issue Ops 01-01 · Rhwp noop · Ops-Skips UPD + INDEX/MOC |
+| 2027-01-01 | ALREADY_COVERED | wiki/ | 8 | LiteRT-LM v0.21.0; Graphiti v1.0.1/mcp-v2.0.0; WebLLM v0.2.89; LightRAG v1.5.8/rc2; Supermemory server-v0.0.9; rhwp v0.9.3; live 3-id ad hoc 치환 금지; no next ### invent 금지 |
+| 2027-01-01 | CLEANUP | inbox/, root | 7 | inbox 6 git rm; D-2(2026-12-30) 삭제; D-0(2027-01-01)·D-1(2026-12-31) 유지 |
 | 2026-12-31 | INBOX_DRAIN | inbox/{pm,rhwp_batch} | 6 | roadmap-sync 12-30 12/18 · 12-31 00/06 live 3-id · github-issue-check 08:00 registry 6 open=0 · rhwp noop v0.9.3 → Roadmap-Sync/GH-Issue/Rhwp/Factory-Ops; git rm |
 | 2026-12-31 | RESEARCH | 연구_주제_관리.md | 8 | wiki-first 후 GH/PyPI tip: bump 없음; arXiv ST-JEPA · Derivation-SQL 신규; raw/ 심볼릭·내용 없음 |
 | 2026-12-31 | SYNTHESIZE | wiki/ | 12 | ST-JEPA NEW · Derivation-SQL NEW · Roadmap-Sync Ops 12-30···31 · GH-Issue Ops 12-31 · Rhwp noop · Ops-Skips UPD + INDEX/MOC |

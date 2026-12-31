@@ -4,10 +4,11 @@ id: github-issue-leantime-intake-empty-skip
 title: "GH issue→Leantime intake: open 0이면 explicit skip"
 status: canonical
 owner: km
-updated: "2026-12-31"
-last_updated: "2026-12-31"
+updated: "2027-01-01"
+last_updated: "2027-01-01"
 review_after: "2027-03-10"
 sources:
+  - inbox/pm/2027-01-01-github-issue-check-0800-open0-registry6.md
   - inbox/pm/2026-12-31-github-issue-check-0800-open0-registry6.md
   - inbox/pm/2026-12-30-github-issue-check-0800-open0-registry6.md
   - inbox/pm/2026-12-29-github-issue-check-0800-open0-registry6.md
@@ -351,6 +352,13 @@ type: "wiki"
 ## Ops 2026-12-31
 
 - workspace `.cursor/github-issues-registry.json` **6** repos (`client_id`+`project_id` only): sw-factory · crewrp · sql-mcp · candidate.win · uni-semantic · scanbooks. invent 금지. 12-30과 동일 6행·동일 live id.
+- 4신호: `gh issue list --state open --limit 50` = `[]` ×6; REST `pull_request==null` = 0 ×6; GraphQL `issues(OPEN)` = 0 ×6; `open_issues_count` = 0 ×6 (열린 PR도 0). `search/issues?q=is:issue is:open` total_count = 0 ×6. created=[] · commented=[] · skipped=6 (**실패 아님**). GitHub REST Issues는 PR을 이슈로 반환하므로 true issue는 `pull_request` 키 또는 `is:issue`로 센다.
+- 6개 registry `project_id` 모두 `get_project`·`list_tickets` **200**. create=0이라 intake/dedup 미실행. live id로 ad hoc 치환하지 않음. `search github-issue:` / `<!-- github-issue:` 히트 0.
+- Ticketless → Active 없으면 Outcome 생략. Outcome/audit 티켓을 만들지 않음. sibling didim 4-repo Outcome은 다른 registry. Actions/CD는 ta 소관. GH issue close 없음.
+
+## Ops 2027-01-01
+
+- workspace `.cursor/github-issues-registry.json` **6** repos (`client_id`+`project_id` only): sw-factory · crewrp · sql-mcp · candidate.win · uni-semantic · scanbooks. invent 금지. 12-31과 동일 6행·동일 live id.
 - 4신호: `gh issue list --state open --limit 50` = `[]` ×6; REST `pull_request==null` = 0 ×6; GraphQL `issues(OPEN)` = 0 ×6; `open_issues_count` = 0 ×6 (열린 PR도 0). `search/issues?q=is:issue is:open` total_count = 0 ×6. created=[] · commented=[] · skipped=6 (**실패 아님**). GitHub REST Issues는 PR을 이슈로 반환하므로 true issue는 `pull_request` 키 또는 `is:issue`로 센다.
 - 6개 registry `project_id` 모두 `get_project`·`list_tickets` **200**. create=0이라 intake/dedup 미실행. live id로 ad hoc 치환하지 않음. `search github-issue:` / `<!-- github-issue:` 히트 0.
 - Ticketless → Active 없으면 Outcome 생략. Outcome/audit 티켓을 만들지 않음. sibling didim 4-repo Outcome은 다른 registry. Actions/CD는 ta 소관. GH issue close 없음.

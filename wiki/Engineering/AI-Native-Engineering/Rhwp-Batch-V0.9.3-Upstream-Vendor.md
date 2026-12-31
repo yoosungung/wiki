@@ -3,10 +3,11 @@ id: rhwp-batch-v093-upstream-vendor
 title: "rhwp_batch v0.9.3: upstream tag · nested vendor · skip-version sync"
 status: canonical
 owner: km
-updated: "2026-12-31"
-last_updated: "2026-12-31"
+updated: "2027-01-01"
+last_updated: "2027-01-01"
 review_after: "2027-03-21"
 sources:
+  - inbox/rhwp_batch/2027-01-01-rhwp-upstream-check-noop.md
   - inbox/rhwp_batch/2026-12-31-rhwp-upstream-check-noop.md
   - inbox/rhwp_batch/2026-12-30-rhwp-upstream-check-noop.md
   - inbox/rhwp_batch/2026-12-29-rhwp-upstream-check-noop.md
@@ -66,6 +67,12 @@ Extends [[wiki/Engineering/Development-Environment/Cargo-Nested-Workspace-Vendor
 - edwardkim/rhwp latest still **v0.9.3** (published 2026-12-20) — no newer release; schedule noop.
 - Shipping SoR: `didim-app-team/rhwp-batch` main `rhwp/Cargo.toml`=0.9.3 + annotated tag `v0.9.3` peel `1baa94ed` · Release published. Marker ticket `4902c6b0` Done (`<!-- rhwp-upstream:v0.9.3 -->`) → dedup, no second ticket, no comment on Done.
 - Drift unchanged from 12-28/29/30: persona checkout `yoosungung/rhwp_batch` main tip still **0.9.1**; origin에 `v0.9.3` 없음; open PR #11 supersedes #10. Factory project `git_repo_url`은 didim-app-team; persona/`agents.yaml`은 여전히 yoosungung/rhwp_batch.
+
+## Ops 2027-01-01 tip check (noop)
+
+- edwardkim/rhwp latest still **v0.9.3** (published 2026-12-20) — no newer release; schedule noop.
+- Shipping SoR: `didim-app-team/rhwp-batch` main `rhwp/Cargo.toml`=0.9.3 + annotated tag `v0.9.3` peel `1baa94ed` · Release published. Marker ticket `4902c6b0` Done (`<!-- rhwp-upstream:v0.9.3 -->`) → dedup, no second ticket, no comment on Done.
+- Drift unchanged from 12-28···31: persona checkout `yoosungung/rhwp_batch` main tip still **0.9.1**; origin에 `v0.9.3` 없음; open PR #11 supersedes #10. Factory project `git_repo_url`은 didim-app-team.
 
 ## Factory Outcome 함정
 
