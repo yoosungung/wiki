@@ -27,6 +27,7 @@
 - [[wiki/Agents/Text-to-SQL/iCoT-SQL-Internalized-Chain-of-Thought.md]]
 - [[wiki/Agents/Text-to-SQL/RM-DPO-Structural-Risk-Preference.md]]
 - [[wiki/Agents/Text-to-SQL/Right-Rows-Wrong-Rule-Filter-Recombination.md]]
+- [[wiki/Agents/Text-to-SQL/Column-Substitution-Ambiguity-Audit.md]]
 - [[wiki/Agents/Text-to-SQL/KwaiSQL-Preference-Optimized-Selection.md]]
 - [[wiki/Agents/Text-to-SQL/Genloop-Sentinel.md]]
 - [[wiki/Agents/Text-to-SQL/LuthorSQL-System1-Local-Gate.md]]

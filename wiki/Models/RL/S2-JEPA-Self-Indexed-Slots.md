@@ -39,4 +39,5 @@ LeWM 계열 JEPA는 장면을 **단일 벡터**로 압축한다. 그러면 플�
 - [[wiki/Models/RL/LeWorldModel-JEPA-2026.md]]
 - [[wiki/Models/RL/Tunnel-Room-JEPA-Cue-Binding-Probe.md]]
 - [[wiki/Models/RL/JEPA-Last-Exam-Decision-Relevant-Distinctions.md]]
+- [[wiki/Models/RL/LaFreeWM-Label-Free-JEPA-Pretraining.md]]
 - [[wiki/Models/RL/000_RL-MOC.md]]

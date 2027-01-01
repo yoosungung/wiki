@@ -39,4 +39,5 @@ WikiSQL-Transformer 테스트에서 답과 선택 행이 맞은 예측 8,574건 
 - [[wiki/Agents/Text-to-SQL/RM-DPO-Structural-Risk-Preference.md]]
 - [[wiki/Agents/Text-to-SQL/AutoResearch-SQL-Agentic-Model-Improvement.md]]
 - [[wiki/Agents/Text-to-SQL/RefSql-Seal-for-EX-Mismatch.md]]
+- [[wiki/Agents/Text-to-SQL/Column-Substitution-Ambiguity-Audit.md]]
 - [[wiki/Agents/Text-to-SQL/000_Text-to-SQL-MOC.md]]
